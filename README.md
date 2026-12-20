@@ -6,6 +6,12 @@
 
 [Read the GitHub board](https://github.com/calderwong/hapa-aarons-corner/tree/hapa-board) · [Live Overwatch board](http://127.0.0.1:5181/?project=hapa-app-hapa-aarons-corner) · [Quest Keeper index](http://127.0.0.1:8768/) · [Board binding](.hapa/board.json)
 
+## [Can you verify a moderator’s decision?](https://calderwong.github.io/hapa-aarons-corner/learn/)
+
+Follow a real r/science repost notice about LHS 1140b. Change what a search model can see, inspect the exact weights and try a proposed independent check. The guide connects the case to appeals, contributor credit, funding and how teams could compare releases. It distinguishes what is visible in public records from the experiment and the proposed product.
+
+[Read the nine-page PDF](https://calderwong.github.io/hapa-aarons-corner/learn/field-guide.pdf) · [Sources and reproduction](docs/moderation-lab/README.md) · [Editable Hapa Flowcraft diagrams](https://github.com/calderwong/hapa-aarons-corner/tree/main/web/learn/flows)
+
 ## Development objectives
 
 [Read the owner objectives](https://calderwong.github.io/hapa-aarons-corner/#development-objectives) · [Fork Project Seed](https://github.com/calderwong/hapa-aarons-corner/fork) · [Run a comparison](docs/BENCHMARK.md)

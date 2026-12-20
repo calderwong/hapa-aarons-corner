@@ -38,6 +38,7 @@ function parse(src){
     let url=a.getAttribute('href')
     if(url.startsWith('#'))return
     if(url===docs.binding.pages+'#development-objectives'){a.href='#development-objectives';return}
+    if(url===docs.binding.pages+'learn/'){a.href='./learn/';return}
     if(url==='BENCHMARK.md'||url==='docs/BENCHMARK.md'){a.href='#doc/benchmark';return}
     if(url===docs.binding.publicBoard&&pages){a.href='./board/';return}
     if(pages&&url.startsWith('http://')){a.removeAttribute('href');return}

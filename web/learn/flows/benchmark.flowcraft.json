@@ -1,0 +1,195 @@
+{
+  "format": "flowcraft",
+  "version": 6,
+  "id": "benchmark",
+  "title": "How teams learn from a missed match",
+  "description": "Benchmark the delivery process from a fixed fork through a reviewed release and a revised test. Changing the rules during a run invalidates the comparison.",
+  "nodes": [
+    {
+      "id": "baseline",
+      "type": "data",
+      "label": "01  /  SEED\nFreeze a baseline\nRule · budget · cases",
+      "notes": "Independent human–agent teams fork the same version of the brief, measure the same tasks and predeclare comparison conditions.",
+      "x": 28,
+      "y": 78,
+      "w": 292,
+      "h": 130,
+      "color": "teal",
+      "status": "none"
+    },
+    {
+      "id": "build",
+      "type": "process",
+      "label": "02  /  BUILD\nRecord attempts\nCode · tests · time",
+      "notes": "Capture unsuccessful attempts, tools, labor, inference cost and security findings alongside working changes.",
+      "x": 386,
+      "y": 78,
+      "w": 292,
+      "h": 130,
+      "color": "blue",
+      "status": "none"
+    },
+    {
+      "id": "release",
+      "type": "decision",
+      "label": "03  /  RELEASE\nCheck the change\nReplay and rollback",
+      "notes": "A separate evaluator checks acceptance and holdout cases with rollback available. Label a prototype honestly and await authorization before release.",
+      "x": 744,
+      "y": 78,
+      "w": 292,
+      "h": 130,
+      "color": "blue",
+      "status": "none"
+    },
+    {
+      "id": "next",
+      "type": "data",
+      "label": "06  /  REPEAT\nPublish next seed\nTrace the merged lesson",
+      "notes": "Retain dissent and prior results. Only a reviewed change enters a new baseline with a repeat run and explicit limits on comparisons.",
+      "x": 28,
+      "y": 308,
+      "w": 292,
+      "h": 130,
+      "color": "teal",
+      "status": "none"
+    },
+    {
+      "id": "review",
+      "type": "process",
+      "label": "05  /  REVIEW\nTest a remedy\nMeasure new failures",
+      "notes": "Compare retrieval alone with evidence checks on independent cases. Check for a shift from false restrictions to excessive deferral.",
+      "x": 386,
+      "y": 308,
+      "w": 292,
+      "h": 130,
+      "color": "teal",
+      "status": "none"
+    },
+    {
+      "id": "measure",
+      "type": "data",
+      "label": "04  /  OBSERVE\nCount outcomes\nMisses · errors · hours",
+      "notes": "Collect release outcomes with denominators, appeals and operational costs. Keep private activity and sensitive case material out of public telemetry.",
+      "x": 744,
+      "y": 308,
+      "w": 292,
+      "h": 130,
+      "color": "amber",
+      "status": "none"
+    }
+  ],
+  "edges": [
+    {
+      "id": "baseline-build",
+      "from": "baseline",
+      "to": "build",
+      "fromPort": "right",
+      "toPort": "left",
+      "label": "",
+      "color": "teal",
+      "dashed": false
+    },
+    {
+      "id": "build-release",
+      "from": "build",
+      "to": "release",
+      "fromPort": "right",
+      "toPort": "left",
+      "label": "",
+      "color": "teal",
+      "dashed": false
+    },
+    {
+      "id": "release-measure",
+      "from": "release",
+      "to": "measure",
+      "fromPort": "bottom",
+      "toPort": "top",
+      "label": "",
+      "color": "teal",
+      "dashed": false
+    },
+    {
+      "id": "measure-review",
+      "from": "measure",
+      "to": "review",
+      "fromPort": "left",
+      "toPort": "right",
+      "label": "",
+      "color": "teal",
+      "dashed": false
+    },
+    {
+      "id": "review-next",
+      "from": "review",
+      "to": "next",
+      "fromPort": "left",
+      "toPort": "right",
+      "label": "",
+      "color": "teal",
+      "dashed": false
+    },
+    {
+      "id": "next-baseline",
+      "from": "next",
+      "to": "baseline",
+      "fromPort": "top",
+      "toPort": "bottom",
+      "label": "",
+      "color": "teal",
+      "dashed": false
+    }
+  ],
+  "assets": [],
+  "lighting": {
+    "nodes": {
+      "mode": "solid",
+      "colorMode": "palette",
+      "color": "#35e5ff",
+      "color2": "#b77cff",
+      "intensity": 60,
+      "spread": 10,
+      "width": 1.6,
+      "min": 35,
+      "max": 100,
+      "speed": 0.6,
+      "duty": 50,
+      "phase": 0
+    },
+    "edges": {
+      "mode": "pulse",
+      "colorMode": "custom",
+      "color": "#35e5ff",
+      "color2": "#b77cff",
+      "intensity": 65,
+      "spread": 9,
+      "width": 1.8,
+      "min": 35,
+      "max": 100,
+      "speed": 0.6,
+      "duty": 50,
+      "phase": 0
+    }
+  },
+  "voice": {
+    "playback": "click"
+  },
+  "space": {
+    "mode": "2d",
+    "yaw": -28,
+    "pitch": 32,
+    "zoom": 1,
+    "panX": 0,
+    "panY": 0,
+    "focusX": 0,
+    "focusY": 0,
+    "focusZ": 0,
+    "depth": 24,
+    "grid": true
+  },
+  "view": {
+    "x": 0,
+    "y": 0,
+    "k": 1
+  }
+}

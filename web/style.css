@@ -33,6 +33,9 @@ article table{font:14px/1.6 system-ui;border-collapse:collapse;width:100%;min-wi
 #stats .cta{width:100%}
 @media(min-width:1121px){#layout{grid-template-columns:minmax(235px,20%) minmax(0,1fr) minmax(278px,21%)}}
 @media(max-width:760px){#stats{max-width:440px}}
+.field-guide{display:grid;gap:6px;background:#103d35;color:#fcfaf4;padding:20px 24px;border-radius:13px;text-decoration:none;margin-top:-12px;font-size:14px}
+.field-guide .label{color:#f7c597}.field-guide strong{font:600 22px/1.2 var(--serif);letter-spacing:-.5px}
+.field-guide:hover{color:#fff}.field-guide:hover strong{text-decoration:underline;text-underline-offset:4px}
 #objectives{margin:26px 0 34px}
 #objectives .label a{text-decoration:none}
 .objective{display:flex;gap:16px;padding:18px 0;border-bottom:1px solid var(--line)}

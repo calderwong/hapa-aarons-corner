@@ -1,6 +1,7 @@
 import fs from 'node:fs'
 import path from 'node:path'
 import assert from 'node:assert/strict'
+import {learningAssets,learningFile} from './learning-assets.mjs'
 import {read,bind,md,digest} from './model.mjs'
 import {documents,project} from './data.mjs'
 
@@ -27,6 +28,7 @@ function put(file,contents){
  fs.mkdirSync(path.dirname(target),{recursive:true})
  fs.writeFileSync(target,contents,{flag:'wx'})
 }
+for(const file of learningAssets.keys())put(file,learningFile(file))
 put('.nojekyll','')
 put('edition.json',JSON.stringify(docs))
 put('tasks.json',JSON.stringify(view))

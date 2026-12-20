@@ -1,6 +1,7 @@
 import http from 'node:http'
 import {randomBytes,timingSafeEqual} from 'node:crypto'
 import {pathToFileURL} from 'node:url'
+import {learningAssets,learningFile} from './learning-assets.mjs'
 import {read} from './model.mjs'
 import {board,health,documents,capabilities,io,observe} from './data.mjs'
 const assets={'/':['index.html','text/html'],'/app.js':['app.js','text/javascript'],'/style.css':['style.css','text/css'],'/vendor/marked.js':['vendor/marked.js','text/javascript'],'/vendor/purify.js':['vendor/purify.js','text/javascript']}
@@ -13,8 +14,8 @@ export function makeServer(token=process.env.AC_API_TOKEN){
   res.setHeader('X-Content-Type-Options','nosniff')
   res.setHeader('Referrer-Policy','no-referrer')
   function send(code,value,mime='application/json'){
-    const body=mime==='application/json'?JSON.stringify(value):value
-    res.writeHead(code,{'Content-Type':mime+'; charset=utf-8'})
+    const body=mime==='application/json'&&!Buffer.isBuffer(value)?JSON.stringify(value):value
+    res.writeHead(code,{'Content-Type':mime+(mime==='application/pdf'?'':'; charset=utf-8')})
     res.end(body)
     if(code===200&&path!=='/v1/io'&&path.startsWith('/v1/'))observe('Reader → client · '+path.split('/').slice(0,3).join('/'),Buffer.byteLength(body),performance.now()-start,'response issued')
   }
@@ -32,6 +33,12 @@ export function makeServer(token=process.env.AC_API_TOKEN){
     }
     if(req.method!=='GET')return send(405,{error:'read_only'})
     if(path==='/health')return send(200,health)
+    if(path==='/learn'){
+      res.writeHead(308,{Location:'/learn/'})
+      return res.end()
+    }
+    const guide=path==='/learn/'?'learn/index.html':path.slice(1)
+    if(learningAssets.has(guide))return send(200,learningFile(guide),learningAssets.get(guide))
     if(Object.hasOwn(assets,path)){
       const [file,mime]=assets[path]
       return send(200,read('web/'+file),mime)
