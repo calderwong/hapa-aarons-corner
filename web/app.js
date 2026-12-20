@@ -8,7 +8,8 @@ const labels={backlog:'Backlog',ready:'Ready',in_progress:'In progress',blocked:
 const date=s=>s?new Date(s).toLocaleString([], {month:'short',day:'numeric',hour:'numeric',minute:'2-digit'}):'No reading'
 const root='aarons-corner'
 let docs,data,chapters,byId,byKey,locations={},terms=[],active,scope,detailKey,pending=false
-let filters={search:'',type:'',status:'',gate:''}
+const emptyFilters=()=>({search:'',type:'',status:'',gate:''})
+let filters=emptyFilters()
 const names={readme:'Repository guide',adoption:'Hapa standard',operations:'Operations',provenance:'Attribution',agents:'Agent guide'}
 async function get(path){
   if(pages){
@@ -87,14 +88,33 @@ function navigation(){
  const nav=(key,txt,n='',cls='')=>'<a class="'+cls+((active===key||scope>0&&chapters[scope]?.key===key)?' active':'')+'" href="#'+key+'">'+(n?'<span>'+n+'</span>':'')+esc(txt)+'</a>'
  $('nav').innerHTML='<h3>Requirements</h3>'+chapters.map((ch,i)=>(i===7?'<h3>Appendices</h3>':'')+nav(ch.key,ch.title.replace(/^([1-6]|Appendix [ABC]) /,''),i===0?'◉':i<7?'0'+i:'ABC'[i-7])+(i===5&&scope===5?ch.domains.map(([k,s])=>nav(k,s,'','domain')).join(''):'')).join('')+'<h3>Project documents</h3>'+Object.entries(names).map(([k,v])=>nav('doc/'+k,v)).join('')
 }
+function requirementTotal(){
+ return Object.values(data.requirements).reduce((sum,n)=>sum+n,0)
+}
+function statusPanel(){
+ const requirements=requirementTotal()
+ const other=data.total-requirements
+ const cell=(scope,state,n)=>`<td><button data-scope="${scope}" data-status="${state}" aria-label="${labels[state]||'Total'} · ${n} ${scope==='allAC'?'requirements':'tasks across all types'}">${n}</button></td>`
+ const rows=Object.entries(data.counts).filter(([k,v])=>k!=='unknown'||v)
+   .map(([k,n])=>`<tr><th scope="row"><span class="badge ${k}">${labels[k]}</span></th>${cell('allAC',k,data.requirements[k])}${cell('',k,n)}</tr>`).join('')
+ return `<div class="label">Requirements</div>
+   <div class="big">${data.verified} <span>/ ${requirements}</span></div>
+   <p>Verified and done</p>
+   <progress class="track" value="${data.verified}" max="${requirements}" aria-label="Verified requirements"></progress>
+   <table class="breakdown" aria-label="Requirements compared with all project tasks">
+    <thead><tr><th scope="col">Status</th><th scope="col">Requirements</th><th scope="col">All tasks</th></tr></thead>
+    <tbody>${rows}</tbody>
+    <tfoot><tr><th scope="row">Total</th>${cell('allAC','',requirements)}${cell('','',data.total)}</tr></tfoot>
+   </table>
+   <p>All tasks include <button class="subset" data-scope="allAC">${requirements} requirements</button> and <button class="subset" data-scope="other">${other} other tasks</button>.</p>
+   <button class="cta" data-scope="">Browse all ${data.total} tasks →</button>`
+}
 function telemetry(){
  $('mode').textContent=data.mode==='live'?(data.missing?'Partial':'Live'):(data.mode==='snapshot'?'Snapshot':'Stale')
  $('mode').classList.toggle('warn',data.mode!=='live'||!!data.missing)
  $('notice').textContent=(data.error||(pages?'Published snapshot · '+new Date(data.checked).toLocaleDateString()+' · Read only':''))+(data.missing?' '+data.missing+' mapped tasks missing. Status unknown.':'')
  $('count').textContent=data.total
- $('stats').innerHTML='<div class="label">Requirements</div><div class="big">'+data.verified+' <span>/ 185</span></div><p>Verified and done</p><progress class="track" value="'+data.verified+'" max="185" aria-label="Verified requirements"></progress>'+
- Object.entries(data.requirements).filter(([k,v])=>v||k!=='unknown').map(([k,v])=>'<button class="statline" data-status="'+k+'"><span class="badge '+k+'">'+labels[k]+'</span><strong>'+v+'</strong></button>').join('')+
- '<a class="cta" href="#board">Browse all '+data.total+' tasks →</a><p>'+data.counts.in_progress+' in progress · '+data.counts.review+' in review across the board</p>'
+ $('stats').innerHTML=statusPanel()
  $('insight').innerHTML='<section><div class="label">Board source</div>'+external(pages?'./board/':docs.binding.publicBoard,'Public board')+external(docs.binding.url,'GitHub board')+(pages?external('https://github.com/'+docs.binding.repository,'Repository'):external(docs.binding.live,'Overwatch Kanban')+external('http://127.0.0.1:8768/','Quest Keeper'))+'<p>Last task update<br>'+date(data.updated)+'</p><p>'+(pages?'Snapshot':'Checked')+' '+date(data.checked)+'<br>Publication · '+esc(data.publication)+'</p></section><section><div class="label">Edition</div><p>185 requirements · 70 proposals<br>19 architecture decisions<br>32 scenarios · 16 epics</p><p>SHA-256 · '+data.edition.slice(0,12)+'</p></section>'
 }
 function select(id,title,choices){
@@ -102,15 +122,15 @@ function select(id,title,choices){
 }
 function showRows(){
  const q=filters.search.trim().toLowerCase()
- const rows=data.tasks.filter(t=>(!filters.status||t.column===filters.status)&&(!filters.type||(filters.type==='allAC'?t.key.startsWith('AC-'):t.type===filters.type))&&(!filters.gate||t.gate===filters.gate)&&(!q||[t.key,t.id,t.vt,t.title,t.description,...t.acceptance].join(' ').toLowerCase().includes(q)))
+ const rows=data.tasks.filter(t=>(!filters.status||t.column===filters.status)&&(!filters.type||(filters.type==='allAC'?t.key.startsWith('AC-'):filters.type==='other'?!t.key.startsWith('AC-'):t.type===filters.type))&&(!filters.gate||t.gate===filters.gate)&&(!q||[t.key,t.id,t.vt,t.title,t.description,...t.acceptance].join(' ').toLowerCase().includes(q)))
  $('found').textContent=rows.length+' of '+data.total+' mapped tasks'+(data.additional?' · '+data.additional+' additional owner items':'')
  $('rows').innerHTML=rows.map(t=>'<button class="row" data-key="'+t.key+'"><div><span class="key">'+t.key+' &nbsp; / &nbsp; '+t.gate+' · '+t.type+'</span><strong>'+esc(t.title)+'</strong></div><span class="badge '+t.column+'">'+labels[t.column]+(t.waiting.length?' · '+t.waiting.length+' waiting':'')+'</span></button>').join('')||'<p>No tasks match these filters.</p>'
 }
 function boardPage(){
  const values=k=>Object.fromEntries([...new Set(data.tasks.map(t=>t[k]))].sort().map(v=>[v,v[0].toUpperCase()+v.slice(1)]))
- $('page').innerHTML='<div class="label">Aaron’s Corner / Quest Keeper</div><h1>Project tasks</h1><p class="muted">Inspect a task to see its acceptance check, dependencies and source.</p><div class="tools"><label class="search"><input id="search" aria-label="Search tasks" placeholder="Find a task…" value="'+esc(filters.search)+'"></label>'+select('type','All types',{allAC:'All 185 requirements',...values('type')})+select('status','All states',labels)+select('gate','All gates',values('gate'))+'<button id="clear">Reset</button></div><p class="muted" id="found"></p><div id="rows"></div>'
+ $('page').innerHTML='<div class="label">Aaron’s Corner / Quest Keeper</div><h1>Project tasks</h1><p class="muted">Inspect a task to see its acceptance check, dependencies and source.</p><div class="tools"><label class="search"><input id="search" aria-label="Search tasks" placeholder="Find a task…" value="'+esc(filters.search)+'"></label>'+select('type','All types',{allAC:'All '+requirementTotal()+' requirements',other:'Other tasks',...values('type')})+select('status','All states',labels)+select('gate','All gates',values('gate'))+'<button id="clear">Reset</button></div><p class="muted" id="found"></p><div id="rows"></div>'
  for(const k of ['type','status','gate','search'])$(k).oninput=()=>{filters[k]=$(k).value;showRows()}
- $('clear').onclick=()=>{filters={};boardPage()}
+ $('clear').onclick=()=>{filters=emptyFilters();boardPage()}
  showRows()
 }
 function readerPage(i,hash){
@@ -198,9 +218,13 @@ $('nav').onclick=e=>{if(e.target.closest('a')){$('left').classList.remove('open'
 $('detail').onclose=()=>{if(location.hash.startsWith('#task/'))history.replaceState(null,'','#board')}
 $('io').ontoggle=async()=>{if($('io').open)try{$('log').innerHTML=(await get('/v1/io')).slice(0,8).map(x=>'<p>'+esc(x.route)+'<br>'+date(x.time)+' · '+Math.round(x.bytes/1024)+' KiB · '+x.ms+' ms · '+esc(x.state)+'</p>').join('')}catch{$('log').textContent='Traffic unavailable'}}
 document.addEventListener('click',e=>{
- const b=e.target.closest('[data-key]'),s=e.target.closest('[data-status]')
+ const b=e.target.closest('[data-key]'),s=e.target.closest('[data-scope]')
  if(b)inspect(b.dataset.key)
- if(s){filters={type:'allAC',status:s.dataset.status};if(location.hash==='#board')boardPage();else location.hash='board'}
+ if(s){
+   filters={...emptyFilters(),type:s.dataset.scope,status:s.dataset.status||''}
+   if(location.hash==='#board'){boardPage();window.scrollTo(0,0)}
+   else location.hash='board'
+ }
 })
 document.addEventListener('keydown',e=>{
  if(e.key==='/'&&!['INPUT','SELECT'].includes(e.target.tagName)&&!$('detail').open){e.preventDefault();$('left').classList.add('open');$('query').focus()}

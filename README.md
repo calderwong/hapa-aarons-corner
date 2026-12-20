@@ -16,7 +16,7 @@ Use Node.js 22 or later. Run `npm start` in this checkout, then open [Project Se
 
 1. Press **/** to search for a phrase or an ID such as **AC-CHR-004** or **VT-CHR-004**. On phones use the menu.
 2. Choose a chapter or search result. Select its status badge to see the exact board item, next action, acceptance check, blockers, decision status and GitHub link. **Task link** opens a bookmarkable reader view such as [the appeal task](http://127.0.0.1:8787/#task/AC-CHR-004).
-3. In **Tasks**, combine type, delivery gate and state. Select a row and use **Read source** to return to the document. The right panel counts only the 185 baseline items. A verified item needs Done and passed evidence.
+3. In **Tasks**, combine type, delivery gate and state. Select a row and use **Read source** to return to the document. The right panel compares requirements with all mapped tasks, including those same requirements. Select a count to filter by scope and status. **Other tasks** excludes requirements. **Browse all** clears the filters. Verified requirements need Done and passed evidence.
 4. Refresh manually or leave the page visible for the minute refresh. An open inspector keeps its current reading. The **Snapshot** label identifies the saved fallback when the local owner is unreachable. GitHub publication is separate from a live reading.
 
 ## What belongs here
