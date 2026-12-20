@@ -1,8 +1,19 @@
 {
-  "name": "hapa-aarons-corner", "version":"0.1.0","private":true,"type":"module",
-  "engines":{"node":">=22"},
-  "scripts":{
-    "start":"node scripts/server.mjs","desktop":"electron scripts/desktop.cjs","cli":"node scripts/cli.mjs",
-    "test":"node tests/check.mjs","test:browser":"node tests/browser.mjs","sync":"node scripts/sync.mjs"
+  "name": "hapa-aarons-corner",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "engines": {
+    "node": ">=22"
+  },
+  "scripts": {
+    "start": "node scripts/server.mjs",
+    "desktop": "electron scripts/desktop.cjs",
+    "cli": "node scripts/cli.mjs",
+    "test": "node tests/check.mjs",
+    "test:browser": "node tests/browser.mjs",
+    "sync": "node scripts/sync.mjs",
+    "build:pages": "node scripts/pages.mjs",
+    "test:pages": "node tests/pages.mjs"
   }
 }

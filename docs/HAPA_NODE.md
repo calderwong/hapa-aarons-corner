@@ -1,10 +1,10 @@
 # Hapa node adoption
 
-**Aaron’s Corner · Project Seed** targets the Base Hapa Node standard 0.1.0-draft.1. The application is a private reader and planning node. It does not implement the proposed forum. Full conformance remains unassessed.
+**Aaron’s Corner · Project Seed** targets the Base Hapa Node standard 0.1.0-draft.1. The application is a public reader and planning node. It does not implement the proposed forum. Full conformance remains unassessed.
 
 ## Identity and authority
 
-Stable node hapa-aarons-corner · Repository calderwong/hapa-aarons-corner · numeric ID 1504790625 · Board hapa-app-hapa-aarons-corner. CJ requested a new repository, a typed board and this reader on 20 December 2026. Source checkpoint 8ec32c700228fb2771bcc8481765da09a306633b was read back from private main. The project branch is codex/project-seed. Public release and visibility changes are separate decisions.
+Stable node hapa-aarons-corner · Repository calderwong/hapa-aarons-corner · numeric ID 1504790625 · Board hapa-app-hapa-aarons-corner. CJ requested a new repository, a typed board and this reader on 20 December 2026. Source checkpoint 8ec32c700228fb2771bcc8481765da09a306633b is the sanitized source baseline. The owner authorized publication of the reader, repository and filtered board. Original personal source addresses and author contact details remain outside this edition.
 
 [Standard pin](../hapa-standard.json) · [Normative mirror](standards/base-hapa-node/0.1.0-draft.1/STANDARD.md) · [Release manifest](standards/base-hapa-node/0.1.0-draft.1/release.json) · [Canonical source](https://github.com/calderwong/hapa-second-brain-node/tree/main/docs/standards/base-hapa-node/0.1.0-draft.1)
 
@@ -24,7 +24,7 @@ Stable node hapa-aarons-corner · Repository calderwong/hapa-aarons-corner · nu
 
 Git owns the requirements, mappings, application and checked snapshot. The working tree is staging. Overwatch owns the private event ledger. Quest Keeper and the GitHub branch are projections. All are separate from personal source conversations. The server holds sessions and a bounded diagnostic ring in memory only. No original media, model weights, personal training data or settlement credentials belong here. Restore source from the same private remote and recover the owner log separately. Keep missing mappings unresolved. Verify the SHA-256 source binding before rendering or syncing.
 
-The node retains an offline draft bundle. Compare release hashes and schemas manually before adopting an update. No new updater or scheduler is configured by this reader. The existing owner runs repository publication. At retirement pause the scoped publisher, preserve authenticated owner history and mappings, remove credentials from the service environment and record the replacement. Retain historical links.
+The node retains an offline draft bundle. Compare release hashes and schemas manually before adopting an update. No new updater or scheduler is configured by this reader. Public snapshots undergo manual review. The private publisher is paused for this project. At retirement pause the scoped publisher, preserve authenticated owner history and mappings, remove credentials from the service environment and record the replacement. Retain historical links.
 
 ## Evidence plan
 
@@ -38,5 +38,5 @@ On 20 December 2026, the [reader build](https://github.com/calderwong/hapa-aaron
 
 - Quest Keeper returned `up_to_protocol` for the board. A second source reconciliation proposed zero additions. No dependency cycle or unknown prerequisite was reported.
 - The 369 linked cards span eight typed tracks. Only [Project Seed](https://github.com/calderwong/hapa-aarons-corner/blob/hapa-board/README.md#ac-c92ac189-3cb3-4693-9db4-ade31047e869) was marked done. The 368 remaining cards include all 185 catalog obligations. No policy or architecture decision was accepted.
-- The private GitHub board JSON and local snapshot had matching SHA-256 `19413e4158f232614714474558d9a116ea4393bcddff3eb4d43ad131e0c86667`. This is a historical checkpoint. The live board may change.
+- The published GitHub board JSON (with the sanitized source commit reference) and local snapshot had matching SHA-256 `9044f263ea558dac44534ec6e7d00c00dbcf0b87746361ff2eaee25ffb3a74f8`. This is a historical checkpoint. The live board may change.
 - Node checks covered the document and standard hashes, task mapping, API/session boundaries, simulated outages and incomplete readings. Chromium covered desktop and phone-sized layouts, search, every catalog and appendix badge count, task links, filters, a simulated review state and session recovery. A hidden Electron load displayed 369 tasks on macOS. These checks did not run forum scenarios, test physical phones or certify full node conformance.

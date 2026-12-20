@@ -27,7 +27,7 @@ Health is public on loopback. Other JSON reads require a bearer passed through A
 - **Owner** · hapa-overwatch-kanban
 - **Project** · hapa-app-hapa-aarons-corner
 - **Workflow** · hapa.work-tracks/v1 on hapa-overwatch-kanban/0.1.0
-- **Projection** · hapa.repository-board/v1 on the private hapa-board branch
+- **Projection** · hapa.repository-board/v1 on the public hapa-board branch
 
 One Overwatch task maps to one scoped source key. Type is encoded in workTracks, lane and type tags, and recorded as taskType on creation. The installed engine projects workTracks. An explicit verification gate requires Done and recorded evidence for each prerequisite. Proposal references are associations, not blanket dependencies. The 4 governance choices have independent decision cards. An outcome stays unset until reviewed. Overlapping proposals call for a disposition, avoiding a second implementation obligation. The AC acceptance key VT points to the same task. The initial mapping includes a separate card per architecture decision, package, scenario and standard check.
 
@@ -35,7 +35,7 @@ Set HAPA_OVERWATCH_KANBAN_ROOT to the existing owner checkout on the Nexus. Use 
 
 For a revised specification, retain historical IDs and versions. Review the digest, parser expectations, proposed changed scope, acceptance checks, evidence and affected task dependencies together. Allocate new opaque IDs once for genuinely new work and persist them in the mapping. Use owner update events for existing scope. Do not overwrite the initial event or silently change a previously reviewed gate. The sync command is scoped to this edition.
 
-Overwatch monitors this project’s private repository binding. It checks numeric identity and visibility, publishes a filtered tree on change, and verifies the ref. Inspect with `node bin/repository-board.mjs status hapa-app-hapa-aarons-corner` in the owner checkout. Use its pause, resume or sync operations as appropriate. On a changed or foreign branch stop and reconcile, never force-push. The owner’s rate and storage budgets apply. Refresh main’s offline snapshot only from the reviewed projection and check its source digest, mapping coverage and privacy first. A successful local read does not imply current GitHub publication.
+The automatic Overwatch publisher requires a private destination. Keep that binding paused for this public repository. Follow the [publication guide](PUBLISHING.md) to refresh the reviewed board and static site. A live local reading can be newer than the website.
 
 ## Failure handling and telemetry
 

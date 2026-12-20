@@ -1,10 +1,16 @@
 # Aaron’s Corner
 
-**Project Seed** is the private Hapa reader and planning workspace for a decentralized discussion commons. Start with the [full functional and technical requirements](docs/Aarons_Corner_Full_Requirements_2026-12-20.md). The discussion network itself remains a proposed product.
+**Project Seed** is the Hapa reader and planning workspace for a decentralized discussion commons. Start with the [full functional and technical requirements](docs/Aarons_Corner_Full_Requirements_2026-12-20.md). The discussion network itself remains a proposed product.
+
+[**Open Project Seed**](https://calderwong.github.io/hapa-aarons-corner/) · [**Open the board**](https://calderwong.github.io/hapa-aarons-corner/board/) · [Board publication guide](docs/PUBLISHING.md)
 
 [Read the GitHub board](https://github.com/calderwong/hapa-aarons-corner/tree/hapa-board) · [Live Overwatch board](http://127.0.0.1:5181/?project=hapa-app-hapa-aarons-corner) · [Quest Keeper index](http://127.0.0.1:8768/) · [Board binding](.hapa/board.json)
 
-## Start reading
+## Read on the web
+
+Open either page above without a login or installation. Both views use the same dated, read-only export. Choose a board card to inspect the task in the reader. Choose a requirement badge to jump back to that exact card. The local reader can also consult the live owner.
+
+## Read locally
 
 Use Node.js 22 or later. Run `npm start` in this checkout, then open [Project Seed](http://127.0.0.1:8787/). The web reader works without a dependency install. The optional desktop surface uses an existing Electron executable. See [Operations](docs/OPERATIONS.md).
 
@@ -27,4 +33,4 @@ Overwatch owns one append-only board. Quest Keeper discovers the node and aggreg
 - [Agent instructions](AGENTS.md) · [Node manifest](hapa-node.json) · [Standard pin](hapa-standard.json) · [Work mapping](.hapa/tasks.json)
 - [Hapa front door](https://github.com/calderwong/hapa) · [Quest Keeper](https://github.com/calderwong/hapa-quest-keeper) · [Overwatch](https://github.com/calderwong/hapa-overwatch-kanban)
 
-The project is owner-private. The original document includes owner-scoped links. The adjacent private review is intentionally outside this repository. No public license or public launch is implied.
+This repository is public. Personal source links, private reviews, local evidence and the coordination log remain outside the publication. Third-party licenses are preserved. Public visibility does not grant a new software license.

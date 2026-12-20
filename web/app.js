@@ -1,4 +1,5 @@
 'use strict'
+const pages=document.documentElement.dataset.pages==='true'
 const $=id=>document.getElementById(id)
 const esc=x=>String(x??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]))
 const external=(href,name)=>'<a rel="noreferrer" target="_blank" href="'+esc(href)+'">'+esc(name)+' ↗</a>'
@@ -10,6 +11,15 @@ let docs,data,chapters,byId,byKey,locations={},terms=[],active,scope,detailKey,p
 let filters={search:'',type:'',status:'',gate:''}
 const names={readme:'Repository guide',adoption:'Hapa standard',operations:'Operations',provenance:'Attribution',agents:'Agent guide'}
 async function get(path){
+  if(pages){
+    const resource={'/v1/docs':'edition.json','/v1/board':'tasks.json'}[path]
+    if(!resource)throw Error('Unavailable on Pages')
+    const response=await fetch('./'+resource,{cache:'no-cache'})
+    if(!response.ok)throw Error('Missing public snapshot')
+    const result=await response.json()
+    if(path==='/v1/board'&&result.edition!==docs.binding.digest)throw Error('Edition changed. Reload the page.')
+    return result
+  }
   let r=await fetch(path)
   if(r.status===401){
     const session=await fetch('/session',{method:'POST',headers:{'X-Seed-Intent':'read'}})
@@ -26,6 +36,9 @@ function parse(src){
   el.querySelectorAll('a[href]').forEach(a=>{
     let url=a.getAttribute('href')
     if(url.startsWith('#'))return
+    if(url===docs.binding.publicBoard&&pages){a.href='./board/';return}
+    if(pages&&url.startsWith('http://')){a.removeAttribute('href');return}
+    if(location.hash==='#doc/operations'&&url==='PUBLISHING.md')url='docs/'+url
     if(url.startsWith('docs/Aarons_Corner_Full')){a.href='#'+root;return}
     if(!/^https:\/\//.test(url)){
       if(location.hash==='#doc/adoption'||location.hash==='#doc/provenance')url=url.startsWith('../')?url.slice(3):/^(http|#)/.test(url)?url:'docs/'+url
@@ -77,12 +90,12 @@ function navigation(){
 function telemetry(){
  $('mode').textContent=data.mode==='live'?(data.missing?'Partial':'Live'):(data.mode==='snapshot'?'Snapshot':'Stale')
  $('mode').classList.toggle('warn',data.mode!=='live'||!!data.missing)
- $('notice').textContent=(data.error||'')+(data.missing?' '+data.missing+' mapped tasks missing. Status unknown.':'')
+ $('notice').textContent=(data.error||(pages?'Published snapshot · '+new Date(data.checked).toLocaleDateString()+' · Read only':''))+(data.missing?' '+data.missing+' mapped tasks missing. Status unknown.':'')
  $('count').textContent=data.total
  $('stats').innerHTML='<div class="label">Requirements</div><div class="big">'+data.verified+' <span>/ 185</span></div><p>Verified and done</p><progress class="track" value="'+data.verified+'" max="185" aria-label="Verified requirements"></progress>'+
  Object.entries(data.requirements).filter(([k,v])=>v||k!=='unknown').map(([k,v])=>'<button class="statline" data-status="'+k+'"><span class="badge '+k+'">'+labels[k]+'</span><strong>'+v+'</strong></button>').join('')+
  '<a class="cta" href="#board">Browse all '+data.total+' tasks →</a><p>'+data.counts.in_progress+' in progress · '+data.counts.review+' in review across the board</p>'
- $('insight').innerHTML='<section><div class="label">Board source</div>'+external(docs.binding.live,'Overwatch Kanban')+external(docs.binding.url,'GitHub board')+external('http://127.0.0.1:8768/','Quest Keeper')+'<p>Last task update<br>'+date(data.updated)+'</p><p>Checked '+date(data.checked)+'<br>Publication · '+esc(data.publication)+'</p></section><section><div class="label">Edition</div><p>185 requirements · 70 proposals<br>19 architecture decisions<br>32 scenarios · 16 epics</p><p>SHA-256 · '+data.edition.slice(0,12)+'</p></section>'
+ $('insight').innerHTML='<section><div class="label">Board source</div>'+external(pages?'./board/':docs.binding.publicBoard,'Public board')+external(docs.binding.url,'GitHub board')+(pages?external('https://github.com/'+docs.binding.repository,'Repository'):external(docs.binding.live,'Overwatch Kanban')+external('http://127.0.0.1:8768/','Quest Keeper'))+'<p>Last task update<br>'+date(data.updated)+'</p><p>'+(pages?'Snapshot':'Checked')+' '+date(data.checked)+'<br>Publication · '+esc(data.publication)+'</p></section><section><div class="label">Edition</div><p>185 requirements · 70 proposals<br>19 architecture decisions<br>32 scenarios · 16 epics</p><p>SHA-256 · '+data.edition.slice(0,12)+'</p></section>'
 }
 function select(id,title,choices){
  return '<select aria-label="'+title+'" id="'+id+'"><option value="">'+title+'</option>'+Object.entries(choices).map(([k,v])=>'<option value="'+k+'" '+(filters[id]===k?'selected':'')+'>'+esc(v)+'</option>').join('')+'</select>'
@@ -152,7 +165,7 @@ function inspect(key){
  detailKey=key
  const show=k=>{const v=byKey.get(k)||byId.get(k);return v?'<p><button class="cardlink" data-key="'+v.key+'">'+esc(v.key+' · '+v.title)+'</button> · '+labels[v.column]+'</p>':''}
  const anchor=t.type==='standard'?'doc/adoption':t.key==='SEED'?root:t.anchor
- $('record').innerHTML='<div class="label">'+t.key+' / '+t.gate+' · '+t.type+'</div><h2>'+esc(t.title)+'</h2><span class="badge '+t.column+'">'+labels[t.column]+'</span> &nbsp; '+esc(t.priority)+' · '+esc(t.owner||'Unknown')+'<p>'+esc(t.description)+'</p><div class="label">Acceptance</div>'+t.acceptance.map(a=>'<p>'+esc(a)+'</p>').join('')+(t.decision?'<div class="label">Decision · '+esc(t.decision.outcome||'Open')+'</div><p>'+esc(t.decision.options.join(' / '))+'</p>':'')+'<div class="label">Evidence · '+esc(t.verification)+' · '+t.evidence+' references</div><p>'+esc(t.next)+'</p>'+(t.depends.length?'<div class="label">Prerequisites · '+t.waiting.length+' waiting</div>'+t.depends.map(show).join(''):'')+(t.related.length?'<div class="label">Related work</div>'+t.related.map(show).join(''):'')+'<p class="muted">'+esc(t.id)+'<br>'+esc(data.mode)+' · '+date(t.updated)+'</p><div class="actions"><a href="#'+anchor+'" id="source">Read source</a>'+external('https://github.com/'+docs.binding.repository+'/blob/'+docs.binding.branch+'/README.md#'+t.id,'GitHub task')+external(docs.binding.live,'Live board')+external('#task/'+t.key,'Task link')+'</div>'
+ $('record').innerHTML='<div class="label">'+t.key+' / '+t.gate+' · '+t.type+'</div><h2>'+esc(t.title)+'</h2><span class="badge '+t.column+'">'+labels[t.column]+'</span> &nbsp; '+esc(t.priority)+' · '+esc(t.owner||'Unknown')+'<p>'+esc(t.description)+'</p><div class="label">Acceptance</div>'+t.acceptance.map(a=>'<p>'+esc(a)+'</p>').join('')+(t.decision?'<div class="label">Decision · '+esc(t.decision.outcome||'Open')+'</div><p>'+esc(t.decision.options.join(' / '))+'</p>':'')+'<div class="label">Evidence · '+esc(t.verification)+' · '+t.evidence+' references</div><p>'+esc(t.next)+'</p>'+(t.depends.length?'<div class="label">Prerequisites · '+t.waiting.length+' waiting</div>'+t.depends.map(show).join(''):'')+(t.related.length?'<div class="label">Related work</div>'+t.related.map(show).join(''):'')+'<p class="muted">'+esc(t.id)+'<br>'+esc(data.mode)+' · '+date(t.updated)+'</p><div class="actions"><a href="#'+anchor+'" id="source">Read source</a>'+external('https://github.com/'+docs.binding.repository+'/blob/'+docs.binding.branch+'/README.md#'+t.id,'GitHub task')+external((pages?'./board/':docs.binding.publicBoard)+'#'+t.key,'Board card')+(pages?'':external(docs.binding.live,'Live board'))+external('#task/'+t.key,'Task link')+'</div>'
  $('source').onclick=()=>{$('detail').close();if(location.hash==='#'+anchor)route()}
  if(!$('detail').open)$('detail').showModal()
  $('detail').scrollTop=0
@@ -195,4 +208,4 @@ document.addEventListener('keydown',e=>{
 })
 window.addEventListener('hashchange',route)
 refresh(true)
-setInterval(()=>{if(!document.hidden&&!$('detail').open)refresh()},60000)
+setInterval(()=>{if(!pages&&!document.hidden&&!$('detail').open)refresh()},60000)

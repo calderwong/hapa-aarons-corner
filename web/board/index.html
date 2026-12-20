@@ -1,0 +1,32 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Aaron’s Corner · Project board</title>
+<link rel="stylesheet" href="../style.css">
+<link rel="stylesheet" href="./board.css">
+<script defer src="./board.js"></script>
+</head>
+<body>
+<header>
+<a class="logo" href="../">❧ Project Seed</a>
+<nav><a class="active" href="./">Board</a><a href="../">Reader</a><a href="../#board">Tasks</a></nav>
+<a class="github" href="https://github.com/calderwong/hapa-aarons-corner">GitHub ↗</a>
+</header>
+<main>
+<div class="label">Aaron’s Corner &nbsp; / &nbsp; Quest Keeper</div>
+<h1>Project board</h1>
+<p id="status" role="status">Loading published tasks…</p>
+<div class="tools">
+<label class="search"><input id="query" aria-label="Search board" placeholder="Search tasks or IDs…"></label>
+<select id="type" aria-label="Task type"><option value="">All types</option></select>
+<select id="gate" aria-label="Delivery gate"><option value="">All gates</option></select>
+<select id="state" aria-label="Task status"><option value="">All states</option></select>
+<button id="clear">Reset</button>
+</div>
+<div class="summary"><span id="count" aria-live="polite"></span><a href="https://github.com/calderwong/hapa-aarons-corner/tree/hapa-board">Source board ↗</a></div>
+<div id="lanes" aria-label="Task columns" tabindex="0"></div>
+</main>
+</body>
+</html>
