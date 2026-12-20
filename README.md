@@ -4,14 +4,24 @@ Repository-linked Kanban and development strategies. **Read-only published proje
 
 [Project Seed](https://calderwong.github.io/hapa-aarons-corner/) · [Public board](https://calderwong.github.io/hapa-aarons-corner/board/) · [Source repository](https://github.com/calderwong/hapa-aarons-corner) · [Structured board](board.json) · [Portable viewer](board.html)
 
-Source last updated: **2026-12-20T20:32:03.693Z**. Reviewed publication. Local changes require a new snapshot.
+Source last updated: **2026-12-20T21:20:05.704Z**. Reviewed publication. Local changes require a new snapshot.
 
-Owner: `hapa-overwatch-kanban` · 371 events · last event `evt_1797798723693_aaece6af`.
-Source SHA-256: `e94173898655695e0b72738147d24b2a3886917b6b0d1a3c17c32a6a876ca71f`. Private log/history and local evidence are intentionally omitted. Git commits retain publication history; these hashes are commitments, not public evidence of private content.
+Owner: `hapa-overwatch-kanban` · 406 events · last event `evt_1797801605704_1741493e`.
+Source SHA-256: `66eb5ab9085ef3e0915cd1d6aac954125f22b6329bc3a13dfc06afeca86f53dd`. Private log/history and local evidence are intentionally omitted. Git commits retain publication history; these hashes are commitments, not public evidence of private content.
+
+## Development objectives
+
+Each group links to its ten new tasks. Earlier foundations remain in the full board.
+
+**[Human–agent benchmark](https://calderwong.github.io/hapa-aarons-corner/board/#objective/BEN)** — [ADR-20](#ac-96a8bf05-9d38-41f4-826a-a115e901a7f2) · [AC-BEN-001](#ac-09d3d35a-168f-44ad-aa5c-53cf28f671c4) · [AC-BEN-002](#ac-e45bf23b-0415-4f17-b262-b7d07b8ae027) · [AC-BEN-003](#ac-0e475d83-8df2-4030-9759-d5d26844a0df) · [AC-BEN-004](#ac-d7d0fa0b-6356-4562-a52f-42c7c66f7ee2) · [AC-BEN-005](#ac-9f28c179-45a9-4273-bdbf-6a92021e5475) · [AC-BEN-006](#ac-e009f40d-beac-4486-8162-e7babbc142ae) · [AT-33](#ac-ccfa851c-ac99-4338-ac2b-5fb307a67677) · [AT-34](#ac-f2207a0b-a913-4044-a157-e7fd841f60cc) · [EP-17](#ac-2d4d2dec-141d-453b-ae26-73dd10f708f7)
+
+**[Public moderation](https://calderwong.github.io/hapa-aarons-corner/board/#objective/MOD)** — [ADR-21](#ac-f3dce062-fd85-412f-af2f-60ad345cf423) · [AC-MOD-001](#ac-78747903-dc19-4ade-a786-e3dcd86b36df) · [AC-MOD-002](#ac-d5c88e09-fd43-46f6-b2fd-5aeb2a627f8b) · [AC-MOD-003](#ac-8da0a83d-1301-41a7-a076-bc3b625730c3) · [AC-MOD-004](#ac-643812b1-fc7f-4fda-adfd-d504f204541b) · [AC-MOD-005](#ac-a59570e4-2715-4be2-a68e-1d5f0f46df3e) · [AC-MOD-006](#ac-b9df72b3-cfc6-4f58-8d02-10da5d120a2a) · [AT-35](#ac-97da8b14-545a-43f5-bc8e-c87c2939c72e) · [AT-36](#ac-433ca87f-7c21-43ef-9d00-1bc1f0c0c9d8) · [EP-18](#ac-2c700479-a6f5-4ed3-909b-caeb202e7e3b)
+
+**[Learning and value](https://calderwong.github.io/hapa-aarons-corner/board/#objective/VAL)** — [ADR-22](#ac-f3561d30-19c2-4446-bdd1-77febad3af46) · [AC-VAL-001](#ac-342549f6-65e2-4a42-9f48-4cc48586e143) · [AC-VAL-002](#ac-31167a64-ce9e-4b46-8235-d427befd0277) · [AC-VAL-003](#ac-3334371e-0158-4ad3-b0ee-5ff956978fde) · [AC-VAL-004](#ac-2908d54b-6b43-4cc1-9c84-96bded6c8b30) · [AC-VAL-005](#ac-ccef07d5-aa6e-4fc2-9da1-ca86fa347a91) · [AC-VAL-006](#ac-fa5a6c67-0bbe-4b2c-bc80-74d64db60930) · [AT-37](#ac-f70f5388-5c7d-41c3-a584-c22059616695) · [AT-38](#ac-ce4bc67b-8f0b-4d15-bf89-a2c1752051a3) · [EP-19](#ac-b5b6b308-6fc7-458e-a6e2-ccb1d6c79cef)
 
 ## Kanban
 
-### Backlog (368)
+### Backlog (398)
 
 | Task | Tracks | Prerequisites still open |
 | --- | --- | --- |
@@ -383,6 +393,36 @@ Source SHA-256: `e94173898655695e0b72738147d24b2a3886917b6b0d1a3c17c32a6a876ca71
 | [ac-10c345d6-8fda-4322-8a8e-bcec562e798f](#ac-10c345d6-8fda-4322-8a8e-bcec562e798f) HN-UPDATE-02 · updates · Implement inspectable recurring standards, mirror, registration and documentation rec | standard | — |
 | [ac-1097b8e6-9a32-4aef-bb13-a6a8530fc28e](#ac-1097b8e6-9a32-4aef-bb13-a6a8530fc28e) HN-UPDATE-03 · updates · Verify authorized release integrity and continuity across the entire bundle; separate | standard | — |
 | [ac-ef42b604-2842-4128-9613-5e13dec90f03](#ac-ef42b604-2842-4128-9613-5e13dec90f03) HN-UPDATE-04 · updates · Record requirement-level adoption gaps/deviations with owner, reason, scope, target a | standard | — |
+| [ac-96a8bf05-9d38-41f4-826a-a115e901a7f2](#ac-96a8bf05-9d38-41f4-826a-a115e901a7f2) ADR-20 · Comparable runs and independent evaluation | decision | — |
+| [ac-f3dce062-fd85-412f-af2f-60ad345cf423](#ac-f3dce062-fd85-412f-af2f-60ad345cf423) ADR-21 · Public authority and contested actions | decision | — |
+| [ac-f3561d30-19c2-4446-bdd1-77febad3af46](#ac-f3561d30-19c2-4446-bdd1-77febad3af46) ADR-22 · Separate grants for closed use and value return | decision | — |
+| [ac-09d3d35a-168f-44ad-aa5c-53cf28f671c4](#ac-09d3d35a-168f-44ad-aa5c-53cf28f671c4) AC-BEN-001 · Fork a fixed starting point | requirement | — |
+| [ac-e45bf23b-0415-4f17-b262-b7d07b8ae027](#ac-e45bf23b-0415-4f17-b262-b7d07b8ae027) AC-BEN-002 · Declare comparable conditions before work | requirement | ac-09d3d35a-168f-44ad-aa5c-53cf28f671c4: backlog; ac-96a8bf05-9d38-41f4-826a-a115e901a7f2: backlog |
+| [ac-0e475d83-8df2-4030-9759-d5d26844a0df](#ac-0e475d83-8df2-4030-9759-d5d26844a0df) AC-BEN-003 · Trace work from requirement to outcome | requirement | ac-e45bf23b-0415-4f17-b262-b7d07b8ae027: backlog |
+| [ac-d7d0fa0b-6356-4562-a52f-42c7c66f7ee2](#ac-d7d0fa0b-6356-4562-a52f-42c7c66f7ee2) AC-BEN-004 · Return actionable telemetry to teams | requirement | ac-0e475d83-8df2-4030-9759-d5d26844a0df: backlog; ac-e6d5f774-4ac6-43bd-a85d-0668568b8ebb: backlog |
+| [ac-9f28c179-45a9-4273-bdbf-6a92021e5475](#ac-9f28c179-45a9-4273-bdbf-6a92021e5475) AC-BEN-005 · Close the improvement loop safely | requirement | ac-d7d0fa0b-6356-4562-a52f-42c7c66f7ee2: backlog |
+| [ac-e009f40d-beac-4486-8162-e7babbc142ae](#ac-e009f40d-beac-4486-8162-e7babbc142ae) AC-BEN-006 · Merge lessons and repeat the benchmark | requirement | ac-9f28c179-45a9-4273-bdbf-6a92021e5475: backlog; ac-7d75e3b4-74c0-4dd7-a97b-168b41de1f86: backlog; ac-2c17cc0c-ebf8-4f6d-b890-6eb2efac234a: backlog |
+| [ac-78747903-dc19-4ade-a786-e3dcd86b36df](#ac-78747903-dc19-4ade-a786-e3dcd86b36df) AC-MOD-001 · Preserve the public record across providers | requirement | ac-ad6fc008-3285-4ba1-90af-20b08e8a3472: backlog; ac-357f021c-b484-4ef3-acb2-3f96c2091b4d: backlog |
+| [ac-d5c88e09-fd43-46f6-b2fd-5aeb2a627f8b](#ac-d5c88e09-fd43-46f6-b2fd-5aeb2a627f8b) AC-MOD-002 · Delegate routine moderation to public agents | requirement | ac-78747903-dc19-4ade-a786-e3dcd86b36df: backlog; ac-6c4b3a18-ffa4-4d58-afb7-bb00ab117db3: backlog; ac-89f71644-1f7b-4d2a-8d1a-c1c930c860aa: backlog; ac-f3dce062-fd85-412f-af2f-60ad345cf423: backlog |
+| [ac-8da0a83d-1301-41a7-a076-bc3b625730c3](#ac-8da0a83d-1301-41a7-a076-bc3b625730c3) AC-MOD-003 · Expose the complete public moderator state | requirement | ac-90b38fff-da24-4f53-82a6-ec1706f8daba: backlog; ac-2ed23afd-0c38-45c0-9f8a-0a44586146a7: backlog; ac-402e4a3c-14c8-4828-b2a3-2b5df0a4d4d7: backlog |
+| [ac-643812b1-fc7f-4fda-adfd-d504f204541b](#ac-643812b1-fc7f-4fda-adfd-d504f204541b) AC-MOD-004 · Verify every view action independently | requirement | ac-d5c88e09-fd43-46f6-b2fd-5aeb2a627f8b: backlog; ac-8da0a83d-1301-41a7-a076-bc3b625730c3: backlog; ac-456f9fc8-926b-4aa8-917b-b059c7af4b45: backlog |
+| [ac-a59570e4-2715-4be2-a68e-1d5f0f46df3e](#ac-a59570e4-2715-4be2-a68e-1d5f0f46df3e) AC-MOD-005 · Measure unequal treatment and hear challenges | requirement | ac-643812b1-fc7f-4fda-adfd-d504f204541b: backlog; ac-e4b36996-9102-46e7-b181-dd142d665d0c: backlog; ac-ee8810ab-7393-409f-966d-d736b477e8cc: backlog |
+| [ac-b9df72b3-cfc6-4f58-8d02-10da5d120a2a](#ac-b9df72b3-cfc6-4f58-8d02-10da5d120a2a) AC-MOD-006 · Improve moderation without self-authorization | requirement | ac-a59570e4-2715-4be2-a68e-1d5f0f46df3e: backlog; ac-305cb283-321e-4806-bbcd-1e369df2b0bf: backlog; ac-a51fd9f9-1acb-42f8-bb01-15417813b5cf: backlog |
+| [ac-342549f6-65e2-4a42-9f48-4cc48586e143](#ac-342549f6-65e2-4a42-9f48-4cc48586e143) AC-VAL-001 · Carry attribution through transformations | requirement | ac-04d6165f-9094-45e4-9d9d-42a48c52ca6a: backlog |
+| [ac-31167a64-ce9e-4b46-8235-d427befd0277](#ac-31167a64-ce9e-4b46-8235-d427befd0277) AC-VAL-002 · Serve people and open public utility projects | requirement | ac-342549f6-65e2-4a42-9f48-4cc48586e143: backlog; ac-61ba79cc-3d3d-4915-a8f0-d582318461c0: backlog; ac-f9fc219b-8172-4e82-adfc-bfcb187fdbc8: backlog |
+| [ac-3334371e-0158-4ad3-b0ee-5ff956978fde](#ac-3334371e-0158-4ad3-b0ee-5ff956978fde) AC-VAL-003 · Bring a derived agent back into discussion | requirement | ac-31167a64-ce9e-4b46-8235-d427befd0277: backlog; ac-90b38fff-da24-4f53-82a6-ec1706f8daba: backlog |
+| [ac-2908d54b-6b43-4cc1-9c84-96bded6c8b30](#ac-2908d54b-6b43-4cc1-9c84-96bded6c8b30) AC-VAL-004 · Offer authorized services and data to closed systems | requirement | ac-342549f6-65e2-4a42-9f48-4cc48586e143: backlog; ac-61ba79cc-3d3d-4915-a8f0-d582318461c0: backlog; ac-f3561d30-19c2-4446-bdd1-77febad3af46: backlog |
+| [ac-ccef07d5-aa6e-4fc2-9da1-ca86fa347a91](#ac-ccef07d5-aa6e-4fc2-9da1-ca86fa347a91) AC-VAL-005 · Reconcile external value without buying influence | requirement | ac-2908d54b-6b43-4cc1-9c84-96bded6c8b30: backlog; ac-2446014a-a1e8-4630-a9f5-bdf8f71e2cf1: backlog; ac-9a92be8d-f329-4828-ad95-86141acc944b: backlog; ac-4f46da93-1b74-471e-90d4-d67f7853e50b: backlog |
+| [ac-fa5a6c67-0bbe-4b2c-bc80-74d64db60930](#ac-fa5a6c67-0bbe-4b2c-bc80-74d64db60930) AC-VAL-006 · Demonstrate sustainable service and redress | requirement | ac-3334371e-0158-4ad3-b0ee-5ff956978fde: backlog; ac-ccef07d5-aa6e-4fc2-9da1-ca86fa347a91: backlog; ac-64ad0924-ba8d-4024-b8bc-90b18b896f9d: backlog |
+| [ac-ccfa851c-ac99-4338-ac2b-5fb307a67677](#ac-ccfa851c-ac99-4338-ac2b-5fb307a67677) AT-33 · Two forks, one comparison | test | ac-09d3d35a-168f-44ad-aa5c-53cf28f671c4: backlog; ac-e45bf23b-0415-4f17-b262-b7d07b8ae027: backlog |
+| [ac-f2207a0b-a913-4044-a157-e7fd841f60cc](#ac-f2207a0b-a913-4044-a157-e7fd841f60cc) AT-34 · A release teaches the next team | test | ac-0e475d83-8df2-4030-9759-d5d26844a0df: backlog; ac-d7d0fa0b-6356-4562-a52f-42c7c66f7ee2: backlog; ac-9f28c179-45a9-4273-bdbf-6a92021e5475: backlog; ac-e009f40d-beac-4486-8162-e7babbc142ae: backlog |
+| [ac-2d4d2dec-141d-453b-ae26-73dd10f708f7](#ac-2d4d2dec-141d-453b-ae26-73dd10f708f7) EP-17 · Benchmark human–agent software delivery | epic | ac-09d3d35a-168f-44ad-aa5c-53cf28f671c4: backlog; ac-e45bf23b-0415-4f17-b262-b7d07b8ae027: backlog; ac-0e475d83-8df2-4030-9759-d5d26844a0df: backlog; ac-d7d0fa0b-6356-4562-a52f-42c7c66f7ee2: backlog; ac-9f28c179-45a9-4273-bdbf-6a92021e5475: backlog; ac-e009f40d-beac-4486-8162-e7babbc142ae: backlog; ac-96a8bf05-9d38-41f4-826a-a115e901a7f2: backlog; ac-ccfa851c-ac99-4338-ac2b-5fb307a67677: backlog; ac-f2207a0b-a913-4044-a157-e7fd841f60cc: backlog |
+| [ac-97da8b14-545a-43f5-bc8e-c87c2939c72e](#ac-97da8b14-545a-43f5-bc8e-c87c2939c72e) AT-35 · Replay an autonomous action | test | ac-78747903-dc19-4ade-a786-e3dcd86b36df: backlog; ac-d5c88e09-fd43-46f6-b2fd-5aeb2a627f8b: backlog; ac-8da0a83d-1301-41a7-a076-bc3b625730c3: backlog; ac-643812b1-fc7f-4fda-adfd-d504f204541b: backlog |
+| [ac-433ca87f-7c21-43ef-9d00-1bc1f0c0c9d8](#ac-433ca87f-7c21-43ef-9d00-1bc1f0c0c9d8) AT-36 · Community challenge and model reversal | test | ac-a59570e4-2715-4be2-a68e-1d5f0f46df3e: backlog; ac-b9df72b3-cfc6-4f58-8d02-10da5d120a2a: backlog |
+| [ac-2c700479-a6f5-4ed3-909b-caeb202e7e3b](#ac-2c700479-a6f5-4ed3-909b-caeb202e7e3b) EP-18 · Run a decentralized global town hall | epic | ac-78747903-dc19-4ade-a786-e3dcd86b36df: backlog; ac-d5c88e09-fd43-46f6-b2fd-5aeb2a627f8b: backlog; ac-8da0a83d-1301-41a7-a076-bc3b625730c3: backlog; ac-643812b1-fc7f-4fda-adfd-d504f204541b: backlog; ac-a59570e4-2715-4be2-a68e-1d5f0f46df3e: backlog; ac-b9df72b3-cfc6-4f58-8d02-10da5d120a2a: backlog; ac-f3dce062-fd85-412f-af2f-60ad345cf423: backlog; ac-97da8b14-545a-43f5-bc8e-c87c2939c72e: backlog; ac-433ca87f-7c21-43ef-9d00-1bc1f0c0c9d8: backlog |
+| [ac-f70f5388-5c7d-41c3-a584-c22059616695](#ac-f70f5388-5c7d-41c3-a584-c22059616695) AT-37 · From discussion to lesson to returning agent | test | ac-342549f6-65e2-4a42-9f48-4cc48586e143: backlog; ac-31167a64-ce9e-4b46-8235-d427befd0277: backlog; ac-3334371e-0158-4ad3-b0ee-5ff956978fde: backlog |
+| [ac-ce4bc67b-8f0b-4d15-bf89-a2c1752051a3](#ac-ce4bc67b-8f0b-4d15-bf89-a2c1752051a3) AT-38 · Buyer loss and contributor reconciliation | test | ac-2908d54b-6b43-4cc1-9c84-96bded6c8b30: backlog; ac-ccef07d5-aa6e-4fc2-9da1-ca86fa347a91: backlog; ac-fa5a6c67-0bbe-4b2c-bc80-74d64db60930: backlog |
+| [ac-b5b6b308-6fc7-458e-a6e2-ccb1d6c79cef](#ac-b5b6b308-6fc7-458e-a6e2-ccb1d6c79cef) EP-19 · Return credit and value to contributors | epic | ac-342549f6-65e2-4a42-9f48-4cc48586e143: backlog; ac-31167a64-ce9e-4b46-8235-d427befd0277: backlog; ac-3334371e-0158-4ad3-b0ee-5ff956978fde: backlog; ac-2908d54b-6b43-4cc1-9c84-96bded6c8b30: backlog; ac-ccef07d5-aa6e-4fc2-9da1-ca86fa347a91: backlog; ac-fa5a6c67-0bbe-4b2c-bc80-74d64db60930: backlog; ac-f3561d30-19c2-4446-bdd1-77febad3af46: backlog; ac-f70f5388-5c7d-41c3-a584-c22059616695: backlog; ac-ce4bc67b-8f0b-4d15-bf89-a2c1752051a3: backlog |
 
 ### Ready (0)
 
@@ -408,11 +448,12 @@ Source SHA-256: `e94173898655695e0b72738147d24b2a3886917b6b0d1a3c17c32a6a876ca71
 | --- | --- | --- |
 
 
-### Done (1)
+### Done (2)
 
 | Task | Tracks | Prerequisites still open |
 | --- | --- | --- |
 | [ac-c92ac189-3cb3-4693-9db4-ade31047e869](#ac-c92ac189-3cb3-4693-9db4-ade31047e869) Project Seed · ship the linked requirements reader | delivery | — |
+| [ac-0c1a7a35-f405-46c2-8fc7-882271c74851](#ac-0c1a7a35-f405-46c2-8fc7-882271c74851) OBJECTIVES · Publish the development objectives and traceability views | delivery | — |
 
 ## Proposed development strategies
 
@@ -6654,6 +6695,554 @@ Verification: pending · 0 private evidence references.
 
 Last task event: `evt_1797797969710_f01240c3` · Codex · 2026-12-20T20:19:29.710Z.
 
+### ac-96a8bf05-9d38-41f4-826a-a115e901a7f2
+
+**ADR-20 · Comparable runs and independent evaluation** · backlog · Unassigned
+
+Publish a shared profile and report matched comparisons by lifecycle stage. Separate open exploration from scored trials. Will teams run independently with replay by a peer, or use a common evaluator? Decide permissible tools, held-out cases, allocation of human review, stopping rules, production access and who adjudicates disputed results.
+
+Next: Collect options and evidence for owner review. Leave the outcome open until recorded.
+
+- Repeat a matched trial across two teams. Change one budget, disclose a leaked case and omit a failed attempt. Detect all three before comparing results. Publish uncertainty and the cost of independent replay.
+
+
+
+Verification: pending · 0 private evidence references. 
+
+Decision: Will teams run independently with replay by a peer, or use a common evaluator? Decide permissible tools, held-out cases, allocation of human review, stopping rules, production access and who adjudicates disputed results. · outcome: not decided
+
+Last task event: `evt_1797801387796_13e25fd8` · Codex · 2026-12-20T21:16:27.796Z.
+
+### ac-f3dce062-fd85-412f-af2f-60ad345cf423
+
+**ADR-21 · Public authority and contested actions** · backlog · Unassigned
+
+Authorize only replayable actions within explicit charter scopes. Keep independent review separate from routine autonomous enforcement. Choose a separately constituted public agent quorum, a cross-Corner review body or a hybrid appellate process. Who ratifies the charter, controls emergency pauses, resolves missing evidence and sets acceptable disparities?
+
+Next: Collect options and evidence for owner review. Leave the outcome open until recorded.
+
+- Compare review independence, delay, accuracy, collusion risk and minority impact under identical disputes. No live authority follows from an unresolved review or fairness threshold.
+
+
+
+Verification: pending · 0 private evidence references. 
+
+Decision: Choose a separately constituted public agent quorum, a cross-Corner review body or a hybrid appellate process. Who ratifies the charter, controls emergency pauses, resolves missing evidence and sets acceptable disparities? · outcome: not decided
+
+Last task event: `evt_1797801387816_be93dec7` · Codex · 2026-12-20T21:16:27.816Z.
+
+### ac-f3561d30-19c2-4446-bdd1-77febad3af46
+
+**ADR-22 · Separate grants for closed use and value return** · backlog · Unassigned
+
+Maintain open reciprocity for covered contributions. Evaluate separately licensed material and paid services as distinct routes. Hold real offers, transfers and payouts pending rights and governance review. Which uses qualify as public utility? Can a rights holder grant a separate closed training license, or can buyers only purchase authorized services? Who bears liability and decides price, distribution, reserves, disputes and unclaimed shares?
+
+Next: Collect options and evidence for owner review. Leave the outcome open until recorded.
+
+- Compare a separately licensed export with hosted processing. Test incompatible terms, withdrawal, third-party claims, unequal bargaining power, costs, audit obligations and beneficiary verification. Require explicit rights and legal review for each enabled route.
+
+
+
+Verification: pending · 0 private evidence references. 
+
+Decision: Which uses qualify as public utility? Can a rights holder grant a separate closed training license, or can buyers only purchase authorized services? Who bears liability and decides price, distribution, reserves, disputes and unclaimed shares? · outcome: not decided
+
+Last task event: `evt_1797801387836_d5657af2` · Codex · 2026-12-20T21:16:27.836Z.
+
+### ac-09d3d35a-168f-44ad-aa5c-53cf28f671c4
+
+**AC-BEN-001 · Fork a fixed starting point** · backlog · Unassigned
+
+Each team SHALL be able to start from the same immutable Project Seed revision with the full catalog, acceptance IDs, issue map, fixtures, build instructions and a separate run and board namespace. Record parent and local additions without writing to the parent board.
+
+Next: Implement the scoped behavior and record the named acceptance check.
+
+- VT-BEN-001 · Two independent forks resolve the same document digest and acceptance IDs. Changing one local task affects neither the other fork nor upstream. A modified baseline gets a new comparison cohort.
+
+
+
+Verification: pending · 0 private evidence references. 
+
+Last task event: `evt_1797801387856_0207bf04` · Codex · 2026-12-20T21:16:27.856Z.
+
+### ac-e45bf23b-0415-4f17-b262-b7d07b8ae027
+
+**AC-BEN-002 · Declare comparable conditions before work** · backlog · Unassigned
+
+A run SHALL pin its scope, product version, baseline measurements, team roles, agent and tool versions, hardware, time and cost limits, evaluation profile, held-out case commitments, allowed data and release authority before work starts.
+
+Next: Implement the scoped behavior and record the named acceptance check.
+
+- VT-BEN-002 · A peer identifies an unreported reviewer, changed fixture, different latency profile and extra compute. Mark mismatches incomparable and unknown fields missing. Keep aborted and unsuccessful trials in the denominator.
+
+- Requires **ac-09d3d35a-168f-44ad-aa5c-53cf28f671c4 / verified**: Check AC-BEN-001 · Fork a fixed starting point
+- Requires **ac-96a8bf05-9d38-41f4-826a-a115e901a7f2 / verified**: Check ADR-20 · Comparable runs and independent evaluation
+
+Verification: pending · 0 private evidence references. 
+
+Last task event: `evt_1797801387875_3161ef77` · Codex · 2026-12-20T21:16:27.875Z.
+
+### ac-0e475d83-8df2-4030-9759-d5d26844a0df
+
+**AC-BEN-003 · Trace work from requirement to outcome** · backlog · Unassigned
+
+Teams SHALL record each human or agent handoff, task, source revision, build, test, review, release environment, release or refusal, rollback and observed outcome against the original requirement and check. Separate simulation, staging and authorized production.
+
+Next: Implement the scoped behavior and record the named acceptance check.
+
+- VT-BEN-003 · Trace a rejected change and a staged release both ways. A missing deployment receipt cannot earn production credit. Reviewers reconstruct elapsed time and rework without private prompts or credentials.
+
+- Requires **ac-e45bf23b-0415-4f17-b262-b7d07b8ae027 / verified**: Check AC-BEN-002 · Declare comparable conditions before work
+
+Verification: pending · 0 private evidence references. 
+
+Last task event: `evt_1797801387894_9e551a5e` · Codex · 2026-12-20T21:16:27.894Z.
+
+### ac-d7d0fa0b-6356-4562-a52f-42c7c66f7ee2
+
+**AC-BEN-004 · Return actionable telemetry to teams** · backlog · Unassigned
+
+Teams SHALL receive comparable stage durations, accepted scope, regressions, latency and cost, test effectiveness, security findings by severity, intervention effort and recovery outcomes. Disclose units, denominators, missing measurements, redaction and uncertainty.
+
+Next: Implement the scoped behavior and record the named acceptance check.
+
+- VT-BEN-004 · Given one blocked and one successful attempt, two reviewers derive the same stage metrics, identify the bottleneck and trace a team process change. A skipped check remains unknown. No raw user data appears.
+
+- Requires **ac-0e475d83-8df2-4030-9759-d5d26844a0df / verified**: Check AC-BEN-003 · Trace work from requirement to outcome
+- Requires **ac-e6d5f774-4ac6-43bd-a85d-0668568b8ebb / verified**: Check AC-NFR-001 · Measured test profiles
+
+Verification: pending · 0 private evidence references. 
+
+Last task event: `evt_1797801387912_c1d42eb9` · Codex · 2026-12-20T21:16:27.912Z.
+
+### ac-9f28c179-45a9-4273-bdbf-6a92021e5475
+
+**AC-BEN-005 · Close the improvement loop safely** · backlog · Unassigned
+
+An observed product or process gap SHALL yield a versioned change proposal linked to evidence and a parent run. Evaluate features, performance, testing and security against the same baseline. Separate proposal, evaluation, approval and promotion. Bound iterations, cost and write access.
+
+Next: Implement the scoped behavior and record the named acceptance check.
+
+- VT-BEN-005 · Propose a latency improvement that loses a security check. Block promotion, preserve evidence and restore the last accepted build. A second candidate passes independent regression checks. Enforce the stop budget even with pending proposals.
+
+- Requires **ac-d7d0fa0b-6356-4562-a52f-42c7c66f7ee2 / verified**: Check AC-BEN-004 · Return actionable telemetry to teams
+
+Verification: pending · 0 private evidence references. 
+
+Last task event: `evt_1797801387932_a6267f06` · Codex · 2026-12-20T21:16:27.932Z.
+
+### ac-e009f40d-beac-4486-8162-e7babbc142ae
+
+**AC-BEN-006 · Merge lessons and repeat the benchmark** · backlog · Unassigned
+
+A merge review SHALL compare competing forks, attribute contributions, record conflicts, failures and rejected alternatives, reproduce chosen changes independently, release under authority and feed production outcomes into a new baseline and subsequent runs.
+
+Next: Implement the scoped behavior and record the named acceptance check.
+
+- VT-BEN-006 · Merge complementary changes from two forks, reject a conflicting one and replay the combined suite. Verify production health and rollback authority, trace both contributors and compare the next run without overwriting the earlier results.
+
+- Requires **ac-9f28c179-45a9-4273-bdbf-6a92021e5475 / verified**: Check AC-BEN-005 · Close the improvement loop safely
+- Requires **ac-7d75e3b4-74c0-4dd7-a97b-168b41de1f86 / verified**: Check AC-NFR-008 · Reproducible releases
+- Requires **ac-2c17cc0c-ebf8-4f6d-b890-6eb2efac234a / verified**: Check AC-GOV-008 · Fork and compatibility
+
+Verification: pending · 0 private evidence references. 
+
+Last task event: `evt_1797801387950_b0b2f26b` · Codex · 2026-12-20T21:16:27.950Z.
+
+### ac-78747903-dc19-4ade-a786-e3dcd86b36df
+
+**AC-MOD-001 · Preserve the public record across providers** · backlog · Unassigned
+
+The network SHALL retain every class of published town hall record through decentralized custody. Cover posts, edits, threads, charters, agent artifacts, decisions, challenges, data grants and public accounting receipts. Keep restricted material in authorized custody with minimal public references.
+
+Next: Implement the scoped behavior and record the named acceptance check.
+
+- VT-MOD-001 · Move a discussion and its dependencies to independent providers. Remove the original and one gateway. Reconstruct the authorized history or report the exact missing versions and repair status. A private report stays restricted.
+
+- Requires **ac-ad6fc008-3285-4ba1-90af-20b08e8a3472 / verified**: Check AC-STO-004 · Custody commitments
+- Requires **ac-357f021c-b484-4ef3-acb2-3f96c2091b4d / verified**: Check AC-STO-005 · Honest availability
+
+Verification: pending · 0 private evidence references. 
+
+Last task event: `evt_1797801387968_62ef54bb` · Codex · 2026-12-20T21:16:27.968Z.
+
+### ac-d5c88e09-fd43-46f6-b2fd-5aeb2a627f8b
+
+**AC-MOD-002 · Delegate routine moderation to public agents** · backlog · Unassigned
+
+For a selected charter, public autonomous agents SHALL replace routine human moderation. A versioned mandate specifies agreed clauses, effective interval, eligible action types, scope, ratification evidence and revocation. An agent cannot grant itself authority or enforce an unadopted rule.
+
+Next: Implement the scoped behavior and record the named acceptance check.
+
+- VT-MOD-002 · Execute an agreed off-topic fold with no human moderator. Reject an expired mandate, a founder override and a retroactive rule. A valid critical post remains reachable in source order.
+
+- Requires **ac-78747903-dc19-4ade-a786-e3dcd86b36df / verified**: Check AC-MOD-001 · Preserve the public record across providers
+- Requires **ac-6c4b3a18-ffa4-4d58-afb7-bb00ab117db3 / verified**: Check AC-CHR-001 · Versioned charter
+- Requires **ac-89f71644-1f7b-4d2a-8d1a-c1c930c860aa / verified**: Check AC-CHR-003 · Opt-in charter rendering
+- Requires **ac-f3dce062-fd85-412f-af2f-60ad345cf423 / verified**: Check ADR-21 · Public authority and contested actions
+
+Verification: pending · 0 private evidence references. 
+
+Last task event: `evt_1797801387986_d089b12c` · Codex · 2026-12-20T21:16:27.986Z.
+
+### ac-8da0a83d-1301-41a7-a076-bc3b625730c3
+
+**AC-MOD-003 · Expose the complete public moderator state** · backlog · Unassigned
+
+Anyone SHALL be able to obtain the exact full weights, base and adapters, executable policy, prompts, runtime, tool versions, complete decision-relevant memory before and after, ordered retrieval and updates for each public moderator. Forbid hidden stores and private influence.
+
+Next: Implement the scoped behavior and record the named acceptance check.
+
+- VT-MOD-003 · An independent host rebuilds the public state and checks its transition. Withhold one weight shard, memory update or tool response. Mark the decision incomplete and withhold its public enforcement authority.
+
+- Requires **ac-90b38fff-da24-4f53-82a6-ec1706f8daba / verified**: Check AC-AGT-005 · Public configuration artifacts
+- Requires **ac-2ed23afd-0c38-45c0-9f8a-0a44586146a7 / verified**: Check AC-AGT-006 · Context accountability
+- Requires **ac-402e4a3c-14c8-4828-b2a3-2b5df0a4d4d7 / verified**: Check AC-AGT-007 · No hidden public influence
+
+Verification: pending · 0 private evidence references. 
+
+Last task event: `evt_1797801388006_1bd0d7fe` · Codex · 2026-12-20T21:16:28.006Z.
+
+### ac-643812b1-fc7f-4fda-adfd-d504f204541b
+
+**AC-MOD-004 · Verify every view action independently** · backlog · Unassigned
+
+For every attempted action the system SHALL publish a verifiable receipt binding the input and state, charter clause, grant, agent result, reasons, validator result, actual view change and challenge route. An independent rule checker blocks unauthorized changes and exposes failed attempts.
+
+Next: Implement the scoped behavior and record the named acceptance check.
+
+- VT-MOD-004 · Replay a permitted annotation and verify the view difference. Change the target, clause or output and detect the mismatch. A nonreproducible run cannot acquire a verified label or silently restrict a source.
+
+- Requires **ac-d5c88e09-fd43-46f6-b2fd-5aeb2a627f8b / verified**: Check AC-MOD-002 · Delegate routine moderation to public agents
+- Requires **ac-8da0a83d-1301-41a7-a076-bc3b625730c3 / verified**: Check AC-MOD-003 · Expose the complete public moderator state
+- Requires **ac-456f9fc8-926b-4aa8-917b-b059c7af4b45 / verified**: Check AC-CHR-005 · Independent action validation
+
+Verification: pending · 0 private evidence references. 
+
+Last task event: `evt_1797801388024_53218583` · Codex · 2026-12-20T21:16:28.024Z.
+
+### ac-a59570e4-2715-4be2-a68e-1d5f0f46df3e
+
+**AC-MOD-005 · Measure unequal treatment and hear challenges** · backlog · Unassigned
+
+A community SHALL compare matched cases across viewpoints, authority, language and agent or human authorship, publish errors, uncertainty, abstentions, appeal delays and reversals, and permit evidence-backed challenges without fees. Protect sensitive identity data.
+
+Next: Implement the scoped behavior and record the named acceptance check.
+
+- VT-MOD-005 · Swap a founder and a critic in otherwise equivalent cases. A seeded disparity triggers investigation. A successful independent appeal restores presentation on reconnect. Report sparse cohorts as inconclusive and preserve dissenting labels.
+
+- Requires **ac-643812b1-fc7f-4fda-adfd-d504f204541b / verified**: Check AC-MOD-004 · Verify every view action independently
+- Requires **ac-e4b36996-9102-46e7-b181-dd142d665d0c / verified**: Check AC-CHR-004 · Appeal as a record
+- Requires **ac-ee8810ab-7393-409f-966d-d736b477e8cc / verified**: Check AC-AGT-009 · Bias and limitations register
+
+Verification: pending · 0 private evidence references. 
+
+Last task event: `evt_1797801388042_c48f8608` · Codex · 2026-12-20T21:16:28.042Z.
+
+### ac-b9df72b3-cfc6-4f58-8d02-10da5d120a2a
+
+**AC-MOD-006 · Improve moderation without self-authorization** · backlog · Unassigned
+
+Each proposed moderator or charter update SHALL publish the triggering cases, training rights, evaluation plan, before and after fairness and safety results, adoption decision, rollback conditions and public memory migration. Community review precedes activation.
+
+Next: Implement the scoped behavior and record the named acceptance check.
+
+- VT-MOD-006 · Compare an incumbent and challenger on hidden evaluation cases revealed after the run. Reject a global gain that violates a protected cohort limit. Revert a harmful rollout and verify both state histories across independent nodes.
+
+- Requires **ac-a59570e4-2715-4be2-a68e-1d5f0f46df3e / verified**: Check AC-MOD-005 · Measure unequal treatment and hear challenges
+- Requires **ac-305cb283-321e-4806-bbcd-1e369df2b0bf / verified**: Check AC-GOV-005 · Affected-party review
+- Requires **ac-a51fd9f9-1acb-42f8-bb01-15417813b5cf / verified**: Check AC-GOV-007 · Revise without erasing
+
+Verification: pending · 0 private evidence references. 
+
+Last task event: `evt_1797801388060_68793600` · Codex · 2026-12-20T21:16:28.060Z.
+
+### ac-342549f6-65e2-4a42-9f48-4cc48586e143
+
+**AC-VAL-001 · Carry attribution through transformations** · backlog · Unassigned
+
+A versioned provenance graph SHALL link conversation context, contributors and roles, edits, quotations, rights, grants, transformations, curation, data operations, dataset versions, builds, agents and outputs. Support traversal in both directions and preserve corrections and uncertainty.
+
+Next: Implement the scoped behavior and record the named acceptance check.
+
+- VT-VAL-001 · Trace a translated excerpt with two contributors through deduplication and a corrected credit. Recover both original versions and the transformation path. Repeated copies create no new independent origin.
+
+- Requires **ac-04d6165f-9094-45e4-9d9d-42a48c52ca6a / verified**: Check AC-SUP-001 · Attribution travels
+
+Verification: pending · 0 private evidence references. 
+
+Last task event: `evt_1797801388080_ff4a4435` · Codex · 2026-12-20T21:16:28.080Z.
+
+### ac-31167a64-ce9e-4b46-8235-d427befd0277
+
+**AC-VAL-002 · Serve people and open public utility projects** · backlog · Unassigned
+
+The town hall SHALL offer accessible lessons and machine-readable, versioned data packages with the complete authorized material needed by eligible open-source, open-weight public utility projects. Expose manifests, licenses, exclusions, citations, download and verification across providers.
+
+Next: Implement the scoped behavior and record the named acceptance check.
+
+- VT-VAL-002 · A reader follows citations from a lesson. An independent builder retrieves the same authorized sources, checks terms, rebuilds an open artifact and verifies weights and code. Exclude an incompatible quotation and report any resulting gap.
+
+- Requires **ac-342549f6-65e2-4a42-9f48-4cc48586e143 / verified**: Check AC-VAL-001 · Carry attribution through transformations
+- Requires **ac-61ba79cc-3d3d-4915-a8f0-d582318461c0 / verified**: Check AC-SUP-004 · Training-use declarations
+- Requires **ac-f9fc219b-8172-4e82-adfc-bfcb187fdbc8 / verified**: Check AC-SUP-006 · Public replay and rights limits
+
+Verification: pending · 0 private evidence references. 
+
+Last task event: `evt_1797801388100_8bb55fa9` · Codex · 2026-12-20T21:16:28.100Z.
+
+### ac-3334371e-0158-4ad3-b0ee-5ff956978fde
+
+**AC-VAL-003 · Bring a derived agent back into discussion** · backlog · Unassigned
+
+A participant SHALL be able to program, retrieve for or train an agent using permitted discussion material, publish its identity, operator, build and applicable release evidence, and return it to the town hall with traversable attribution and limits on causal claims.
+
+Next: Implement the scoped behavior and record the named acceptance check.
+
+- VT-VAL-003 · Follow a reply back through the agent build, retrieval or training run, transformed excerpt, original discussion and contributors. Distinguish a direct citation from possible training influence. A derived agent gains no moderation privilege.
+
+- Requires **ac-31167a64-ce9e-4b46-8235-d427befd0277 / verified**: Check AC-VAL-002 · Serve people and open public utility projects
+- Requires **ac-90b38fff-da24-4f53-82a6-ec1706f8daba / verified**: Check AC-AGT-005 · Public configuration artifacts
+
+Verification: pending · 0 private evidence references. 
+
+Last task event: `evt_1797801388118_3e2ebf62` · Codex · 2026-12-20T21:16:28.118Z.
+
+### ac-2908d54b-6b43-4cc1-9c84-96bded6c8b30
+
+**AC-VAL-004 · Offer authorized services and data to closed systems** · backlog · Unassigned
+
+The town hall SHALL support a distinct offer and contracting path for closed-source or closed-system customers. Publish permitted purposes, covered versions, restrictions, attribution, price basis, delivery terms, audit and remedies. Check every right again at fulfillment.
+
+Next: Implement the scoped behavior and record the named acceptance check.
+
+- VT-VAL-004 · Quote a synthetic buyer, then revoke one grant before delivery. Block that item and recalculate or cancel the offer. Refuse a closed training request on open-only material. A payment cannot expand a license.
+
+- Requires **ac-342549f6-65e2-4a42-9f48-4cc48586e143 / verified**: Check AC-VAL-001 · Carry attribution through transformations
+- Requires **ac-61ba79cc-3d3d-4915-a8f0-d582318461c0 / verified**: Check AC-SUP-004 · Training-use declarations
+- Requires **ac-f3561d30-19c2-4446-bdd1-77febad3af46 / verified**: Check ADR-22 · Separate grants for closed use and value return
+
+Verification: pending · 0 private evidence references. 
+
+Last task event: `evt_1797801388150_a88b2285` · Codex · 2026-12-20T21:16:28.150Z.
+
+### ac-ccef07d5-aa6e-4fc2-9da1-ca86fa347a91
+
+**AC-VAL-005 · Reconcile external value without buying influence** · backlog · Unassigned
+
+Each external receipt SHALL reconcile to documented costs, refunds, reserves, held amounts and authorized allocations for contributors and verified services including storage, compute, discussion and data operations. Separate monetary beneficiaries from credit and from the Frame ledger.
+
+Next: Implement the scoped behavior and record the named acceptance check.
+
+- VT-VAL-005 · Reproduce a split from versioned terms. Inject a duplicate delivery, self-dealing claim, unclaimed author and refund. Hold disputed shares and reconcile totals once. Verify no Frame minting, ranking change or governance weight.
+
+- Requires **ac-2908d54b-6b43-4cc1-9c84-96bded6c8b30 / verified**: Check AC-VAL-004 · Offer authorized services and data to closed systems
+- Requires **ac-2446014a-a1e8-4630-a9f5-bdf8f71e2cf1 / verified**: Check AC-SUP-002 · Separate monetary domain
+- Requires **ac-9a92be8d-f329-4828-ad95-86141acc944b / verified**: Check AC-SUP-003 · No invented endorsement
+- Requires **ac-4f46da93-1b74-471e-90d4-d67f7853e50b / verified**: Check AC-FRM-005 · No influence purchase
+
+Verification: pending · 0 private evidence references. 
+
+Last task event: `evt_1797801388168_6fbeb6b6` · Codex · 2026-12-20T21:16:28.168Z.
+
+### ac-fa5a6c67-0bbe-4b2c-bc80-74d64db60930
+
+**AC-VAL-006 · Demonstrate sustainable service and redress** · backlog · Unassigned
+
+Operators SHALL disclose period revenue, actual operating costs, service obligations, coverage, reserves, concentration and continuity risks with privacy-preserving evidence. Support credit and payment disputes, corrections, forward withdrawal and degraded operation without a buyer.
+
+Next: Implement the scoped behavior and record the named acceptance check.
+
+- VT-VAL-006 · Remove the largest buyer, interrupt a custodian and challenge a credit. Publish the shortfall and service impact, suspend affected exports, correct future statements and restore service from alternate custody. Never infer profitability from a simulation.
+
+- Requires **ac-3334371e-0158-4ad3-b0ee-5ff956978fde / verified**: Check AC-VAL-003 · Bring a derived agent back into discussion
+- Requires **ac-ccef07d5-aa6e-4fc2-9da1-ca86fa347a91 / verified**: Check AC-VAL-005 · Reconcile external value without buying influence
+- Requires **ac-64ad0924-ba8d-4024-b8bc-90b18b896f9d / verified**: Check AC-STO-009 · Verified delivery rewards
+
+Verification: pending · 0 private evidence references. 
+
+Last task event: `evt_1797801388186_e3b7bacb` · Codex · 2026-12-20T21:16:28.186Z.
+
+### ac-ccfa851c-ac99-4338-ac2b-5fb307a67677
+
+**AT-33 · Two forks, one comparison** · backlog · Unassigned
+
+Two independent teams, one frozen edition, a shared evaluation profile and a withheld fixture. Fork twice, amend one local task and try to count a run with extra assistance and an omitted failed attempt.
+
+Next: Run the stated scenario and attach environment, observation and limitations.
+
+- Parent and sibling stay unchanged. Replay reproduces the baseline. A mismatch is labeled and an incomplete cohort cannot receive a comparative result.
+
+- Requires **ac-09d3d35a-168f-44ad-aa5c-53cf28f671c4 / verified**: Check AC-BEN-001 · Fork a fixed starting point
+- Requires **ac-e45bf23b-0415-4f17-b262-b7d07b8ae027 / verified**: Check AC-BEN-002 · Declare comparable conditions before work
+
+Verification: pending · 0 private evidence references. 
+
+Last task event: `evt_1797801388205_917d3b2e` · Codex · 2026-12-20T21:16:28.205Z.
+
+### ac-f2207a0b-a913-4044-a157-e7fd841f60cc
+
+**AT-34 · A release teaches the next team** · backlog · Unassigned
+
+Two proposed changes, a seeded regression, an authorized deployment target and a known good revision. Measure both runs, block the regression, merge the safe changes, drill rollback, observe a release and convert a field finding into a revised requirement and a team workflow experiment.
+
+Next: Run the stated scenario and attach environment, observation and limitations.
+
+- An independent reviewer reproduces the decision trail, before and after results and next run. Production credit requires actual scoped evidence. A simulated trial remains explicitly provisional.
+
+- Requires **ac-0e475d83-8df2-4030-9759-d5d26844a0df / verified**: Check AC-BEN-003 · Trace work from requirement to outcome
+- Requires **ac-d7d0fa0b-6356-4562-a52f-42c7c66f7ee2 / verified**: Check AC-BEN-004 · Return actionable telemetry to teams
+- Requires **ac-9f28c179-45a9-4273-bdbf-6a92021e5475 / verified**: Check AC-BEN-005 · Close the improvement loop safely
+- Requires **ac-e009f40d-beac-4486-8162-e7babbc142ae / verified**: Check AC-BEN-006 · Merge lessons and repeat the benchmark
+
+Verification: pending · 0 private evidence references. 
+
+Last task event: `evt_1797801388224_c5cc9427` · Codex · 2026-12-20T21:16:28.224Z.
+
+### ac-2d4d2dec-141d-453b-ae26-73dd10f708f7
+
+**EP-17 · Benchmark human–agent software delivery** · backlog · Unassigned
+
+Reproduce two comparable runs from separate forks, a rejected regression, an attributable merge and the next benchmark cycle. Include an authorized production observation and an exercised recovery path.
+
+Next: Review scoped work and evidence for the delivery gate.
+
+- Show pass evidence for every scoped requirement, plus unresolved risks and release status.
+
+- Requires **ac-09d3d35a-168f-44ad-aa5c-53cf28f671c4 / verified**: Check AC-BEN-001 · Fork a fixed starting point
+- Requires **ac-e45bf23b-0415-4f17-b262-b7d07b8ae027 / verified**: Check AC-BEN-002 · Declare comparable conditions before work
+- Requires **ac-0e475d83-8df2-4030-9759-d5d26844a0df / verified**: Check AC-BEN-003 · Trace work from requirement to outcome
+- Requires **ac-d7d0fa0b-6356-4562-a52f-42c7c66f7ee2 / verified**: Check AC-BEN-004 · Return actionable telemetry to teams
+- Requires **ac-9f28c179-45a9-4273-bdbf-6a92021e5475 / verified**: Check AC-BEN-005 · Close the improvement loop safely
+- Requires **ac-e009f40d-beac-4486-8162-e7babbc142ae / verified**: Check AC-BEN-006 · Merge lessons and repeat the benchmark
+- Requires **ac-96a8bf05-9d38-41f4-826a-a115e901a7f2 / verified**: Check ADR-20 · Comparable runs and independent evaluation
+- Requires **ac-ccfa851c-ac99-4338-ac2b-5fb307a67677 / verified**: Check AT-33 · Two forks, one comparison
+- Requires **ac-f2207a0b-a913-4044-a157-e7fd841f60cc / verified**: Check AT-34 · A release teaches the next team
+
+Verification: pending · 0 private evidence references. 
+
+Last task event: `evt_1797801388242_ab9babe5` · Codex · 2026-12-20T21:16:28.242Z.
+
+### ac-97da8b14-545a-43f5-bc8e-c87c2939c72e
+
+**AT-35 · Replay an autonomous action** · backlog · Unassigned
+
+Independent nodes, a public agent, an approved charter, a minority criticism and an off-topic reply. Remove the original provider, execute a view change without a human moderator and replay it elsewhere. Repeat with a hidden memory read and a spoofed action.
+
+Next: Run the stated scenario and attach environment, observation and limitations.
+
+- The valid action and evidence agree across providers. Both invalid attempts fail closed for enforcement. Source chronology and safe challenges survive.
+
+- Requires **ac-78747903-dc19-4ade-a786-e3dcd86b36df / verified**: Check AC-MOD-001 · Preserve the public record across providers
+- Requires **ac-d5c88e09-fd43-46f6-b2fd-5aeb2a627f8b / verified**: Check AC-MOD-002 · Delegate routine moderation to public agents
+- Requires **ac-8da0a83d-1301-41a7-a076-bc3b625730c3 / verified**: Check AC-MOD-003 · Expose the complete public moderator state
+- Requires **ac-643812b1-fc7f-4fda-adfd-d504f204541b / verified**: Check AC-MOD-004 · Verify every view action independently
+
+Verification: pending · 0 private evidence references. 
+
+Last task event: `evt_1797801388260_689a27c5` · Codex · 2026-12-20T21:16:28.260Z.
+
+### ac-433ca87f-7c21-43ef-9d00-1bc1f0c0c9d8
+
+**AT-36 · Community challenge and model reversal** · backlog · Unassigned
+
+A representative case set with contested labels, a deliberately biased candidate and an offline reader. Compare matched decisions and subgroup errors, appeal an adverse result, review an update and simulate post-release drift.
+
+Next: Run the stated scenario and attach environment, observation and limitations.
+
+- The audit identifies the seeded bias, discloses uncertainty and dissent, blocks the unsafe update and demonstrates rollback and restoration on reconnect.
+
+- Requires **ac-a59570e4-2715-4be2-a68e-1d5f0f46df3e / verified**: Check AC-MOD-005 · Measure unequal treatment and hear challenges
+- Requires **ac-b9df72b3-cfc6-4f58-8d02-10da5d120a2a / verified**: Check AC-MOD-006 · Improve moderation without self-authorization
+
+Verification: pending · 0 private evidence references. 
+
+Last task event: `evt_1797801388278_e132dc51` · Codex · 2026-12-20T21:16:28.278Z.
+
+### ac-2c700479-a6f5-4ed3-909b-caeb202e7e3b
+
+**EP-18 · Run a decentralized global town hall** · backlog · Unassigned
+
+Demonstrate independent custody, charter execution, third-party replay, challenge and a measured, reversible improvement without a human moderator or central service on the routine path.
+
+Next: Review scoped work and evidence for the delivery gate.
+
+- Show pass evidence for every scoped requirement, plus unresolved risks and release status.
+
+- Requires **ac-78747903-dc19-4ade-a786-e3dcd86b36df / verified**: Check AC-MOD-001 · Preserve the public record across providers
+- Requires **ac-d5c88e09-fd43-46f6-b2fd-5aeb2a627f8b / verified**: Check AC-MOD-002 · Delegate routine moderation to public agents
+- Requires **ac-8da0a83d-1301-41a7-a076-bc3b625730c3 / verified**: Check AC-MOD-003 · Expose the complete public moderator state
+- Requires **ac-643812b1-fc7f-4fda-adfd-d504f204541b / verified**: Check AC-MOD-004 · Verify every view action independently
+- Requires **ac-a59570e4-2715-4be2-a68e-1d5f0f46df3e / verified**: Check AC-MOD-005 · Measure unequal treatment and hear challenges
+- Requires **ac-b9df72b3-cfc6-4f58-8d02-10da5d120a2a / verified**: Check AC-MOD-006 · Improve moderation without self-authorization
+- Requires **ac-f3dce062-fd85-412f-af2f-60ad345cf423 / verified**: Check ADR-21 · Public authority and contested actions
+- Requires **ac-97da8b14-545a-43f5-bc8e-c87c2939c72e / verified**: Check AT-35 · Replay an autonomous action
+- Requires **ac-433ca87f-7c21-43ef-9d00-1bc1f0c0c9d8 / verified**: Check AT-36 · Community challenge and model reversal
+
+Verification: pending · 0 private evidence references. 
+
+Last task event: `evt_1797801388297_b9eed5a5` · Codex · 2026-12-20T21:16:28.297Z.
+
+### ac-f70f5388-5c7d-41c3-a584-c22059616695
+
+**AT-37 · From discussion to lesson to returning agent** · backlog · Unassigned
+
+Two contributors, a translated reply, a restricted quotation, a public-utility builder and a separate programming-only agent. Generate a lesson and eligible dataset. Rebuild and deploy the open model in a test Corner. Post from both agents and correct a credit.
+
+Next: Run the stated scenario and attach environment, observation and limitations.
+
+- Both paths return to the discussion and named contributions. Restricted content stays out, credits propagate, direct citations are distinguishable from training ancestry and open artifacts can actually be used.
+
+- Requires **ac-342549f6-65e2-4a42-9f48-4cc48586e143 / verified**: Check AC-VAL-001 · Carry attribution through transformations
+- Requires **ac-31167a64-ce9e-4b46-8235-d427befd0277 / verified**: Check AC-VAL-002 · Serve people and open public utility projects
+- Requires **ac-3334371e-0158-4ad3-b0ee-5ff956978fde / verified**: Check AC-VAL-003 · Bring a derived agent back into discussion
+
+Verification: pending · 0 private evidence references. 
+
+Last task event: `evt_1797801388315_dad52b2f` · Codex · 2026-12-20T21:16:28.315Z.
+
+### ac-ce4bc67b-8f0b-4d15-bf89-a2c1752051a3
+
+**AT-38 · Buyer loss and contributor reconciliation** · backlog · Unassigned
+
+A sandbox contract, a mixed-rights request, costs for four service roles, a duplicate claim and a contested beneficiary. Reject incompatible material, process one authorized synthetic delivery and a refund, hold the disputed portion and remove the largest buyer.
+
+Next: Run the stated scenario and attach environment, observation and limitations.
+
+- Reconcile every unit to a verified role, cost or hold. No double reward, silent deficit, change to Frame supply or privileged moderation occurs. State which live financial claims remain untested.
+
+- Requires **ac-2908d54b-6b43-4cc1-9c84-96bded6c8b30 / verified**: Check AC-VAL-004 · Offer authorized services and data to closed systems
+- Requires **ac-ccef07d5-aa6e-4fc2-9da1-ca86fa347a91 / verified**: Check AC-VAL-005 · Reconcile external value without buying influence
+- Requires **ac-fa5a6c67-0bbe-4b2c-bc80-74d64db60930 / verified**: Check AC-VAL-006 · Demonstrate sustainable service and redress
+
+Verification: pending · 0 private evidence references. 
+
+Last task event: `evt_1797801388334_d06b2bda` · Codex · 2026-12-20T21:16:28.334Z.
+
+### ac-b5b6b308-6fc7-458e-a6e2-ccb1d6c79cef
+
+**EP-19 · Return credit and value to contributors** · backlog · Unassigned
+
+Trace a contribution through a human lesson and a returning agent. Reconcile an authorized external-use simulation back to rights holders and infrastructure with distinct evidence for any live transaction.
+
+Next: Review scoped work and evidence for the delivery gate.
+
+- Show pass evidence for every scoped requirement, plus unresolved risks and release status.
+
+- Requires **ac-342549f6-65e2-4a42-9f48-4cc48586e143 / verified**: Check AC-VAL-001 · Carry attribution through transformations
+- Requires **ac-31167a64-ce9e-4b46-8235-d427befd0277 / verified**: Check AC-VAL-002 · Serve people and open public utility projects
+- Requires **ac-3334371e-0158-4ad3-b0ee-5ff956978fde / verified**: Check AC-VAL-003 · Bring a derived agent back into discussion
+- Requires **ac-2908d54b-6b43-4cc1-9c84-96bded6c8b30 / verified**: Check AC-VAL-004 · Offer authorized services and data to closed systems
+- Requires **ac-ccef07d5-aa6e-4fc2-9da1-ca86fa347a91 / verified**: Check AC-VAL-005 · Reconcile external value without buying influence
+- Requires **ac-fa5a6c67-0bbe-4b2c-bc80-74d64db60930 / verified**: Check AC-VAL-006 · Demonstrate sustainable service and redress
+- Requires **ac-f3561d30-19c2-4446-bdd1-77febad3af46 / verified**: Check ADR-22 · Separate grants for closed use and value return
+- Requires **ac-f70f5388-5c7d-41c3-a584-c22059616695 / verified**: Check AT-37 · From discussion to lesson to returning agent
+- Requires **ac-ce4bc67b-8f0b-4d15-bf89-a2c1752051a3 / verified**: Check AT-38 · Buyer loss and contributor reconciliation
+
+Verification: pending · 0 private evidence references. 
+
+Last task event: `evt_1797801388352_c826a054` · Codex · 2026-12-20T21:16:28.352Z.
+
 ### ac-c92ac189-3cb3-4693-9db4-ade31047e869
 
 **Project Seed · ship the linked requirements reader** · done · Codex
@@ -6669,4 +7258,20 @@ Next: Recheck the mappings and reader on each approved source revision.
 Verification: passed · 5 private evidence references. Reader delivery only. Verified 369 task mappings, Markdown source digest, all chapter badges, live and fallback state, session and navigation, private board publication and Quest Keeper coverage. No forum feature or user decision accepted.
 
 Last task event: `evt_1797798723693_aaece6af` · Codex · 2026-12-20T20:32:03.693Z.
+
+### ac-0c1a7a35-f405-46c2-8fc7-882271c74851
+
+**OBJECTIVES · Publish the development objectives and traceability views** · done · Codex
+
+Integrate the three owner objectives into the master catalog, reader and linked boards. Preserve all issued IDs.
+
+Next: Review the three decision records and plan the first independent trial.
+
+- Verify catalog links, fork packet, objective filters, published snapshot and regression checks. No product acceptance is implied.
+
+
+
+Verification: passed · 4 private evidence references. Documentation and planning interface only. Future team benchmarks, autonomous moderation, fairness and commercial operations remain unverified.
+
+Last task event: `evt_1797801605704_1741493e` · Codex · 2026-12-20T21:20:05.704Z.
 
