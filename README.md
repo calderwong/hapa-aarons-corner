@@ -2,9 +2,9 @@
 
 Repository-linked Kanban and development strategies. **Read-only published projection.**
 
-[Source repository](https://github.com/calderwong/hapa-aarons-corner) · [Structured board](board.json) · [Portable viewer](board.html)
+[Project Seed](https://calderwong.github.io/hapa-aarons-corner/) · [Public board](https://calderwong.github.io/hapa-aarons-corner/board/) · [Source repository](https://github.com/calderwong/hapa-aarons-corner) · [Structured board](board.json) · [Portable viewer](board.html)
 
-Source last updated: **2026-12-20T20:32:03.693Z**. Published by the existing Overwatch owner after changes; GitHub refresh is required. Offline/paused owners cannot publish newer events.
+Source last updated: **2026-12-20T20:32:03.693Z**. Reviewed publication. Local changes require a new snapshot.
 
 Owner: `hapa-overwatch-kanban` · 371 events · last event `evt_1797798723693_aaece6af`.
 Source SHA-256: `e94173898655695e0b72738147d24b2a3886917b6b0d1a3c17c32a6a876ca71f`. Private log/history and local evidence are intentionally omitted. Git commits retain publication history; these hashes are commitments, not public evidence of private content.
