@@ -1,0 +1,185 @@
+{
+  "format": "flowcraft",
+  "version": 6,
+  "id": "rights",
+  "title": "How use and credit travel",
+  "description": "Two independently authorized uses of a discussion. A commercial contract can fund verified services but never confer moderation authority.",
+  "nodes": [
+    {
+      "id": "original",
+      "type": "database",
+      "label": "01  /  ORIGIN\nDiscussion\nAuthors · sources · edits",
+      "notes": "Preserve the source versions and roles. Access to a post alone is insufficient authority for every reuse.",
+      "x": 28,
+      "y": 78,
+      "w": 292,
+      "h": 130,
+      "color": "teal",
+      "status": "none"
+    },
+    {
+      "id": "open",
+      "type": "data",
+      "label": "OPEN  /  CHECK GRANT\nPublic learning\nCredits and license",
+      "notes": "Check permission for the specific action. A lesson, retrieval index and training package can have different terms. Exclude unresolved material.",
+      "x": 386,
+      "y": 78,
+      "w": 292,
+      "h": 130,
+      "color": "blue",
+      "status": "none"
+    },
+    {
+      "id": "agent",
+      "type": "process",
+      "label": "RETURN  /  CITE\nAgent reply\nBuild and source trail",
+      "notes": "A returning agent declares its operator, code, weights and permitted material. Mark the limits of attribution for learned model outputs.",
+      "x": 744,
+      "y": 78,
+      "w": 292,
+      "h": 130,
+      "color": "blue",
+      "status": "none"
+    },
+    {
+      "id": "closed",
+      "type": "data",
+      "label": "CLOSED  /  CHECK GRANT\nExternal service\nSeparate terms and audit",
+      "notes": "Review rights independently for the customer, scope, version, price and remedies. A missing grant stops delivery.",
+      "x": 28,
+      "y": 308,
+      "w": 292,
+      "h": 130,
+      "color": "amber",
+      "status": "none"
+    },
+    {
+      "id": "work",
+      "type": "process",
+      "label": "COSTS  /  RECONCILE\nService records\nStorage · compute · data",
+      "notes": "Reconcile receipts, costs, refunds, disputed claims and reserves without double counting. Evidence of delivered work can support an allocation.",
+      "x": 386,
+      "y": 308,
+      "w": 292,
+      "h": 130,
+      "color": "amber",
+      "status": "none"
+    },
+    {
+      "id": "allocation",
+      "type": "terminal",
+      "label": "RETURN  /  ACCOUNT\nEligible shares\nNo vote or ruling for sale",
+      "notes": "A disclosed formula would return value to contributors and operators. No production allocation is fixed. Money cannot alter the chosen feed or case.",
+      "x": 744,
+      "y": 308,
+      "w": 292,
+      "h": 130,
+      "color": "teal",
+      "status": "none"
+    }
+  ],
+  "edges": [
+    {
+      "id": "original-open",
+      "from": "original",
+      "to": "open",
+      "fromPort": "right",
+      "toPort": "left",
+      "label": "",
+      "color": "teal",
+      "dashed": false
+    },
+    {
+      "id": "open-agent",
+      "from": "open",
+      "to": "agent",
+      "fromPort": "right",
+      "toPort": "left",
+      "label": "",
+      "color": "teal",
+      "dashed": false
+    },
+    {
+      "id": "original-closed",
+      "from": "original",
+      "to": "closed",
+      "fromPort": "bottom",
+      "toPort": "top",
+      "label": "",
+      "color": "teal",
+      "dashed": false
+    },
+    {
+      "id": "closed-work",
+      "from": "closed",
+      "to": "work",
+      "fromPort": "right",
+      "toPort": "left",
+      "label": "",
+      "color": "teal",
+      "dashed": false
+    },
+    {
+      "id": "work-allocation",
+      "from": "work",
+      "to": "allocation",
+      "fromPort": "right",
+      "toPort": "left",
+      "label": "",
+      "color": "teal",
+      "dashed": false
+    }
+  ],
+  "assets": [],
+  "lighting": {
+    "nodes": {
+      "mode": "solid",
+      "colorMode": "palette",
+      "color": "#35e5ff",
+      "color2": "#b77cff",
+      "intensity": 60,
+      "spread": 10,
+      "width": 1.6,
+      "min": 35,
+      "max": 100,
+      "speed": 0.6,
+      "duty": 50,
+      "phase": 0
+    },
+    "edges": {
+      "mode": "pulse",
+      "colorMode": "custom",
+      "color": "#35e5ff",
+      "color2": "#b77cff",
+      "intensity": 65,
+      "spread": 9,
+      "width": 1.8,
+      "min": 35,
+      "max": 100,
+      "speed": 0.6,
+      "duty": 50,
+      "phase": 0
+    }
+  },
+  "voice": {
+    "playback": "click"
+  },
+  "space": {
+    "mode": "2d",
+    "yaw": -28,
+    "pitch": 32,
+    "zoom": 1,
+    "panX": 0,
+    "panY": 0,
+    "focusX": 0,
+    "focusY": 0,
+    "focusZ": 0,
+    "depth": 24,
+    "grid": true
+  },
+  "view": {
+    "x": 0,
+    "y": 0,
+    "k": 1
+  }
+}

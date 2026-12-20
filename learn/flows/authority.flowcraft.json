@@ -1,0 +1,195 @@
+{
+  "format": "flowcraft",
+  "version": 6,
+  "id": "authority",
+  "title": "How a Corner could check a repost",
+  "description": "A proposed delegated rule. The agent finds candidates. A separate checker decides whether a specific view change is authorized. Both outcomes leave a receipt.",
+  "nodes": [
+    {
+      "id": "charter",
+      "type": "data",
+      "label": "01  /  AUTHORITY\nPin the rule\nMandate and revision",
+      "notes": "The community adopts a specific rule, scope, time window, review route and permitted local action before a public agent acts.",
+      "x": 28,
+      "y": 78,
+      "w": 292,
+      "h": 130,
+      "color": "teal",
+      "status": "none"
+    },
+    {
+      "id": "agent",
+      "type": "process",
+      "label": "02  /  PUBLIC AGENT\nFind candidates\nAll inputs and ranks",
+      "notes": "Read the eligible public event set and retrieve likely same-publication posts. Preserve exclusions, tool replies and changes to memory.",
+      "x": 386,
+      "y": 78,
+      "w": 292,
+      "h": 130,
+      "color": "blue",
+      "status": "none"
+    },
+    {
+      "id": "check",
+      "type": "decision",
+      "label": "03  /  CHECKER\nProof complete?\nSame paper · first > 100",
+      "notes": "Another node checks the mandate, public state, publication identity, full score order, exact target and allowed operation. Any failed check blocks a fold.",
+      "x": 744,
+      "y": 78,
+      "w": 292,
+      "h": 130,
+      "color": "teal",
+      "status": "none"
+    },
+    {
+      "id": "abstain",
+      "type": "terminal",
+      "label": "NO  /  ABSTAIN\nLeave visible\nRecord the missing proof",
+      "notes": "An uncertain match, incomplete log or failed replay cannot restrict a source. Revisit only with new evidence.",
+      "x": 386,
+      "y": 308,
+      "w": 292,
+      "h": 130,
+      "color": "amber",
+      "status": "none"
+    },
+    {
+      "id": "fold",
+      "type": "process",
+      "label": "YES  /  SCOPED VIEW\nFold the repeat\nKeep the source link",
+      "notes": "In this proposed rule only, connect the repeat to the retained discussion in a chosen view. Publish a receipt and offer a free challenge.",
+      "x": 744,
+      "y": 308,
+      "w": 292,
+      "h": 130,
+      "color": "teal",
+      "status": "none"
+    },
+    {
+      "id": "receipt",
+      "type": "database",
+      "label": "BOTH  /  RECEIPT\nCheck and appeal\nPreserve every outcome",
+      "notes": "Independent replicas keep receipts and original records. A successful challenge appends a reversal and restores presentation on reconnect.",
+      "x": 28,
+      "y": 308,
+      "w": 292,
+      "h": 130,
+      "color": "slate",
+      "status": "none"
+    }
+  ],
+  "edges": [
+    {
+      "id": "charter-agent",
+      "from": "charter",
+      "to": "agent",
+      "fromPort": "right",
+      "toPort": "left",
+      "label": "",
+      "color": "teal",
+      "dashed": false
+    },
+    {
+      "id": "agent-check",
+      "from": "agent",
+      "to": "check",
+      "fromPort": "right",
+      "toPort": "left",
+      "label": "",
+      "color": "teal",
+      "dashed": false
+    },
+    {
+      "id": "check-fold",
+      "from": "check",
+      "to": "fold",
+      "fromPort": "bottom",
+      "toPort": "top",
+      "label": "Yes",
+      "color": "teal",
+      "dashed": false
+    },
+    {
+      "id": "check-abstain",
+      "from": "check",
+      "to": "abstain",
+      "fromPort": "bottom",
+      "toPort": "top",
+      "label": "No",
+      "color": "amber",
+      "dashed": true
+    },
+    {
+      "id": "abstain-receipt",
+      "from": "abstain",
+      "to": "receipt",
+      "fromPort": "left",
+      "toPort": "right",
+      "label": "",
+      "color": "teal",
+      "dashed": false
+    },
+    {
+      "id": "fold-receipt",
+      "from": "fold",
+      "to": "receipt",
+      "fromPort": "bottom",
+      "toPort": "bottom",
+      "label": "",
+      "color": "teal",
+      "dashed": false
+    }
+  ],
+  "assets": [],
+  "lighting": {
+    "nodes": {
+      "mode": "solid",
+      "colorMode": "palette",
+      "color": "#35e5ff",
+      "color2": "#b77cff",
+      "intensity": 60,
+      "spread": 10,
+      "width": 1.6,
+      "min": 35,
+      "max": 100,
+      "speed": 0.6,
+      "duty": 50,
+      "phase": 0
+    },
+    "edges": {
+      "mode": "pulse",
+      "colorMode": "custom",
+      "color": "#35e5ff",
+      "color2": "#b77cff",
+      "intensity": 65,
+      "spread": 9,
+      "width": 1.8,
+      "min": 35,
+      "max": 100,
+      "speed": 0.6,
+      "duty": 50,
+      "phase": 0
+    }
+  },
+  "voice": {
+    "playback": "click"
+  },
+  "space": {
+    "mode": "2d",
+    "yaw": -28,
+    "pitch": 32,
+    "zoom": 1,
+    "panX": 0,
+    "panY": 0,
+    "focusX": 0,
+    "focusY": 0,
+    "focusZ": 0,
+    "depth": 24,
+    "grid": true
+  },
+  "view": {
+    "x": 0,
+    "y": 0,
+    "k": 1
+  }
+}

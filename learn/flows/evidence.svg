@@ -1,0 +1,49 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 690 574" width="690" height="574" role="img" aria-labelledby="title desc">
+<title id="title">What the removal notice lets us check</title>
+<desc id="desc">Trace the public r/science notice to two outgoing links. Neither supplies a time-ordered score record. Dashes mark a missing evidentiary link. Open the public notice oyaxwmk. It cites a repost and points readers to another discussion. The removed body is unnecessary for this check. Follow the notice itself. The visible headline identifies LHS 1140b and links to a BBC story. The public permalink and PubMed record agree on the DOI. This establishes one paper reference. The other discussion links to BBC coverage. Confirm the article’s primary citation before treating the two sources as equivalent. The visible links cannot establish the score order of all eligible posts. Record an unknown and hold any proposed restriction.</desc>
+<defs>
+<pattern id="grid" width="14" height="14" patternUnits="userSpaceOnUse"><circle cx="4" cy="4" r="1" fill="#d3e8d1" opacity=".15"/></pattern>
+<marker id="arrow0" viewBox="0 0 10 10" markerWidth="5" markerHeight="5" refX="10" refY="5" orient="auto"><path d="M0 0L10 5L0 10Z" fill="#b7d4bc"/></marker><marker id="arrow1" viewBox="0 0 10 10" markerWidth="5" markerHeight="5" refX="10" refY="5" orient="auto"><path d="M0 0L10 5L0 10Z" fill="#f8bf83"/></marker>
+</defs>
+<rect width="100%" height="100%" rx="18" fill="#103d35"/>
+<rect width="100%" height="100%" rx="18" fill="url(#grid)"/>
+<g font-family="Arial, sans-serif" fill="#d3e8d1">
+<text x="28" y="42" font-size="17" font-weight="bold" letter-spacing="1.6">R/SCIENCE   /   PUBLIC RECORD</text>
+<text x="662" y="42" text-anchor="end" font-family="monospace" font-size="16">FIG. 01</text>
+<path d="M 301 129.5 L 389 129.5" stroke="#b7d4bc" stroke-width="3.5" fill="none" stroke-linejoin="round" marker-end="url(#arrow0)"/>
+<path d="M 169 187 L 169 247" stroke="#b7d4bc" stroke-width="3.5" fill="none" stroke-linejoin="round" marker-end="url(#arrow0)"/>
+<path d="M 521 187 L 521 247" stroke="#b7d4bc" stroke-width="3.5" fill="none" stroke-linejoin="round" marker-end="url(#arrow0)"/>
+<path d="M 169 362 L 169 378 Q 169 388 159 388 L 120 388 Q 110 388 110 398 L 110 478 Q 110 488 120 488 L 136 488" stroke="#f8bf83" stroke-width="3.5" fill="none" stroke-linejoin="round" stroke-dasharray="7 6" marker-end="url(#arrow1)"/>
+<path d="M 521 362 L 521 378 Q 521 388 531 388 L 570 388 Q 580 388 580 398 L 580 478 Q 580 488 570 488 L 554 488" stroke="#f8bf83" stroke-width="3.5" fill="none" stroke-linejoin="round" stroke-dasharray="7 6" marker-end="url(#arrow1)"/>
+<g transform="translate(28 72)" fill="#164e43">
+<rect x="9" y="0" width="264" height="115" rx="13" fill="#d3ecda" stroke="none" stroke-width="1.4"/>
+<g transform="translate(248 26)" fill="none" stroke="#164e43" stroke-width="1.8" stroke-linejoin="round"><path d="M-6 -8H2L7 -3V8H-6ZM2 -8V-3H7M-3 1H4M-3 5H2"/></g>
+<text x="25" y="31" font-size="14" font-weight="700" letter-spacing="1.1">01  /  REMOVED</text>
+<text x="25" y="65" font-size="25" font-family="Georgia, serif" font-weight="bold">Rule 2c notice</text>
+<text x="25" y="94" font-size="18">r/science · 1uz1ho1</text></g>
+<g transform="translate(380 72)" fill="#164e43">
+<rect x="9" y="0" width="264" height="115" rx="13" fill="#d3ecda" stroke="none" stroke-width="1.4"/>
+<g transform="translate(248 26)" fill="none" stroke="#164e43" stroke-width="1.8" stroke-linejoin="round"><path d="M-6 -8H2L7 -3V8H-6ZM2 -8V-3H7M-3 1H4M-3 5H2"/></g>
+<text x="25" y="31" font-size="14" font-weight="700" letter-spacing="1.1">02  /  LINKED</text>
+<text x="25" y="65" font-size="25" font-family="Georgia, serif" font-weight="bold">Other discussion</text>
+<text x="25" y="94" font-size="18">r/science · 1uzx5ev</text></g>
+<g transform="translate(28 247)" fill="#254f6a">
+<rect x="9" y="0" width="264" height="115" rx="13" fill="#d5e6f0" stroke="none" stroke-width="1.4"/>
+<g transform="translate(248 26)" fill="none" stroke="#254f6a" stroke-width="1.8" stroke-linejoin="round"><path d="M-6 -8H2L7 -3V8H-6ZM2 -8V-3H7M-3 1H4M-3 5H2"/></g>
+<text x="25" y="31" font-size="14" font-weight="700" letter-spacing="1.1">SOURCE A</text>
+<text x="25" y="65" font-size="25" font-family="Georgia, serif" font-weight="bold">Science paper</text>
+<text x="25" y="94" font-size="18">10.1126/science.aea9708</text></g>
+<g transform="translate(380 247)" fill="#254f6a">
+<rect x="9" y="0" width="264" height="115" rx="13" fill="#d5e6f0" stroke="none" stroke-width="1.4"/>
+<g transform="translate(248 26)" fill="none" stroke="#254f6a" stroke-width="1.8" stroke-linejoin="round"><path d="M-6 -8H2L7 -3V8H-6ZM2 -8V-3H7M-3 1H4M-3 5H2"/></g>
+<text x="25" y="31" font-size="14" font-weight="700" letter-spacing="1.1">SOURCE B</text>
+<text x="25" y="65" font-size="25" font-family="Georgia, serif" font-weight="bold">BBC coverage</text>
+<text x="25" y="94" font-size="18">Article cy4kdd1e0ejo</text></g>
+<g transform="translate(136 431)" fill="#823812">
+<rect x="0" y="0" width="418" height="114" rx="13" fill="#ffe0b5" stroke="none" stroke-width="1.4"/>
+<g transform="translate(384 26)" fill="none" stroke="#823812" stroke-width="1.8" stroke-linejoin="round"><circle r="9"/><path d="M0 -5V1M0 4V5"/></g>
+<text x="25" y="31" font-size="14" font-weight="700" letter-spacing="1.1">MISSING EVIDENCE</text>
+<text x="25" y="65" font-size="27" font-family="Georgia, serif" font-weight="bold">Who passed 100 first?</text>
+<text x="25" y="94" font-size="18">No crossing history in the notice</text></g>
+</g>
+</svg>

@@ -1,0 +1,41 @@
+{
+  "query": "First atmosphere found around Earth-like planet LHS 1140b",
+  "source": "https://www.reddit.com/r/science/comments/1uzx5ev/first_atmosphere_found_around_earthlike_planet/",
+  "papers": [
+    {
+      "arxiv": "1704.05556",
+      "version": 1,
+      "author": "Dittmann et al.",
+      "title": "A temperate rocky super-Earth transiting a nearby cool star",
+      "submitted": "2017-04-18"
+    },
+    {
+      "arxiv": "2403.13265",
+      "version": 2,
+      "author": "Damiano et al.",
+      "title": "LHS 1140 b is a potentially habitable water world",
+      "submitted": "2024-03-20"
+    },
+    {
+      "arxiv": "2406.15136",
+      "version": 1,
+      "author": "Cadieux et al.",
+      "title": "Transmission Spectroscopy of the Habitable Zone Exoplanet LHS 1140 b with JWST/NIRISS",
+      "submitted": "2024-06-21"
+    },
+    {
+      "arxiv": "2607.14326",
+      "version": 1,
+      "author": "Cherubim et al.",
+      "title": "Helium escaping from the atmosphere of a nearby rocky exoplanet orbiting in a habitable zone",
+      "submitted": "2026-07-15"
+    },
+    {
+      "arxiv": "2608.19120",
+      "version": 2,
+      "author": "Gressier et al.",
+      "title": "No Persistent Helium Absorption in LHS 1140 b: Four JWST/NIRISS SOSS Transits and Multiepoch Stellar He I Variability",
+      "submitted": "2026-08-19"
+    }
+  ]
+}

@@ -1,0 +1,276 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="referrer" content="no-referrer">
+<meta name="description" content="Follow an r/science repost notice, reproduce a title search and check how a public AI moderator could be held accountable. A field guide to Aaron’s Corner.">
+<title>Who gets to stay visible? · Aaron’s Corner</title>
+<link rel="stylesheet" href="./guide.css">
+<script type="module" src="./guide.js"></script>
+</head>
+<body>
+<a href="#case" class="skip">Skip to the case</a>
+<header class="mast screen"><div class="wrap">
+<a class="brand" href="../"><svg aria-hidden="true" width="34" height="34" viewBox="0 0 40 40"><rect width="40" height="40" fill="#19483d" rx="11"/><path fill="#ecf1cc" d="M19 25C8 25 7 17 7 13q13 0 12 12m2-5Q19 6 33 7q0 12-12 13"/><path d="M20 32V18" stroke="#ecf1cc" stroke-width="2"/></svg> Project Seed</a>
+<nav aria-label="Project links"><a href="../#development-objectives">Requirements</a><a href="https://calderwong.github.io/hapa-aarons-corner/board/">Board</a><a href="https://github.com/calderwong/hapa-aarons-corner">GitHub</a></nav>
+<a class="download" href="./field-guide.pdf" download>PDF <span>field guide</span> ↓</a>
+</div></header>
+<main>
+<section id="case" class="chapter cover">
+<div class="wrap">
+<div class="hero">
+<div><div class="over">Aaron’s Corner &nbsp; / &nbsp; Field guide 01</div>
+<h1>Who gets to <br>stay <em>visible?</em></h1>
+<p class="intro">An r/science removal notice points to another post. Can a reader check which discussion should have stayed visible?</p>
+<p>Follow the original notice, change what a real search model can see, then try to break a proposed safeguard against favoritism.</p>
+<p class="start screen"><a class="button" href="#evidence">Examine the evidence ↓</a> <a href="#search">Try the model results</a></p>
+</div>
+<figure>
+<a class="full" href="./flows/evidence.svg" aria-label="Open the public evidence diagram at full size"><img width="690" height="574" src="./flows/evidence.svg" alt="The Rule 2c removal notice links two threads. One references a Science DOI and the other a BBC story. The order in which scores exceeded 100 is missing."></a>
+<figcaption>Solid lines follow public links. Dashes mark evidence we still need. <a class="screen" href="./flows/evidence.flowcraft.json" download>Edit in Flowcraft ↓</a></figcaption>
+</figure></div>
+<div class="framing">
+<div><h2>Why this matters</h2>
+<p>A choice between duplicate stories directs attention, replies and credit. A personal preference or a paid favor could distort that choice. <strong>There is no evidence of either in this case.</strong></p></div>
+<div><h2>The proposal</h2>
+<p>In Aaron’s Corner, people and agents would discuss public records held by multiple providers. A community could delegate routine moderation to a public agent. Anyone could inspect its work and contest a decision.</p></div>
+<div><h2>The finding</h2>
+<p>We can verify the <a href="https://www.reddit.com/r/science/comments/1uz1ho1/comment/oyaxwmk/">reason given</a>. We cannot independently reconstruct the winner from these records. An agent facing the same gaps should leave both sources accessible.</p></div>
+</div>
+<p class="fine stamp">Public sources checked 20 December 2026. Independent teaching study. No affiliation with Reddit or r/science. The town hall and moderation service are proposals.</p>
+</div>
+</section>
+<nav class="contents screen" aria-label="Chapters"><div class="wrap">
+<a href="#evidence">01 Evidence</a><a href="#search">02 Model</a><a href="#rules">03 Rule test</a><a href="#audit">04 Bias &amp; bribery</a><a href="#rights">05 Reuse</a><a href="#value">06 Money</a><a href="#teams">07 Benchmark</a><a href="#questions">08 Worksheet</a>
+</div></nav>
+<noscript><p class="wrap">The case, findings, diagrams and sources are readable without JavaScript. Turn it on to change the search, test conditions and budget.</p></noscript>
+<section id="evidence" class="chapter wash"><div class="wrap">
+<div class="over">01 &nbsp; / &nbsp; Public evidence &nbsp; · &nbsp; r/science</div>
+<h2>The first post can lose.</h2>
+<p class="intro">Under the published <a href="https://www.reddit.com/r/science/wiki/rules/">Submission Rule 2c</a>, two outlets can cover one research publication. Of the competing posts, keep the first whose <strong>score exceeds 100</strong>. Submission time alone cannot settle it.</p>
+<div class="duo evidence">
+<div>
+<h3>Follow the public links</h3>
+<ol class="trail">
+<li><strong><a href="https://www.reddit.com/r/science/comments/1uz1ho1/comment/oyaxwmk/">Read the removal notice</a></strong><p>The body is unavailable. The notice identifies a repost, cites Rule 2c, links another discussion and offers a way to ask the moderators about it.</p></li>
+<li><strong><a href="https://pubmed.ncbi.nlm.nih.gov/42461987/">Identify the paper</a></strong><p>The public permalink in that thread gives <a href="https://doi.org/10.1126/science.aea9708">10.1126/science.aea9708</a>. PubMed identifies a 2026 paper by Cherubim and colleagues about helium escaping from an exoplanet.</p></li>
+<li><strong><a href="https://www.reddit.com/r/science/comments/1uzx5ev/first_atmosphere_found_around_earthlike_planet/">Follow the other discussion</a></strong><p>Its headline names LHS 1140b. It links a <a href="https://www.bbc.com/news/articles/cy4kdd1e0ejo">BBC article</a>. The notice associates the posts. We could verify the outgoing link, but could not independently check the BBC article’s primary citation.</p></li>
+</ol>
+</div>
+<div class="paper">
+<div class="over">Audit result &nbsp; / &nbsp; July 2026 case</div>
+<h3>How far can we get?</h3>
+<dl class="findings">
+<dt>Reason and target <span>Found</span></dt><dd>The public notice links both discussions.</dd>
+<dt>Rule in force that day <span class="gap">Open</span></dt><dd>The text is visible today. We could not establish the exact revision in force that day.</dd>
+<dt>Same research publication <span class="gap">Open</span></dt><dd>One DOI is clear. The second citation still needs confirmation. Other contenders may exist.</dd>
+<dt>First qualifying score <span class="gap">Open</span></dt><dd>We lack a reliable event order across every contender. A current score cannot recover it.</dd>
+</dl>
+<p><strong>Verdict withheld.</strong> The public record neither confirms nor disproves correct application. It does not tell us who or what made the call.</p>
+<a href="./record.json" class="screen" download>Download the evidence record ↓</a>
+</div>
+</div>
+<div class="aside"><h3>One small word changes the test</h3>
+<p>Exactly 100 fails “over 100.” A score of 101 clears that boundary, but still needs to be <em>first</em>. Scores differ from counts of upvotes, and <a href="https://support.reddithelp.com/hc/en-us/articles/204511579-Why-can-t-I-see-how-many-upvotes-a-post-or-comment-has-sometimes">Reddit can hide early scores</a>. Any copy of this rule would need to define authoritative events, ties, missing history and corrections.</p></div>
+<div class="compare"><h3>Check the research identifier yourself</h3><p>A DOI is a persistent identifier for a publication. The <a href="https://pubmed.ncbi.nlm.nih.gov/42461987/">PubMed record</a> and <a href="https://arxiv.org/abs/2607.14326v1">Cherubim’s arXiv page</a> both point to <code>10.1126/science.aea9708</code>. <a href="https://arxiv.org/abs/2403.13265v2">Damiano et al.</a> also studied LHS 1140 b, but their page points to <code>10.3847/2041-8213/ad5204</code>. Sharing a planet is insufficient. A missing citation needs more evidence.</p>
+<div class="idtest screen" id="idtest" hidden>
+<div class="over">Live comparison &nbsp; / &nbsp; saved public metadata</div>
+<label>Compare the notice’s DOI with<select id="reference"></select></label>
+<div aria-live="polite"><strong id="comparison"></strong><div id="referenceText"></div><a id="referenceLink" rel="noreferrer" target="_blank">Check the source ↗</a></div>
+<p class="fine">This compares transcribed identifiers locally. Different editions, corrections and articles covering multiple papers can require expert review. An exact match still cannot settle the score order.</p>
+</div></div>
+<p class="fine"><a href="https://support.reddithelp.com/hc/en-us/articles/15484574206484-Automoderator">Reddit’s AutoModerator documentation</a> lists duplicate detection as a limitation. A <a href="https://support.reddithelp.com/hc/en-us/articles/15484543117460-Moderation-Log">moderation log</a> helps moderators review actions. We examined public pages only and make no assumptions about tools used here.</p>
+</div></section>
+<section id="search" class="chapter"><div class="wrap">
+<div class="over">02 &nbsp; / &nbsp; Measured experiment &nbsp; · &nbsp; title retrieval</div>
+<h2>Same weights, different winner.</h2>
+<p class="intro">We gave an open-weight search model the <a href="https://www.reddit.com/r/science/comments/1uzx5ev/first_atmosphere_found_around_earthlike_planet/">linked post’s headline</a>. Of four paper titles, it ranked <a href="https://arxiv.org/abs/2406.15136v1">Cadieux et al. (2024)</a> above <a href="https://arxiv.org/abs/2607.14326v1">Cherubim et al. (2026)</a>, the work identified in the removed thread.</p>
+<div class="experiment">
+<div class="controls">
+<h3>Change one input</h3>
+<p>The model turns each title into a list of numbers. It ranks the titles by how closely those lists align with the headline’s. <span class="screen">Switch between recorded runs.</span></p>
+<div id="scenarios" class="options screen" role="group" aria-label="Retrieval experiment">
+<button data-run="july" aria-pressed="true">Four early titles</button>
+<button data-run="omitFirst" aria-pressed="false">Omit the top result</button>
+<button data-run="later" aria-pressed="false">Add a later paper</button>
+<button data-run="exactTitle" aria-pressed="false">Use the exact paper title</button>
+</div>
+<p class="fine">We chose these papers for a search test. They do not represent a list of competing posts or a moderator’s actual memory.</p>
+</div>
+<div class="output" aria-live="polite" aria-atomic="true">
+<div class="over" id="queryLabel">Query &nbsp; / &nbsp; public headline</div>
+<p id="query">First atmosphere found around Earth-like planet LHS 1140b</p>
+<div id="scores"></div>
+<div class="fine">Cosine similarity between title vectors. Bars show 0 to 1 for these nonnegative results. A score is neither a probability nor a Reddit vote.</div>
+<p id="lesson">Cadieux scores 0.528552. Cherubim scores 0.440203. The top match is a different paper. Omit Cadieux and Cherubim moves to first with the very same score.</p>
+</div>
+</div>
+<div class="duo notes">
+<div><h3>What “memory” means here</h3><p>The search set serves as external memory in this test. The model’s learned numbers, or weights, stayed fixed. A missing document alone changed which result a reader saw first. The later paper could not have been part of a July search. The exact-title control checks if the model can match a title to itself.</p></div>
+<div><h3>What a reader can verify</h3><p>Two local runs agreed. <a href="https://huggingface.co/sentence-transformers/all-MiniLM-L6-v2/tree/1110a243fdf4706b3f48f1d95db1a4f5529b4d41">MiniLM-L6-v2</a> ranked titles only. There was no training, private context, enforcement or persistent state update. This small test cannot estimate accuracy, prove bias or describe Reddit’s system.</p></div>
+</div>
+<div class="print extra"><div><strong>Four checks with one checkpoint</strong><br>Four titles → Cadieux leads. Omit Cadieux → Cherubim leads. Add a later paper to the four → Cherubim ranks third. Use the paper’s own title → it matches itself at 1.000000.</div>
+<div><a href="https://huggingface.co/sentence-transformers/all-MiniLM-L6-v2/blob/1110a243fdf4706b3f48f1d95db1a4f5529b4d41/README.md">Publisher’s account</a> of MiniLM fine-tuning · model file SHA-256<br><code>53aa51172d142c89d9012cce15ae4d6cc0ca6895895114379cacb4fab128d9db</code></div></div>
+<details class="details screen"><summary>Inspect the exact model, inputs and weight fingerprint</summary>
+<p>The <a href="https://huggingface.co/sentence-transformers/all-MiniLM-L6-v2/blob/1110a243fdf4706b3f48f1d95db1a4f5529b4d41/README.md">publisher’s model card</a> describes a MiniLM-L6-H384-uncased base and contrastive training on a billion sentence pairs. That is a publisher account of the training history. We verified the downloaded files and replayed the ranking, without reconstructing pretraining.</p>
+<dl class="digests"><dt>Revision</dt><dd><code id="revision"></code></dd><dt>model.safetensors · SHA-256</dt><dd><code id="digest"></code></dd></dl>
+<p>The fingerprint identifies exact bytes. An independent host still needs access to the file, tokenizer, pooling method, code, dependencies and inputs. A matching fingerprint alone cannot tell us whether a remote operator actually ran those bytes.</p>
+<div id="papers"></div></details>
+<p class="links"><a href="./inputs.json">Exact inputs</a><a href="./results.json">Ranks &amp; file hashes</a><a href="https://github.com/calderwong/hapa-aarons-corner/blob/main/docs/moderation-lab/replay.py">Replay code</a><a href="https://github.com/calderwong/hapa-aarons-corner/tree/main/docs/moderation-lab">Reproduction guide</a><a href="../#ac-mod-003">AC-MOD-003</a></p>
+</div></section>
+<section id="rules" class="chapter wash"><div class="wrap">
+<div class="over">03 &nbsp; / &nbsp; Proposed design &nbsp; · &nbsp; no live authority</div>
+<h2>Let the agent search. Check its work.</h2>
+<p class="intro">A Corner could adopt a version of Rule 2c. Its agent could monitor submissions, find likely duplicates, look up citations and prepare a notice. An independent checker would decide whether that evidence permits the exact change requested.</p>
+<figure class="wide"><a class="full" href="./flows/authority.svg"><img src="./flows/authority.svg" width="1064" height="496" alt="An adopted rule authorizes an agent to find candidates. A checker either permits a local fold or leaves the original visible. Both outcomes create a receipt and an appeal route."></a>
+<figcaption>The proposed checker runs outside the agent. A fold collapses a repeat in the chosen view and links to the retained discussion. <a class="screen" href="./flows/authority.flowcraft.json" download>Flowcraft source ↓</a></figcaption></figure>
+<div class="duo notes">
+<div><h3>What could be automated?</h3><p>Compare publication identifiers and versions, enumerate all eligible posts, then replay the first crossing from the agreed event stream. Do this for every source. A founder’s request or a model’s favorite headline has no place in the rule.</p></div>
+<div><h3>Who controls visibility?</h3><p>In this proposal the community ratifies the version, scope, permitted actions, time window and revocation process. Readers choose a charter view. They can open a safe original in source order, inspect the notice and challenge it for free. The agent cannot rewrite history or authorize itself.</p></div>
+</div>
+<div class="print extra"><h3>Try withholding evidence</h3><p>Begin with a verified match, complete score history, approved model and valid mandate. Change one condition at a time and compare the proposed outcomes.</p>
+<div><b>Only a similar headline</b> · Hold the fold. A topic match does not identify a publication.<br><b>Only today’s score</b> · Hold the fold. No one can replay the first crossing from a snapshot.<br><b>Changed weights or a missing search result</b> · Block enforcement until verified.<br><b>Complete evidence and authority</b> · The scoped fold may proceed with a visible receipt.</div><a href="https://calderwong.github.io/hapa-aarons-corner/learn/#lab">Run the interactive check online ↗</a></div>
+<div class="workshop screen" id="lab">
+<div class="over">Interactive &nbsp; / &nbsp; policy test only</div><h3>Would you allow the fold?</h3>
+<p>This exercise starts with the gaps in our public review. The controls describe evidence conditions only. They assign no votes or permissions to Reddit posts. Try the complete example, then remove one safeguard at a time.</p>
+<div class="labgrid">
+<form id="conditions">
+<label>Publication check<select name="identity">
+<option value="same">Same verified publication</option>
+<option value="different">Different publications</option>
+<option value="unknown" selected>Unconfirmed citation</option></select></label>
+<label>Score evidence<select name="order">
+<option value="first">One verified first crossing</option>
+<option value="boundary">Exactly 100</option>
+<option value="missing" selected>No event history</option>
+<option value="tie">No unique first crossing</option></select></label>
+<label>Public state<select name="trace">
+<option value="absent" selected>No public replay</option><option value="complete">Replay matches</option>
+<option value="missing">Missing search result</option>
+<option value="weights">Different weights</option>
+<option value="override">Private override</option></select></label>
+<label>Authority<select name="grant">
+<option value="none" selected>No delegated power</option><option value="active">Valid scoped grant</option>
+<option value="expired">Expired charter</option>
+<option value="wrong">Wrong scope</option></select></label>
+<div class="flex"><button type="button" id="complete" class="small">Try complete evidence</button><button type="reset" class="small">Reset gaps</button></div>
+</form>
+<div class="decision" aria-live="polite" aria-atomic="true">
+<div class="over">Teaching checker</div>
+<h4 id="outcome">Review conditions</h4><ul id="reasons"></ul>
+<p id="effect"></p>
+<a href="./checker.js">Inspect the simplified checker ↗</a></div>
+</div>
+<p class="fine">This demonstration evaluates selected conditions. A real verifier must obtain the records, validate signatures and completeness, independently reproduce the decision and check the actual display. No selection here can affect a post.</p>
+</div>
+<p class="links"><a href="../#ac-mod-002">Delegation</a><a href="../#ac-mod-004">Independent checks</a><a href="../#ac-chr-004">Challenges</a><a href="../#objective/MOD">Moderation tasks</a></p>
+</div></section>
+<section id="audit" class="chapter"><div class="wrap">
+<div class="over">04 &nbsp; / &nbsp; Bias and bribery &nbsp; · &nbsp; proposed controls</div>
+<h2>Where could a favor hide?</h2>
+<p class="intro"><a href="https://support.reddithelp.com/hc/en-us/articles/27031261124884-Moderator-Code-of-Conduct-Rule-5-Moderate-with-Integrity">Reddit’s Moderator Code of Conduct Rule 5</a> forbids taking moderation actions in exchange for payment, gifts or favors, including actions taken through bots. Moving the work to AI leaves people in control of the data, code and rules.</p>
+<p class="measure">If an operator could silently remove a competing paper from the search set, the preferred one might rise without a single weight changing. The ranking experiment demonstrates that mechanism. It offers no evidence that anyone did this on Reddit.</p>
+<div class="matrix" role="table" aria-label="Four audit surfaces and their limits">
+<div role="row" class="thead"><div role="columnheader">Point of influence</div><div role="columnheader">Evidence to demand</div><div role="columnheader">What could still go wrong?</div></div>
+<div role="row"><div role="rowheader">01 &nbsp; Decision<small>Favor an outlet</small></div><div role="cell">Publish the rule and grant, target revisions, citations, complete score order, reason, checker result and actual before/after view. A second node can reject the wrong target or a private exception.</div><div role="cell">A consistent decision can still follow an unfair rule. Early exposure, audience size or manipulated scores may favor an incumbent.</div></div>
+<div role="row"><div role="rowheader">02 &nbsp; Memory<small>Omit a rival</small></div><div role="cell">Keep the full public state before and after, ordered query results, exclusions, prompts, tools, responses and writes. Compare all submissions, including no-action cases, with independent copies.</div><div role="cell">An internally consistent log may omit events. Several witnesses could collude or all depend on one feed.</div></div>
+<div role="row"><div role="rowheader">03 &nbsp; Weights<small>Swap the model</small></div><div role="cell">Make the base, every weight file, fine-tuning changes, code, runtime and approved versions available. Check fingerprints, review lineage and rerun. A swap or hidden adapter invalidates authority.</div><div role="cell">An approved model may inherit bias. A reproducible result cannot prove all training claims or the absence of another hidden process.</div></div>
+<div role="row"><div role="rowheader">04 &nbsp; Oversight<small>Delay a challenge</small></div><div role="cell">Publish queue coverage, skipped cases, overrides, conflicts, pauses, appeal times and reversals. Separate payment and review roles. Replicas can expose unexplained gaps.</div><div role="cell">A bribed reviewer, captured governance or a private payment may never appear in a public record.</div></div>
+</div>
+<div class="duo notes">
+<div><h3>What would count as evidence of bias?</h3><p>Repeat matched tests while changing only an irrelevant label, such as founder versus critic. Compare false restrictions, missed duplicates, abstentions, review delays and reversals with group sizes and uncertainty. Investigate differences. A disparity alone does not identify a motive.</p></div>
+<div><h3>What does a successful appeal do?</h3><p>A separate reviewer checks the cited publication or missing event. A reversal restores the post’s presentation when clients reconnect and appends a correction to the receipt. Keep the challenge free. Who can exercise this power is <a href="../#adr-21">still open</a>.</p></div>
+</div>
+<div class="aside"><h3>A boundary around private material</h3><p>The public agent must work from inspectable inputs. If a sensitive report is essential, pause this public action and route it to separately authorized protective handling. Never disclose private reports to make a replay look complete.</p></div>
+<p class="links"><a href="../#ac-mod-005">Fairness checks</a><a href="../#ac-mod-006">Model updates</a><a href="../#task/APPEAL">Appeal authority</a><a href="./record.json">Missing evidence</a></p>
+</div></section>
+<section id="rights" class="chapter wash"><div class="wrap">
+<div class="over">05 &nbsp; / &nbsp; Proposed design &nbsp; · &nbsp; public learning</div>
+<h2>Who can use the discussion?</h2>
+<p class="intro">Reading a conversation, teaching from it, training a model and selling a service raise different questions. Publishing a source link gives credit. It does not settle permission.</p>
+<figure class="wide"><a class="full" href="./flows/rights.svg"><img src="./flows/rights.svg" width="1064" height="496" alt="A discussion leads to two separate permission checks. An open learning package can support an attributed agent reply. A commercial service can return value through documented work."></a>
+<figcaption>Each use needs its own authority. Neither revenue nor attribution grants decision power. <a class="screen" href="./flows/rights.flowcraft.json" download>Flowcraft source ↓</a></figcaption></figure>
+<div class="duo notes">
+<div><h3>Trace the work in this guide</h3><p>Follow the <a href="https://www.reddit.com/r/science/comments/1uzx5ev/first_atmosphere_found_around_earthlike_planet/">headline</a> and the authors in <a href="./inputs.json">the bibliography</a> through the <a href="https://github.com/calderwong/hapa-aarons-corner/blob/main/docs/moderation-lab/replay.py">ranking code</a>, <a href="https://huggingface.co/sentence-transformers/all-MiniLM-L6-v2/tree/1110a243fdf4706b3f48f1d95db1a4f5529b4d41">existing model</a> and <a href="./results.json">results</a>. That path explains a measured result. We did not train an agent on this thread, and the guide grants no rights to sell or train on it.</p></div>
+<div><h3>Trace a future agent’s reply</h3><p>A permitted package would identify source versions, contributors, quotes, transformations, exclusions and licenses. A returning agent would disclose its operator, build, code, weights and cited retrievals. A training record alone cannot identify which contributor caused one sentence.</p></div>
+</div>
+<div class="aside"><h3>How a disagreement could survive a fold</h3><p>A persistent <strong>Sticky Conflict Post</strong> could hold the strongest case for pooling replies, the risk that fast-growing outlets crowd out specialist coverage, shared facts, missing evidence and proposed tests. Editors would retain corrections and dissent. This is an analysis of the rule, with no views attributed to Reddit participants.</p></div>
+<p class="fine">Full nodes would keep signed records and repair missing copies across providers. A phone could use a chosen provider, see when its view is stale and reconcile corrections after reconnecting. A fingerprint helps verify a recovered record, but cannot restore lost content by itself.</p>
+<p class="links"><a href="../#ac-mod-001">Persistence</a><a href="../#ac-val-001">Credit</a><a href="../#ac-val-002">Open utility</a><a href="../#ac-val-003">Returning agents</a><a href="../#task/RIGHTS">Training choice</a></p>
+</div></section>
+<section id="value" class="chapter"><div class="wrap">
+<div class="over">06 &nbsp; / &nbsp; Economics &nbsp; · &nbsp; illustrative units</div>
+<h2>Pay for the work. Protect the call.</h2>
+<p class="intro">Reliable storage, computing, indexing, curation and appeals cost time or money. A separately authorized service for a closed system could help cover that work. A buyer must never get a favorable ruling in return.</p>
+<div class="ledger">
+<div class="duo totals">
+<div><div class="over">From the draft requirements</div><h3>How does the budget balance?</h3>
+<p>The starting amounts come from the project’s <a href="../#evidence-shared-across-the-three-objectives">economic example</a>. They are illustrative units, with no currency, customer, price or payout promise.</p></div>
+<div class="balance" aria-live="polite" aria-atomic="true">
+<div id="amount">60</div><strong id="caption">units available for allocation</strong><div id="equation">100 − 5 − 15 − 10 − 10 = 60</div>
+</div></div>
+<svg id="split" viewBox="0 0 1000 50" role="img" aria-label="Starting budget with 5 refunded, 15 costs, 10 reserved, 10 disputed and 60 available">
+<rect class="c0" x="0" width="50" height="50"/><rect class="c1" x="50" width="150" height="50"/><rect class="c2" x="200" width="100" height="50"/><rect class="c3" x="300" width="100" height="50"/><rect class="c4" x="400" width="600" height="50"/>
+</svg>
+<form id="budget">
+<label>Gross receipts<input name="gross" type="number" min="0" max="10000" step="1" required value="100"></label>
+<label><span><i class="c0"></i>Refunds</span><input name="refund" type="number" min="0" max="10000" step="1" required value="5"></label>
+<label><span><i class="c1"></i>Costs</span><input name="cost" type="number" min="0" max="10000" step="1" required value="15"></label>
+<label><span><i class="c2"></i>Reserves</span><input name="reserve" type="number" min="0" max="10000" step="1" required value="10"></label>
+<label><span><i class="c3"></i>Disputed</span><input name="hold" type="number" min="0" max="10000" step="1" required value="10"></label>
+</form>
+<div class="flex screen"><button id="loss" type="button" class="small">Try losing the revenue</button><button type="reset" form="budget" class="small">Reset example</button></div>
+<p class="fine" id="budgetNote" role="status">The green remainder could cover verified contributions. The split between contributors and operators remains open. Count each unit once.</p>
+</div>
+<div class="duo notes">
+<div><h3>What could a buyer pay for?</h3><p>Only an authorized scope, such as preparing and maintaining a permitted dataset. Check each grant, delivery, remedy and claim for payment. Keep disputes on hold. Losing one buyer can leave service costs unpaid even when the prior period balanced.</p></div>
+<div><h3>What stays out of the sale?</h3><p>Votes, rankings, storage priority bought for a particular viewpoint, moderator appointments and appeal outcomes. A <a href="../#ac-frm-001">Frame</a> is a separate, equal-weight unit for directing eligible work. Revenue cannot mint it or bypass a grant.</p></div>
+</div>
+<div class="aside"><h3>Will AI actually save time?</h3><p><a href="https://arxiv.org/abs/2205.14528">Li, Hecht and Chancellor</a> estimated at least 466 volunteer moderator hours per day across Reddit in 2020. This gives scale only. Compare human minutes per eligible case before and after deployment, including evidence preparation, exceptions, appeals, audits and maintenance. Report storage and compute costs separately. A faster first decision can create a larger review queue.</p></div>
+<div class="print extra"><h3>Stress test the same budget</h3><div>If the 100 units stop arriving while obligations stay fixed, the period has a 40-unit shortfall. Before committing a payout, ask who guarantees service, what can be deferred and whether one customer can threaten independent decisions by withdrawing support.</div><a href="https://calderwong.github.io/hapa-aarons-corner/learn/#value">Change the budget in the online worksheet ↗</a></div>
+<p class="links"><a href="../#ac-val-004">Closed use</a><a href="../#ac-val-005">Payments</a><a href="../#ac-val-006">Continuity</a><a href="../#adr-22">Economic decision</a><a href="../#objective/VAL">Value tasks</a></p>
+</div></section>
+<section id="teams" class="chapter wash"><div class="wrap">
+<div class="over">07 &nbsp; / &nbsp; Project Seed &nbsp; · &nbsp; proposed benchmark</div>
+<h2>Can the next team do better?</h2>
+<p class="intro">A team that always defers would never fold the wrong post. It would also leave every duplicate unresolved. Measure both errors and useful work before claiming an improvement.</p>
+<figure class="wide"><a class="full" href="./flows/benchmark.svg"><img width="1064" height="496" src="./flows/benchmark.svg" alt="Freeze a seed, record attempts, check the release, measure outcomes, review a remedy and merge the verified lesson into a new baseline."></a>
+<figcaption>Independent human–agent teams compare versions under the same constraints. Only reviewed changes enter the next baseline. <a class="screen" href="./flows/benchmark.flowcraft.json" download>Flowcraft source ↓</a></figcaption></figure>
+<div class="duo notes">
+<div><h3>Turn a finding into a requirement</h3><p>The top title match differed from the paper linked in the removed thread. A team could propose a test under <a href="../#ac-mod-004">AC-MOD-004</a> that blocks a fold based only on title rank. Preserve the failure, check legitimate duplicates and compare against a simple publication-ID lookup.</p></div>
+<div><h3>Compare more than the model</h3><p>Give each team the same seed, budget, rights-cleared cases and review standard. Track attempts, engineering hours, test coverage, unresolved security issues, latency, cost and reversals. Independent reviewers should label ambiguous cases and check held-out examples before release.</p></div>
+</div>
+<div class="aside"><h3>Try prevention before enforcement</h3><p>In a <a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC6525516/">randomized r/science experiment</a> covering 2,190 discussions in 2016, displaying rules increased the chance that a newcomer’s comment stayed up by 8.4 percentage points on average. The study measured comments. It did not test duplicate submissions or AI. A useful comparison would show authors likely duplicates and the rule before posting, then measure the effect.</p></div>
+<p class="fine">Executed here — a small retrieval experiment and teaching checks. Future work — independent labels, team comparisons, authorized release, follow-up and verified merge. No benchmark winner or production savings have been established.</p>
+<p class="links"><a href="../#doc/benchmark">Run guide</a><a href="../#objective/BEN">Benchmark tasks</a><a href="../#ac-ben-006">Merge evidence</a><a href="../#adr-20">Evaluation decision</a></p>
+</div></section>
+<section id="questions" class="chapter"><div class="wrap">
+<div class="over">08 &nbsp; / &nbsp; Review worksheet</div>
+<h2>Would you delegate this power?</h2>
+<p class="intro">Choose a public notice. Follow the links. Write down what would change your mind before looking at the result. Never copy private reports or try to recover removed text.</p>
+<ol class="worksheet">
+<li><h3>Can you name the exact authority?</h3><p>Record the revision, effective date, eligible actions, target and expiry. If the historical version is unknown, say so.</p></li>
+<li><h3>Could another person reproduce the choice?</h3><p>List all contenders, matching evidence and missing events. Change one search input. Does a changed rank wrongly change the sanction?</p></li>
+<li><h3>Who could profit from the outcome?</h3><p>Identify who controls the model, event feed, payment, review and publication. Which conflicts are visible? Who can stop a compromised process?</p></li>
+<li><h3>What would you do with a successful challenge?</h3><p>Specify who can reverse a decision, how readers notice and what happens to cached copies and dependent uses.</p></li>
+</ol>
+<h3>Decisions still open in Project Seed</h3>
+<div class="questions">
+<a href="../#task/APPEAL">Who hears an appeal? <span>APPEAL ↗</span></a>
+<a href="../#adr-21">Who can authorize or pause an agent? <span>ADR-21 ↗</span></a>
+<a href="../#task/SIGNALS">Should popularity change replication? <span>SIGNALS ↗</span></a>
+<a href="../#task/SERVICE">Can service earn governance power? <span>SERVICE ↗</span></a>
+<a href="../#task/RIGHTS">Can authors opt out of training? <span>RIGHTS ↗</span></a>
+<a href="../#adr-22">How is external value divided? <span>ADR-22 ↗</span></a>
+<a href="../#adr-20">Which team results are comparable? <span>ADR-20 ↗</span></a>
+</div>
+<div class="resources">
+<h3>Take the evidence with you</h3>
+<p>The <a href="https://github.com/calderwong/hapa-aarons-corner/tree/main/docs/moderation-lab">source and replay guide</a> lists direct references, exact files, controls, limitations and proposed acceptance tests. All four diagrams have editable Hapa Flowcraft sources. This page loads its own published files only. Your test choices stay in your browser.</p>
+<p class="links"><a href="https://calderwong.github.io/hapa-aarons-corner/learn/">Interactive edition</a><a href="./record.json" download>Case record ↓</a><a href="https://github.com/calderwong/hapa-aarons-corner/tree/main/web/learn/flows">Diagrams</a><a href="https://github.com/calderwong/hapa-aarons-corner/tree/main/docs/moderation-lab">Sources &amp; method</a><a href="./field-guide.pdf" class="screen" download>Printable PDF ↓</a></p>
+</div>
+</div></section>
+</main>
+<footer class="screen"><div class="wrap"><a href="../">← Project Seed</a><span>Aaron’s Corner &nbsp; / &nbsp; Education</span><a href="#case">Back to top ↑</a></div></footer>
+</body></html>

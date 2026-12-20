@@ -1,0 +1,58 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1064 496" width="1064" height="496" role="img" aria-labelledby="title desc">
+<title id="title">How a Corner could check a repost</title>
+<desc id="desc">A proposed delegated rule. The agent finds candidates. A separate checker decides whether a specific view change is authorized. Both outcomes leave a receipt. The community adopts a specific rule, scope, time window, review route and permitted local action before a public agent acts. Read the eligible public event set and retrieve likely same-publication posts. Preserve exclusions, tool replies and changes to memory. Another node checks the mandate, public state, publication identity, full score order, exact target and allowed operation. Any failed check blocks a fold. An uncertain match, incomplete log or failed replay cannot restrict a source. Revisit only with new evidence. In this proposed rule only, connect the repeat to the retained discussion in a chosen view. Publish a receipt and offer a free challenge. Independent replicas keep receipts and original records. A successful challenge appends a reversal and restores presentation on reconnect.</desc>
+<defs>
+<pattern id="grid" width="14" height="14" patternUnits="userSpaceOnUse"><circle cx="4" cy="4" r="1" fill="#244c44" opacity=".15"/></pattern>
+<marker id="arrow0" viewBox="0 0 10 10" markerWidth="5" markerHeight="5" refX="10" refY="5" orient="auto"><path d="M0 0L10 5L0 10Z" fill="#33685e"/></marker><marker id="arrow1" viewBox="0 0 10 10" markerWidth="5" markerHeight="5" refX="10" refY="5" orient="auto"><path d="M0 0L10 5L0 10Z" fill="#ae5019"/></marker>
+</defs>
+<rect width="100%" height="100%" rx="18" fill="#f6f4ea"/>
+<rect width="100%" height="100%" rx="18" fill="url(#grid)"/>
+<g font-family="Arial, sans-serif" fill="#244c44">
+<text x="28" y="42" font-size="17" font-weight="bold" letter-spacing="1.6">HOW A CORNER COULD CHECK A REPOST</text>
+<text x="1036" y="42" text-anchor="end" font-family="monospace" font-size="16">FIG. 02</text>
+<path d="M 311 143 L 386 143" stroke="#33685e" stroke-width="3.5" fill="none" stroke-linejoin="round" marker-end="url(#arrow0)"/>
+<path d="M 678 143 L 744 143" stroke="#33685e" stroke-width="3.5" fill="none" stroke-linejoin="round" marker-end="url(#arrow0)"/>
+<path d="M 890 208 L 890 308" stroke="#33685e" stroke-width="3.5" fill="none" stroke-linejoin="round" marker-end="url(#arrow0)"/>
+<rect x="863" y="243" width="54" height="30" rx="7" fill="#f6f4ea"/><text x="890" y="264" font-size="19" font-weight="bold" fill="#33685e" text-anchor="middle">Yes</text>
+<path d="M 890 208 L 890 224 Q 890 234 880 234 L 542 234 Q 532 234 532 244 L 532 308" stroke="#ae5019" stroke-width="3.5" fill="none" stroke-linejoin="round" stroke-dasharray="7 6" marker-end="url(#arrow1)"/>
+<rect x="660" y="219" width="54" height="30" rx="7" fill="#f6f4ea"/><text x="687" y="240" font-size="19" font-weight="bold" fill="#ae5019" text-anchor="middle">No</text>
+<path d="M 386 373 L 320 373" stroke="#33685e" stroke-width="3.5" fill="none" stroke-linejoin="round" marker-end="url(#arrow0)"/>
+<path d="M 890 438 L 890 454 Q 890 464 880 464 L 184 464 Q 174 464 174 454 L 174 438" stroke="#33685e" stroke-width="3.5" fill="none" stroke-linejoin="round" marker-end="url(#arrow0)"/>
+<g transform="translate(28 78)" fill="#164e43">
+<rect x="9" y="0" width="274" height="130" rx="13" fill="#d3ecda" stroke="#164e43" stroke-width="1.4"/>
+<g transform="translate(258 26)" fill="none" stroke="#164e43" stroke-width="1.8" stroke-linejoin="round"><path d="M-6 -8H2L7 -3V8H-6ZM2 -8V-3H7M-3 1H4M-3 5H2"/></g>
+<text x="25" y="31" font-size="14" font-weight="700" letter-spacing="1.1">01  /  AUTHORITY</text>
+<text x="25" y="72" font-size="27" font-family="Georgia, serif" font-weight="bold">Pin the rule</text>
+<text x="25" y="105" font-size="19">Mandate and revision</text></g>
+<g transform="translate(386 78)" fill="#254f6a">
+<rect x="0" y="0" width="292" height="130" rx="13" fill="#d5e6f0" stroke="#254f6a" stroke-width="1.4"/>
+<g transform="translate(258 26)" fill="none" stroke="#254f6a" stroke-width="1.8" stroke-linejoin="round"><path d="M-8 -6H7M-8 0H7M-8 6H7"/><circle cx="-3" cy="-6" r="2"/><circle cx="3" r="2"/><circle cx="-3" cy="6" r="2"/></g>
+<text x="25" y="31" font-size="14" font-weight="700" letter-spacing="1.1">02  /  PUBLIC AGENT</text>
+<text x="25" y="72" font-size="27" font-family="Georgia, serif" font-weight="bold">Find candidates</text>
+<text x="25" y="105" font-size="19">All inputs and ranks</text></g>
+<g transform="translate(744 78)" fill="#164e43">
+<rect x="0" y="0" width="292" height="130" rx="13" fill="#d3ecda" stroke="#164e43" stroke-width="1.4"/>
+<g transform="translate(258 26)" fill="none" stroke="#164e43" stroke-width="1.8" stroke-linejoin="round"><path d="M0 -9L9 0L0 9L-9 0Z"/></g>
+<text x="25" y="31" font-size="14" font-weight="700" letter-spacing="1.1">03  /  CHECKER</text>
+<text x="25" y="72" font-size="27" font-family="Georgia, serif" font-weight="bold">Proof complete?</text>
+<text x="25" y="105" font-size="19">Same paper · first &gt; 100</text></g>
+<g transform="translate(386 308)" fill="#823812">
+<rect x="0" y="0" width="292" height="130" rx="13" fill="#ffe0b5" stroke="#823812" stroke-width="1.4"/>
+<g transform="translate(258 26)" fill="none" stroke="#823812" stroke-width="1.8" stroke-linejoin="round"><circle r="8"/><circle r="3"/></g>
+<text x="25" y="31" font-size="14" font-weight="700" letter-spacing="1.1">NO  /  ABSTAIN</text>
+<text x="25" y="72" font-size="27" font-family="Georgia, serif" font-weight="bold">Leave visible</text>
+<text x="25" y="105" font-size="19">Record the missing proof</text></g>
+<g transform="translate(744 308)" fill="#164e43">
+<rect x="0" y="0" width="292" height="130" rx="13" fill="#d3ecda" stroke="#164e43" stroke-width="1.4"/>
+<g transform="translate(258 26)" fill="none" stroke="#164e43" stroke-width="1.8" stroke-linejoin="round"><path d="M-8 -6H7M-8 0H7M-8 6H7"/><circle cx="-3" cy="-6" r="2"/><circle cx="3" r="2"/><circle cx="-3" cy="6" r="2"/></g>
+<text x="25" y="31" font-size="14" font-weight="700" letter-spacing="1.1">YES  /  SCOPED VIEW</text>
+<text x="25" y="72" font-size="27" font-family="Georgia, serif" font-weight="bold">Fold the repeat</text>
+<text x="25" y="105" font-size="19">Keep the source link</text></g>
+<g transform="translate(28 308)" fill="#f6f7db">
+<rect x="0" y="0" width="292" height="130" rx="13" fill="#18493f" stroke="#f6f7db" stroke-width="1.4"/>
+<g transform="translate(258 26)" fill="none" stroke="#f6f7db" stroke-width="1.8" stroke-linejoin="round"><ellipse cy="-6" rx="8" ry="3"/><path d="M-8 -6V6C-8 10 8 10 8 6V-6M-8 0C-8 5 8 5 8 0"/></g>
+<text x="25" y="31" font-size="14" font-weight="700" letter-spacing="1.1">BOTH  /  RECEIPT</text>
+<text x="25" y="72" font-size="27" font-family="Georgia, serif" font-weight="bold">Check and appeal</text>
+<text x="25" y="105" font-size="19">Preserve every outcome</text></g>
+</g>
+</svg>

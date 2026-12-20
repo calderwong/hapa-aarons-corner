@@ -1,0 +1,95 @@
+{
+  "title": "Public evidence review of r/science submission rule 2c",
+  "checkedOn": "2026-12-20",
+  "scope": "Independent teaching example. No action taken. Only public pages were examined. Null means unverified here.",
+  "rule": {
+    "url": "https://www.reddit.com/r/science/wiki/rules/",
+    "clause": "Submission Rule 2c",
+    "summary": "Group submissions by original research publication. Retain the first post to attain a score over 100, irrespective of submission order.",
+    "revisionAtEvent": null
+  },
+  "observable": {
+    "notice": {
+      "url": "https://www.reddit.com/r/science/comments/1uz1ho1/comment/oyaxwmk/",
+      "thread": "1uz1ho1",
+      "notice": "oyaxwmk",
+      "reason": "repost",
+      "paperDOI": "10.1126/science.aea9708",
+      "permalink": "https://www.science.org/doi/10.1126/science.aea9708",
+      "authority": "https://pubmed.ncbi.nlm.nih.gov/42461987/"
+    },
+    "linkedDiscussion": {
+      "url": "https://www.reddit.com/r/science/comments/1uzx5ev/first_atmosphere_found_around_earthlike_planet/",
+      "thread": "1uzx5ev",
+      "articleWithoutTracking": "https://www.bbc.com/news/articles/cy4kdd1e0ejo",
+      "independentlyVerifiedPaperDOI": null
+    }
+  },
+  "unresolved": {
+    "allEligibleContenders": null,
+    "samePublicationIndependentlyEstablished": null,
+    "orderedScoreCrossings": null,
+    "firstOver100": null,
+    "decisionMakerOrTool": null,
+    "privateModerationRecords": null
+  },
+  "conclusion": "A stated reason and a link are observable. The record reviewed cannot independently establish whether the correct post was retained. No finding of misconduct, bias or intent.",
+  "proposedResponse": "Abstain from any restrictive view change until all necessary evidence and authority are independently verified. This is an Aaron’s Corner proposal, not a Reddit policy.",
+  "independentExperiment": {
+    "inputs": "./inputs.json",
+    "results": "./results.json",
+    "code": "https://github.com/calderwong/hapa-aarons-corner/blob/main/docs/moderation-lab/replay.py",
+    "scope": "Retrieval from a selected bibliography only. No training or action. No reconstruction of a moderator’s state."
+  },
+  "proposedReceipt": {
+    "status": "Field checklist only. No actual agent receipt exists for this case.",
+    "fields": [
+      "Corner ID, charter revision and clause, mandate, ratification, scope, validity and revocation status",
+      "All competing event IDs and revisions, source snapshots and publication evidence, eligibility interval and ordering source, corrections and gaps",
+      "Exact full model files and adapters, publisher and base lineage, approval record, configuration, code, execution environment and independent reproduction",
+      "Complete public memory before and after, prompts, retrieval query, ranked inputs, exclusions, tool calls and replies, state writes",
+      "Proposed action, reasons, target, applicable view, independent check, resulting view difference or refusal, emergency path if separately applicable",
+      "Receipt ID and signatures, independent replicas, challenge route, resolution history and correction propagation"
+    ]
+  },
+  "sources": {
+    "rule5": "https://support.reddithelp.com/hc/en-us/articles/27031261124884-Moderator-Code-of-Conduct-Rule-5-Moderate-with-Integrity",
+    "automod": "https://support.reddithelp.com/hc/en-us/articles/15484574206484-Automoderator",
+    "log": "https://support.reddithelp.com/hc/en-us/articles/15484543117460-Moderation-Log",
+    "votehelp": "https://support.reddithelp.com/hc/en-us/articles/204511579-Why-can-t-I-see-how-many-upvotes-a-post-or-comment-has-sometimes",
+    "matias": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6525516/",
+    "labor": "https://arxiv.org/abs/2205.14528",
+    "card": "https://huggingface.co/sentence-transformers/all-MiniLM-L6-v2/blob/1110a243fdf4706b3f48f1d95db1a4f5529b4d41/README.md",
+    "modeltree": "https://huggingface.co/sentence-transformers/all-MiniLM-L6-v2/tree/1110a243fdf4706b3f48f1d95db1a4f5529b4d41",
+    "damiano": "https://arxiv.org/abs/2403.13265v2",
+    "cadieux": "https://arxiv.org/abs/2406.15136v1",
+    "cherubim": "https://arxiv.org/abs/2607.14326v1"
+  },
+  "identifierChecks": [
+    {
+      "key": "bbc",
+      "label": "BBC link in the notice’s target",
+      "source": "https://www.reddit.com/r/science/comments/1uzx5ev/first_atmosphere_found_around_earthlike_planet/",
+      "article": "https://www.bbc.com/news/articles/cy4kdd1e0ejo",
+      "publicationDOI": null
+    },
+    {
+      "key": "pubmed",
+      "label": "PubMed entry 42461987",
+      "source": "https://pubmed.ncbi.nlm.nih.gov/42461987/",
+      "publicationDOI": "10.1126/science.aea9708"
+    },
+    {
+      "key": "cherubim",
+      "label": "Cherubim et al. · related DOI",
+      "source": "https://arxiv.org/abs/2607.14326v1",
+      "publicationDOI": "10.1126/science.aea9708"
+    },
+    {
+      "key": "damiano",
+      "label": "Damiano et al. · related DOI",
+      "source": "https://arxiv.org/abs/2403.13265v2",
+      "publicationDOI": "10.3847/2041-8213/ad5204"
+    }
+  ]
+}

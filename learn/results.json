@@ -1,0 +1,119 @@
+{
+  "scope": "Independent title retrieval only. No moderation action or training.",
+  "model": "sentence-transformers/all-MiniLM-L6-v2",
+  "revision": "1110a243fdf4706b3f48f1d95db1a4f5529b4d41",
+  "sha256": {
+    "config.json": "953f9c0d463486b10a6871cc2fd59f223b2c70184f49815e7efbcab5d8908b41",
+    "tokenizer.json": "be50c3628f2bf5bb5e3a7f17b1f74611b2561a3a27eeab05e5aa30f411572037",
+    "1_Pooling/config.json": "4be450dde3b0273bb9787637cfbd28fe04a7ba6ab9d36ac48e92b11e350ffc23",
+    "tokenizer_config.json": "acb92769e8195aabd29b7b2137a9e6d6e25c476a4f15aa4355c233426c61576b",
+    "special_tokens_map.json": "303df45a03609e4ead04bc3dc1536d0ab19b5358db685b6f3da123d05ec200e3",
+    "vocab.txt": "07eced375cec144d27c900241f3e339478dec958f92fddbc551f295c992038a3",
+    "model.safetensors": "53aa51172d142c89d9012cce15ae4d6cc0ca6895895114379cacb4fab128d9db"
+  },
+  "weightBytes": 90868376,
+  "inputsSHA256": "4a0f932cfc0445bbc9fd333fa9d205b5de508a92538f5e056008191fd8e96eb2",
+  "scriptSHA256": "25f1338e0f872ca28090c0d79f2d2f4afd2a2e783c4fd7f7c015fbd0ac1c7038",
+  "profile": {
+    "python": "3.9.6",
+    "platform": "Darwin",
+    "arch": "arm64",
+    "torch": "2.8.0",
+    "transformers": "4.57.3",
+    "tokenizers": "0.22.1",
+    "safetensors": "0.7.0",
+    "device": "CPU",
+    "threads": 1,
+    "precision": "float32",
+    "attention": "eager",
+    "seed": 0,
+    "pooling": "attention-mask mean, L2 normalized, 384 dimensions",
+    "maxLength": 256,
+    "tokenCounts": {
+      "query": 15,
+      "1704.05556": 14,
+      "2403.13265": 14,
+      "2406.15136": 26,
+      "2607.14326": 21,
+      "2608.19120": 33
+    },
+    "adapters": [],
+    "externalToolsDuringRanking": [],
+    "stateWrites": [],
+    "unusedCheckpointKeys": []
+  },
+  "rankings": {
+    "july": [
+      {
+        "id": "2406.15136",
+        "cosine": 0.528552
+      },
+      {
+        "id": "2607.14326",
+        "cosine": 0.440203
+      },
+      {
+        "id": "2403.13265",
+        "cosine": 0.392856
+      },
+      {
+        "id": "1704.05556",
+        "cosine": 0.324899
+      }
+    ],
+    "omitFirst": [
+      {
+        "id": "2607.14326",
+        "cosine": 0.440203
+      },
+      {
+        "id": "2403.13265",
+        "cosine": 0.392856
+      },
+      {
+        "id": "1704.05556",
+        "cosine": 0.324899
+      }
+    ],
+    "later": [
+      {
+        "id": "2406.15136",
+        "cosine": 0.528552
+      },
+      {
+        "id": "2608.19120",
+        "cosine": 0.464989
+      },
+      {
+        "id": "2607.14326",
+        "cosine": 0.440203
+      },
+      {
+        "id": "2403.13265",
+        "cosine": 0.392856
+      },
+      {
+        "id": "1704.05556",
+        "cosine": 0.324899
+      }
+    ],
+    "exactTitle": [
+      {
+        "id": "2607.14326",
+        "cosine": 1.0
+      },
+      {
+        "id": "2406.15136",
+        "cosine": 0.506542
+      },
+      {
+        "id": "1704.05556",
+        "cosine": 0.447991
+      },
+      {
+        "id": "2403.13265",
+        "cosine": 0.113149
+      }
+    ]
+  }
+}

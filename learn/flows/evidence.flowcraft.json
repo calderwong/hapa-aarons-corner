@@ -1,0 +1,173 @@
+{
+  "format": "flowcraft",
+  "version": 6,
+  "id": "evidence",
+  "title": "What the removal notice lets us check",
+  "description": "Trace the public r/science notice to two outgoing links. Neither supplies a time-ordered score record. Dashes mark a missing evidentiary link.",
+  "nodes": [
+    {
+      "id": "notice",
+      "type": "data",
+      "label": "01  /  REMOVED\nRule 2c notice\nr/science · 1uz1ho1",
+      "notes": "Open the public notice oyaxwmk. It cites a repost and points readers to another discussion. The removed body is unnecessary for this check.",
+      "x": 28,
+      "y": 72,
+      "w": 282,
+      "h": 115,
+      "color": "teal",
+      "status": "none"
+    },
+    {
+      "id": "linked",
+      "type": "data",
+      "label": "02  /  LINKED\nOther discussion\nr/science · 1uzx5ev",
+      "notes": "Follow the notice itself. The visible headline identifies LHS 1140b and links to a BBC story.",
+      "x": 380,
+      "y": 72,
+      "w": 282,
+      "h": 115,
+      "color": "teal",
+      "status": "none"
+    },
+    {
+      "id": "paper",
+      "type": "data",
+      "label": "SOURCE A\nScience paper\n10.1126/science.aea9708",
+      "notes": "The public permalink and PubMed record agree on the DOI. This establishes one paper reference.",
+      "x": 28,
+      "y": 247,
+      "w": 282,
+      "h": 115,
+      "color": "blue",
+      "status": "none"
+    },
+    {
+      "id": "article",
+      "type": "data",
+      "label": "SOURCE B\nBBC coverage\nArticle cy4kdd1e0ejo",
+      "notes": "The other discussion links to BBC coverage. Confirm the article’s primary citation before treating the two sources as equivalent.",
+      "x": 380,
+      "y": 247,
+      "w": 282,
+      "h": 115,
+      "color": "blue",
+      "status": "none"
+    },
+    {
+      "id": "unknown",
+      "type": "note",
+      "label": "MISSING EVIDENCE\nWho passed 100 first?\nNo crossing history in the notice",
+      "notes": "The visible links cannot establish the score order of all eligible posts. Record an unknown and hold any proposed restriction.",
+      "x": 136,
+      "y": 431,
+      "w": 418,
+      "h": 114,
+      "color": "amber",
+      "status": "none"
+    }
+  ],
+  "edges": [
+    {
+      "id": "notice-linked",
+      "from": "notice",
+      "to": "linked",
+      "fromPort": "right",
+      "toPort": "left",
+      "label": "",
+      "color": "teal",
+      "dashed": false
+    },
+    {
+      "id": "notice-paper",
+      "from": "notice",
+      "to": "paper",
+      "fromPort": "bottom",
+      "toPort": "top",
+      "label": "",
+      "color": "teal",
+      "dashed": false
+    },
+    {
+      "id": "linked-article",
+      "from": "linked",
+      "to": "article",
+      "fromPort": "bottom",
+      "toPort": "top",
+      "label": "",
+      "color": "teal",
+      "dashed": false
+    },
+    {
+      "id": "paper-unknown",
+      "from": "paper",
+      "to": "unknown",
+      "fromPort": "bottom",
+      "toPort": "left",
+      "label": "",
+      "color": "amber",
+      "dashed": true
+    },
+    {
+      "id": "article-unknown",
+      "from": "article",
+      "to": "unknown",
+      "fromPort": "bottom",
+      "toPort": "right",
+      "label": "",
+      "color": "amber",
+      "dashed": true
+    }
+  ],
+  "assets": [],
+  "lighting": {
+    "nodes": {
+      "mode": "solid",
+      "colorMode": "palette",
+      "color": "#35e5ff",
+      "color2": "#b77cff",
+      "intensity": 60,
+      "spread": 10,
+      "width": 1.6,
+      "min": 35,
+      "max": 100,
+      "speed": 0.6,
+      "duty": 50,
+      "phase": 0
+    },
+    "edges": {
+      "mode": "pulse",
+      "colorMode": "custom",
+      "color": "#35e5ff",
+      "color2": "#b77cff",
+      "intensity": 65,
+      "spread": 9,
+      "width": 1.8,
+      "min": 35,
+      "max": 100,
+      "speed": 0.6,
+      "duty": 50,
+      "phase": 0
+    }
+  },
+  "voice": {
+    "playback": "click"
+  },
+  "space": {
+    "mode": "2d",
+    "yaw": -28,
+    "pitch": 32,
+    "zoom": 1,
+    "panX": 0,
+    "panY": 0,
+    "focusX": 0,
+    "focusY": 0,
+    "focusZ": 0,
+    "depth": 24,
+    "grid": true
+  },
+  "view": {
+    "x": 0,
+    "y": 0,
+    "k": 1
+  }
+}
