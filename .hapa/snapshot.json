@@ -8,10 +8,10 @@
   "provenance": {
     "owner": "hapa-overwatch-kanban",
     "policy": "hapa.repository-board-policy/v1",
-    "sourceEventCount": 369,
-    "sourceEventId": "evt_1797797969710_f01240c3",
-    "sourceUpdatedAt": "2026-12-20T20:19:29.710Z",
-    "sourceSha256": "f323b8d3581dc897faeb800dc1abef7c70e0366a7a2943100bc778eec05c7f4f",
+    "sourceEventCount": 371,
+    "sourceEventId": "evt_1797798723693_aaece6af",
+    "sourceUpdatedAt": "2026-12-20T20:32:03.693Z",
+    "sourceSha256": "e94173898655695e0b72738147d24b2a3886917b6b0d1a3c17c32a6a876ca71f",
     "projection": "allowlisted task fields and strategies; private history and local evidence excluded",
     "authority": "coordination projection; assertions do not grant execution or certify acceptance"
   },
@@ -14996,7 +14996,7 @@
       "id": "ac-c92ac189-3cb3-4693-9db4-ade31047e869",
       "title": "Project Seed · ship the linked requirements reader",
       "description": "Owner repository calderwong/hapa-aarons-corner #1504790625. Branch codex/project-seed from 8ec32c700228fb2771bcc8481765da09a306633b. Hapa standards and original requirements checked. Bind a single main board and prove status readback.",
-      "column": "in_progress",
+      "column": "done",
       "priority": "P0",
       "owner": "Codex",
       "workTracks": [
@@ -15006,14 +15006,18 @@
       "acceptance": [
         "Verify all AC and proposal mappings, browser reader and state changes, board audit and private remote."
       ],
-      "nextAction": "Register the document tasks, implement reader and verify live and offline states.",
+      "nextAction": "Recheck the mappings and reader on each approved source revision.",
       "dependencyGates": [],
-      "verification": null,
+      "verification": {
+        "status": "passed",
+        "note": "Reader delivery only. Verified 369 task mappings, Markdown source digest, all chapter badges, live and fallback state, session and navigation, private board publication and Quest Keeper coverage. No forum feature or user decision accepted.",
+        "evidenceCount": 5
+      },
       "decision": null,
       "blockedBy": [],
       "explicitHoldCount": 0,
-      "sourceEventId": "evt_1797797890322_b7e7eb2e",
-      "updatedAt": "2026-12-20T20:18:10.321Z",
+      "sourceEventId": "evt_1797798723693_aaece6af",
+      "updatedAt": "2026-12-20T20:32:03.693Z",
       "actor": "Codex"
     }
   ],

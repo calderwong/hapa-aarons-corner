@@ -31,3 +31,12 @@ The node retains an offline draft bundle. Compare release hashes and schemas man
 Every one of the 42 catalog IDs has its own standard check on the board. For each record, run the applicable cases, identify the build, operating profile, limitations, evidence type and reviewer. These open checks include security, portability, recovery, identity, updates, accessible UI and owner receipts. Board coverage alone cannot certify this node.
 
 [Conformance catalog](standards/base-hapa-node/0.1.0-draft.1/conformance-catalog.json) · [Operations and parity](OPERATIONS.md) · [Board](https://github.com/calderwong/hapa-aarons-corner/tree/hapa-board)
+
+## Initial delivery record
+
+On 20 December 2026, the [reader build](https://github.com/calderwong/hapa-aarons-corner/commit/e2eadd114c61c38e5aa002a1c70a53a33bcc1c04) was checked against the local owner and [published board](https://github.com/calderwong/hapa-aarons-corner/tree/91e86620f54dfb46b168794d2898f12a56d462d6).
+
+- Quest Keeper returned `up_to_protocol` for the board. A second source reconciliation proposed zero additions. No dependency cycle or unknown prerequisite was reported.
+- The 369 linked cards span eight typed tracks. Only [Project Seed](https://github.com/calderwong/hapa-aarons-corner/blob/hapa-board/README.md#ac-c92ac189-3cb3-4693-9db4-ade31047e869) was marked done. The 368 remaining cards include all 185 catalog obligations. No policy or architecture decision was accepted.
+- The private GitHub board JSON and local snapshot had matching SHA-256 `19413e4158f232614714474558d9a116ea4393bcddff3eb4d43ad131e0c86667`. This is a historical checkpoint. The live board may change.
+- Node checks covered the document and standard hashes, task mapping, API/session boundaries, simulated outages and incomplete readings. Chromium covered desktop and phone-sized layouts, search, every catalog and appendix badge count, task links, filters, a simulated review state and session recovery. A hidden Electron load displayed 369 tasks on macOS. These checks did not run forum scenarios, test physical phones or certify full node conformance.
