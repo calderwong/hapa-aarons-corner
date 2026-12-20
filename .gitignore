@@ -1,0 +1,8 @@
+.env*
+.node_token
+node_modules/
+.DS_Store
+data/
+artifacts/
+*.log
+.runtime/
