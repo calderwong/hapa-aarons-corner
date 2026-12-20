@@ -157,6 +157,7 @@ function objectivePanel(){
    </section>`
  }).join('')
  return `<div id="objectives"><div class="label"><a href="#development-objectives">Development objectives</a></div>
+   <p class="seed-intro">Project Seed is the plan for building Aaron’s Corner. Explore the requirements below or follow each one to a task on the board. The forum itself is still a proposal.</p>
    ${items}
    <div class="trial"><strong>Start a benchmark run</strong>
     <p>Keep a local copy of the baseline and record your team’s results. Nothing is submitted.</p>

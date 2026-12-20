@@ -1,4 +1,5 @@
 .logo{font:700 21px var(--serif);margin-right:4vw}.github{margin-left:auto;font-size:14px}
+.purpose{font-size:14px;margin:4px 0 7px;color:var(--ink)}
 main{padding:30px 3vw 12px;max-width:none}h1{font:500 44px/1.1 var(--serif);letter-spacing:-1.2px;margin:7px 0}
 #status,.summary,.empty,.foot{color:var(--quiet);font-size:13px}.tools{max-width:980px;margin:17px 0}.summary,.lane h2{display:flex;align-items:center;justify-content:space-between;margin-bottom:10px}
 #lanes{display:flex;gap:13px;overflow:auto;padding:1px 1px 12px;scroll-snap-type:x proximity}

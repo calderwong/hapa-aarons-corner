@@ -38,6 +38,7 @@ article table{font:14px/1.6 system-ui;border-collapse:collapse;width:100%;min-wi
 .field-guide:hover{color:#fff}.field-guide:hover strong{text-decoration:underline;text-underline-offset:4px}
 #objectives{margin:26px 0 34px}
 #objectives .label a{text-decoration:none}
+.seed-intro{font-size:15px;color:#364d46;margin:8px 0 4px;line-height:1.5}
 .objective{display:flex;gap:16px;padding:18px 0;border-bottom:1px solid var(--line)}
 .objective .index{font:italic 26px/1 var(--serif);color:#9e4e2d}
 .objective h3{font:600 21px/1.25 var(--serif);letter-spacing:-.3px}
