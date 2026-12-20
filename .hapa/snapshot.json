@@ -8,10 +8,10 @@
   "provenance": {
     "owner": "hapa-overwatch-kanban",
     "policy": "hapa.repository-board-policy/v1",
-    "sourceEventCount": 404,
-    "sourceEventId": "evt_1797801388492_b735d54a",
-    "sourceUpdatedAt": "2026-12-20T21:16:28.492Z",
-    "sourceSha256": "8bde33c0f4c5d5338d98c85884226f84b9e6321c59ab6b2b06a4c5f043b2889f",
+    "sourceEventCount": 406,
+    "sourceEventId": "evt_1797801605704_1741493e",
+    "sourceUpdatedAt": "2026-12-20T21:20:05.704Z",
+    "sourceSha256": "66eb5ab9085ef3e0915cd1d6aac954125f22b6329bc3a13dfc06afeca86f53dd",
     "projection": "allowlisted task fields and strategies; private history and local evidence excluded",
     "authority": "coordination projection; assertions do not grant execution or certify acceptance"
   },
@@ -16903,34 +16903,6 @@
       "actor": "Codex"
     },
     {
-      "id": "ac-0c1a7a35-f405-46c2-8fc7-882271c74851",
-      "title": "OBJECTIVES · Publish the development objectives and traceability views",
-      "description": "Integrate the three owner objectives into the master catalog, reader and linked boards. Preserve all issued IDs.",
-      "column": "in_progress",
-      "priority": "P0",
-      "owner": "Codex",
-      "workTracks": [
-        "delivery"
-      ],
-      "dependsOn": [],
-      "acceptance": [
-        "Verify catalog links, fork packet, objective filters, published snapshot and regression checks. No product acceptance is implied."
-      ],
-      "nextAction": "Verify the published requirements, task mappings and reader before recording technical delivery.",
-      "dependencyGates": [],
-      "verification": {
-        "status": "pending",
-        "note": "",
-        "evidenceCount": 0
-      },
-      "decision": null,
-      "blockedBy": [],
-      "explicitHoldCount": 0,
-      "sourceEventId": "evt_1797801388492_b735d54a",
-      "updatedAt": "2026-12-20T21:16:28.492Z",
-      "actor": "Codex"
-    },
-    {
       "id": "ac-c92ac189-3cb3-4693-9db4-ade31047e869",
       "title": "Project Seed · ship the linked requirements reader",
       "description": "Owner repository calderwong/hapa-aarons-corner #1504790625. Branch codex/project-seed from 8ec32c700228fb2771bcc8481765da09a306633b. Hapa standards and original requirements checked. Bind a single main board and prove status readback.",
@@ -16956,6 +16928,34 @@
       "explicitHoldCount": 0,
       "sourceEventId": "evt_1797798723693_aaece6af",
       "updatedAt": "2026-12-20T20:32:03.693Z",
+      "actor": "Codex"
+    },
+    {
+      "id": "ac-0c1a7a35-f405-46c2-8fc7-882271c74851",
+      "title": "OBJECTIVES · Publish the development objectives and traceability views",
+      "description": "Integrate the three owner objectives into the master catalog, reader and linked boards. Preserve all issued IDs.",
+      "column": "done",
+      "priority": "P0",
+      "owner": "Codex",
+      "workTracks": [
+        "delivery"
+      ],
+      "dependsOn": [],
+      "acceptance": [
+        "Verify catalog links, fork packet, objective filters, published snapshot and regression checks. No product acceptance is implied."
+      ],
+      "nextAction": "Review the three decision records and plan the first independent trial.",
+      "dependencyGates": [],
+      "verification": {
+        "status": "passed",
+        "note": "Documentation and planning interface only. Future team benchmarks, autonomous moderation, fairness and commercial operations remain unverified.",
+        "evidenceCount": 4
+      },
+      "decision": null,
+      "blockedBy": [],
+      "explicitHoldCount": 0,
+      "sourceEventId": "evt_1797801605704_1741493e",
+      "updatedAt": "2026-12-20T21:20:05.704Z",
       "actor": "Codex"
     }
   ],
