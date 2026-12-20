@@ -32,6 +32,12 @@ Every one of the 42 catalog IDs has its own standard check on the board. For eac
 
 [Conformance catalog](standards/base-hapa-node/0.1.0-draft.1/conformance-catalog.json) · [Operations and parity](OPERATIONS.md) · [Board](https://github.com/calderwong/hapa-aarons-corner/tree/hapa-board)
 
+## Development objectives revision
+
+[Evaluation guide](BENCHMARK.md) · [Objective map](../.hapa/objectives.json)
+
+The second delivery adds three linked objectives, 18 AC/VT pairs, six proposed acceptance scenarios, three epics and three pending decisions. One delivery card records the reader and documentation changes separately. This brings the current edition to 400 cards across the same eight typed tracks. Objective counts cover the ten new product tasks per group. The integration card and earlier foundations stay outside those groups. A local run packet documents scope and evidence without granting access to the upstream ledger.
+
 ## Initial delivery record
 
 On 20 December 2026, the [reader build](https://github.com/calderwong/hapa-aarons-corner/commit/e2eadd114c61c38e5aa002a1c70a53a33bcc1c04) was checked against the local owner and [published board](https://github.com/calderwong/hapa-aarons-corner/tree/91e86620f54dfb46b168794d2898f12a56d462d6).

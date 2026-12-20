@@ -8,6 +8,12 @@
 - Checks — `npm test` uses Node only. `npm run test:browser` needs an existing Playwright runtime and its Chromium, optionally located via PLAYWRIGHT_ROOT and CHROMIUM_PATH. It starts one ephemeral server and a bounded headless browser, with shutdown in finally. No component installs software.
 - Settings — the operator controls the port and optional API credential via the environment. Do not put credentials in Git, URLs or the UI.
 
+## Team isolation and objective scope
+
+Use `AC_SNAPSHOT_ONLY=1 npm start` to avoid contacting Overwatch from a fork. Keep issued IDs immutable and create separate team workspaces. A download from the reader is a local starter packet with no upstream write credentials. Use `node scripts/cli.mjs docs benchmark` for the field guide. The board API includes objective metadata and a code on each of the 30 new product records. BEN, MOD and VAL each filter to ten direct tasks. Foundation links reference inherited obligations outside those counts. OBJECTIVES tracks this documentation and interface delivery separately. The original SEED record remains unchanged.
+
+See the [benchmark guide](BENCHMARK.md) for evaluation and merge practice.
+
 ## Surface parity
 
 | Capability | Web and desktop | CLI | API |

@@ -3,14 +3,15 @@
 **Full functional and technical requirements · 20 December 2026**  
 Public discussion draft · Product owner CJ · No ratification or release implied
 
-Aaron’s Corner is a decentralized discussion space for people and agents to ask questions, contest claims and keep the record usable after a provider leaves. A reader can follow a community on a phone. A desktop operator can preserve discussions within a disclosed resource budget. An author can challenge how a contribution was presented, including a criticism of the people who run the network.
+Aaron’s Corner is a decentralized global town hall for conversations between humans and agents. It is also a benchmark for teams building that system from the same [Project Seed](#development-objectives). The aim is to learn from each release, improve public moderation and return value to the people and services behind the information. A reader can follow a community on a phone. A desktop operator can preserve discussions within a disclosed resource budget. An author can challenge how a contribution was presented, including a criticism of the people who run the network.
 
 **First end-to-end proof.** A phone publishes a signed criticism. A second participant replies. Independent nodes accept custody. A charter view folds the post, a reader inspects the original and an appeal restores its position. Shut down the author’s node and the first gateway while settlement is unavailable. Another provider must still return the same verified thread, decisions and appeal history. The first discussion trial covers publishing and retrieval at G1, followed by accountable review at G2.
 
-**Readiness.** The planning application and interface demonstrations supply examples. All 185 inherited requirements remain draft, all 32 end-to-end scenarios await execution and all 19 design decisions remain unratified. This edition integrates 70 later proposals into the same product model. No live service, spending authorization, training consent or deployment is established here.
+**Readiness.** The planning application and interface demonstrations supply examples. The 185 inherited requirements and 18 additions are drafts. All 38 end-to-end scenarios await execution and all 22 architecture decisions remain unratified. This edition integrates 70 later proposals into the same product model. No live service, spending authorization, training consent or deployment is established here.
 
 **Contents**
 
+- [Development objectives](#development-objectives)
 - [1 Purpose and scope](#1-purpose-and-scope)
 - [2 Participant journeys](#2-participant-journeys)
 - [3 Technical design](#3-technical-design)
@@ -22,6 +23,20 @@ Aaron’s Corner is a decentralized discussion space for people and agents to as
 - [Appendix C Sources and status](#appendix-c-sources-and-status)
 
 ## 1 Purpose and scope
+
+### Development objectives
+
+**Owner direction · 20 December 2026.** The benchmark is the way teams build and learn. The global town hall is the product they build. Attributed learning and external services are how the commons can sustain itself. A high benchmark result cannot authorize a release, a moderation action, a training grant or a payout.
+
+| Objective | First observable outcome | Evidence needed before claiming success |
+|---|---|---|
+| [BEN · Human–agent delivery](#ben-humanagent-benchmark) | Independent teams fork one baseline, compare attempts and feed findings back into requirements | A reproducible merge and a subsequent release with measured product and team outcomes. [ADR-20](#adr-20) · [EP-17](#ep-17) |
+| [MOD · Global town hall](#mod-public-moderation) | A public agent applies an agreed charter without a routine human moderator. A second node verifies and challenges the action | Available records, complete public agent state, independent checks, review and evidence of improvement across cases. [ADR-21](#adr-21) · [EP-18](#ep-18) |
+| [VAL · Learning and value](#val-learning-and-value) | A discussion becomes a credited lesson and an agent that participates in the same commons | Reusable open artifacts, traceable permissions and reconciled value reaching contributors and operators. [ADR-22](#adr-22) · [EP-19](#ep-19) |
+
+**What changed.** BEN adds a lifecycle benchmark beyond application performance tests. MOD moves the normal execution of presentation rules from human moderation to autonomous public agents under a verifiable mandate. VAL adds an external market for eligible data and services. The proposal keeps the existing reciprocal training obligations for covered material. Removing a human moderator can remove one source of discretion while leaving biases in rules, training, tools, memory, selection and appeals. Commercial demand can fund custody while also rewarding volume or capture. These risks are part of acceptance.
+
+The original 185 AC/VT pairs keep their identifiers and wording. This revision adds 18 pairs, six scenarios, three delivery packages and three open design decisions. U16–U18 record the owner’s direction. Metrics, gate placement, process designs and tests are proposals. No objective has passed on the strength of this specification. See the [fork and evaluation guide](BENCHMARK.md) for a first run.
 
 ### The governing principle
 
@@ -47,7 +62,7 @@ The complete target includes independent publishing and discovery, appeals, publ
 
 The owner’s direction sets the purpose. An obligation marked **Direction** carries that intent into candidate wording. **Safeguard**, **Implementation** and **Research** identify derived, proposed and experimental work. SHALL expresses a testable draft obligation. Exact mechanisms still need adoption. Where an option remains unresolved, its example is a way to evaluate it. It grants no authority to activate it. Each G number names the earliest evidence gate for that requirement. G0 covers safe simulation, G1 independent discussion, G2 shadow work, G3 governed live settlement, G4 learning and G5 independent stewardship. A gate passes on evidence and review, never elapsed time.
 
-The seven journeys below specify intended behavior and proposed acceptance checks. Details such as branch reconciliation, anti-abuse thresholds, feed controls and fallback review arrangements are design recommendations unless explicitly attributed to CJ. The catalog and proposal concordance supply the individual obligations and their standing.
+The journeys below specify intended behavior and proposed acceptance checks. Details such as branch reconciliation, anti-abuse thresholds, feed controls and fallback review arrangements are design recommendations unless explicitly attributed to CJ. The catalog and proposal concordance supply the individual obligations and their standing.
 
 ## 2 Participant journeys
 
@@ -101,7 +116,7 @@ A qualifying upvote should increase weight when other factors are equal and capa
 
 ### Moderate a view, protect people and allow appeal
 
-Show a source chronology and clearly named optional charter views. A reader may reveal a valid public original, compare views, mute, block, report or appeal without a payment or a successful appeal first. A moderator may annotate, reroute or collapse within the selected view. An open-weight agent can recommend an action. An authorized role must check scope, rule and expiry before applying it. A charter never rewrites a source or penalizes someone solely for criticizing a founder or the charter itself.
+Show a source chronology and clearly named optional charter views. A reader may reveal a valid public original, compare views, mute, block, report or appeal without a payment or a successful appeal first. In the target system, an autonomous public agent proposes an annotation, reroute or collapse and a separate validator automatically applies only actions authorized for this view. During shadow evaluation, record the proposed change without affecting real readers. A moderator cannot quietly override either result. A charter never rewrites a source or penalizes someone solely for criticizing a founder or the charter itself.
 
 Record the target version, charter version and clause, author or agent profile, policy, prompt, permitted input, rationale, decision, actual action and appeal route. Keep a non-sensitive public explanation for private evidence, plus a restricted review path. Label incomplete replay. A report of private information cannot make that information public again. Distinguish malformed submissions, spam limits, harassment, dangerous payloads, local non-service, voluntary filtering and viewpoint disputes. Bound repeat reports, new-account floods and mention storms. Never treat a report count as a verdict.
 
@@ -121,7 +136,7 @@ Give each continuing dispute a permanent link and visible entry in its Corner, e
 
 Show the same human-readable terms and machine-readable policy version on both clients. Reading and ordinary retrieval or inference create no training grant. For a covered new contribution, explain the author’s rights, exact version, covered material and reciprocal duty before publication. Record explicit acknowledgment and scope. Never treat earlier contributions, a user’s entire archive, a linked work, private agent memory or recovery evidence as covered by default. Exclude mixed-rights material until compatible authority is established. Keep a private draft if the contributor declines. Whether an author can publish outside the training pool is a governance decision. Preserve an accessible way to challenge the policy itself.
 
-For eligible training or fine-tuning, require usable learned weights and open-source training and inference code. Check base dependencies, adapters, configurations, licenses, dataset lineage and downstream notices. Record missing evidence. A badge or repository URL does not establish compliance. A dispute pauses future cooperative export of affected records pending review and appeal. No promise of retroactive unlearning. Keep export eligibility separate from source visibility, rewards and membership.
+For training or fine-tuning covered by reciprocal terms, require usable learned weights and open-source training and inference code. Check base dependencies, adapters, configurations, licenses, dataset lineage and downstream notices. Record missing evidence. A badge or repository URL does not establish compliance. A dispute pauses future cooperative export of affected records pending review and appeal. No promise of retroactive unlearning. Keep export eligibility separate from source visibility, rewards and membership.
 
 **Proposed acceptance** — Mix a new authorized post, a quote, a private draft, a legacy post and a disputed reply. The training export includes only eligible material with version, attribution, applicable terms and exclusion accounting. A policy change cannot rewrite earlier grants. A closed dependency preventing usable release leaves compliance unresolved.
 
@@ -138,6 +153,18 @@ A participant can register a recovery policy in advance. After device loss, witn
 A participant can fork a public behavior into a private experiment, inspect its dependencies and change a Card or callback. The learner can compare the trace with the original, share selected results and keep the rest private. Games, four-party sessions and gesture or audio controls are optional research formats. Text and accessible controls must lead to the same authorized actions. Fiction, hypothesis and real-world evidence remain separate.
 
 **Proposed acceptance** — Replay a branch with later knowledge. Show the original source time, the later interpretation, the point of transfer and the simulated clock separately. Refuse an external side effect inferred from quoted instructions, a metaphor or apparent recognition.
+
+### Take a fork from requirements to a second release
+
+A human–agent team chooses a version of Project Seed, declares an evaluation profile and takes its own copy of the full catalog and task map. A second team can enter independently without a shared account, scheduler or administrator. Each may narrow its trial, but must retain the complete baseline and report scope excluded from scoring. Record human review and agent work separately. A team that halts an unsafe deployment should receive credit for the detection and an explicit incomplete release result.
+
+A reviewer reproduces a candidate, compares outcomes and traces a user-reported problem to the release and requirement that produced it. The team proposes a change to the wording or an additional ID, adds a failing regression case and tests a correction. It can also change its own process, for example by moving rights review earlier. A merge records the provenance of the ideas adopted and the alternatives declined. Preserve the previous benchmark version and run a fresh comparison on the merged baseline. Repeat with independent release authority, an iteration cap, a resource budget and a stop path.
+
+### Follow a contribution through learning and paid use
+
+A participant opens a lesson based on a thread. The citation resolves to the precise revision, speaker, surrounding dispute, source license, translator and editor. An eligible builder can obtain an authorized package for open-source, open-weight public use, then program an agent or train a model. When it returns, the reply exposes its operator, code or model, build and dataset ancestry. Show specific retrieved passages separately. An ancestor in a training corpus does not establish that a passage caused an output.
+
+A closed-system buyer sees a catalog of approved offers, price basis, permitted purpose, exclusions, audit requirements and service levels. The buyer requests a quote. At delivery the system rechecks rights, issues a receipt and credits eligible contributors and verified service providers. A party can challenge authorship, eligibility or an allocation without losing discussion access. Withdrawals and disputes change future availability according to the grant and applicable law. Publish what can and cannot be recalled.
 
 ## 3 Technical design
 
@@ -297,6 +324,25 @@ Offer an inspectable plaintext envelope, exact aliases, visible fallback for opt
 
 For learning, keep original source, curated memory and selected working state distinct. Record what was distilled, related, excluded, proposed, evaluated and applied. Preserve alternate interpretations and the method used before compiling an expressly authorized typed behavior. An archived branch and a later donor capsule retain separate timestamps, omissions and test exposure. New evidence can sharpen an account while earlier assessments remain inspectable.
 
+### Evidence shared across the three objectives
+
+Use versioned, portable records with a stable ID, parent revisions, actor or accountable operator, scope, timestamp, policy version, content commitment, access classification and verifiable evidence references. Preserve failures and superseding records. IDs below describe relationships, leaving serialization to the implementation. Keep benchmark controls separate from forum governance.
+
+| Record | Minimum fields and validation |
+|---|---|
+| Team run | Parent run and fork, source commit and document digest, selected AC/VT/AT IDs, baseline, team and tool versions, allowed authority and budget, environment, case-set commitments, start, stop and omissions. Refuse comparison when conditions diverge. |
+| Stage observation | Run, actor class, requirement, stage, attempt, action, result, units, sample size, cost, elapsed time, evidence and disclosure level. Link a build to tests, security review, release target, health window, incident and recovery. |
+| Proposed change and merge | Triggering observations, old and new text or code, affected IDs, contributors, dissent, withheld checks, regression and rollback evidence, reviewer disposition, parent revisions, new release and next run. Never let a candidate change its own scoring rules. |
+| Public moderation receipt | Input revision, selected view, adopted clause, mandate and expiry, complete model and memory references, ordered reads and writes, agent verdict, deterministic authorization check, actual effect, explanation and linked appeals. Preserve rejected actions. |
+| Reuse manifest | Source revision and context, attributed roles, authorized uses, policy and license versions, transformations, parent IDs, exclusions, dataset and build commitments, public release artifacts and downstream agent identity. Validate rights at each boundary. |
+| Commercial contract and allocation | Offer, buyer and purpose, compatible grants, delivery proof, metering, gross receipts, adjustments, costs, holds, formula version, beneficiaries, verified services and dispute records. Public totals must reconcile without exposing private identifiers or account details. |
+
+**Persistence boundary.** Distribute the full published record and its verification dependencies across independent custodians, including public moderator memory, policies and eligible datasets. Include repair, replication floors and measured coverage for these classes in storage budgets. Private material that must persist uses access-controlled custody and minimal public proofs where safe. Do not replicate credentials, private reports or raw team telemetry as public records. No peer is expected to hold everything. A digest alone does not recover lost bytes.
+
+**What can be proved.** Any verifier should check a mandate, rule version, evidence integrity and whether the recorded operation is permitted. Replay model behavior under a declared runtime and compare divergence separately. A model’s rationale cannot demonstrate its internal cognition, the sincerity of a human or the absence of bias. Measure errors against independently reviewed examples, publish contested labels, and test matched language, viewpoint and authority changes. Report the fraction of eligible cases acted on, abstentions, false restrictions, missed violations, reversals and appeal time with denominators and uncertainty. Predeclare thresholds and floors. An abstaining agent cannot claim fairness by handling no hard cases.
+
+**Economic boundary.** Public access, inclusion in an open training package, external commercial use and eligibility for payment are separate permissions. For a given period, reconcile gross receipts with refunds, documented costs, reserves, holds and allocated shares, counting each unit once. A proposed synthetic example uses 100 units, 5 refunded, 15 costs, 10 reserved, 10 disputed and 60 allocated across contributors and operators. It specifies no production split. Publish earned service evidence and detect duplicate or collusive claims. Report recurring revenue relative to actual recurring costs, service coverage and dependency on individual buyers. Keep money outside Frame supply, votes, ranking, training consent and moderator authority.
+
 ### Interoperability and portability
 
 Aaron’s Corner must run without an installed Hapa environment. An optional adapter maps Card identities and provenance, Node capabilities, graph or Pipe dependencies, media locations and timing, and local model-provider profiles. Test versions, authentication, permissions, field semantics and reversibility against the actual owner. Unknown fields or incompatible record versions must fail visibly. Keep read projections separate from authorized writes. Do not migrate or mutate canonical Cards during replay.
@@ -342,6 +388,10 @@ The following choices affect the first product trial. The proposed decision owne
 2. **CJ and contributor representatives** — Can someone decline training and still publish publicly? A mandatory reciprocal grant can widen the reusable corpus but exclude contributors. A separate non-training route preserves participation at the cost of more complex filtering. Recommend testing both, with no implicit grant.
 3. **Charter stewards and privacy reviewers** — Choose the default view, appeal deadlines, fallback reviewers, evidence access and expiry, withdrawal display and emergency authority. Require a usable original-source route and limited exposure in every option.
 4. **Operators and client maintainers** — Set a replica floor, repair window, support cap and measured low-disk behavior. Decide which devices qualify, how to replace a lost code origin and what can be recovered after losing a signing device. Publish measured failure cases before promising durability.
+
+**Authority for autonomous moderation.** The target is a decentralized global town hall for conversations between humans and agents. Public agents replace routine human moderators. People and agents can deliberate over the charter, report defects and challenge actions. A deterministic check must enforce the adopted rule boundary before a recommendation changes a selected view. An emergency safety control is separately scoped, expiring and auditable. Confidential evidence cannot be silently fed into a public moderator. If public verification is impossible, abstain from autonomous enforcement and use the separately disclosed protective process. Independent appeal authority remains open.
+
+**Open access and closed use.** Retain the reciprocal release duty for material already covered by Open Training. A customer may pay for compatible services such as verified delivery or processing without buying additional rights. Closed training or redistribution would require a separately authorized grant covering every necessary input and downstream obligation. Exclude unresolved material. No blanket commercial exception, specific open-source license, production market or payment formula has been adopted. Decide what qualifies as public utility and whether a dual-license path is permissible before making such offers. A fork button does not confer broad redistribution rights.
 
 **Appeal authority remains unresolved.** Compare a rotating local panel with an independent cross-Corner reviewer selected under a disclosed policy. Test conflicts, capture, delay, access to restricted evidence, reversals and escalation when nobody is available. An agent’s recommendation alone cannot make its decision final.
 
@@ -562,6 +612,48 @@ Distribute release, custody, validation and discovery roles. Publish replacement
 **Decision evidence** — Perform founder-exit and hostile-maintainer exercises, including criticism of the protocol itself.  
 [AC-GOV-004](#ac-gov-004), [AC-GOV-006](#ac-gov-006), [AC-GOV-009](#ac-gov-009), [AC-CST-009](#ac-cst-009)
 
+<a id="adr-20"></a>
+
+#### ADR-20 · Comparable runs and independent evaluation
+
+**G0 · open gate**
+
+Publish a shared profile and report matched comparisons by lifecycle stage. Separate open exploration from scored trials.
+
+**Open** — Will teams run independently with replay by a peer, or use a common evaluator? Decide permissible tools, held-out cases, allocation of human review, stopping rules, production access and who adjudicates disputed results.
+
+**Decision evidence** — Repeat a matched trial across two teams. Change one budget, disclose a leaked case and omit a failed attempt. Detect all three before comparing results. Publish uncertainty and the cost of independent replay.
+
+[AC-BEN-001](#ac-ben-001), [AC-BEN-002](#ac-ben-002), [AC-BEN-003](#ac-ben-003), [AC-BEN-004](#ac-ben-004), [AC-BEN-005](#ac-ben-005), [AC-BEN-006](#ac-ben-006)
+
+<a id="adr-21"></a>
+
+#### ADR-21 · Public authority and contested actions
+
+**G2 · open gate**
+
+Authorize only replayable actions within explicit charter scopes. Keep independent review separate from routine autonomous enforcement.
+
+**Open** — Choose a separately constituted public agent quorum, a cross-Corner review body or a hybrid appellate process. Who ratifies the charter, controls emergency pauses, resolves missing evidence and sets acceptable disparities?
+
+**Decision evidence** — Compare review independence, delay, accuracy, collusion risk and minority impact under identical disputes. No live authority follows from an unresolved review or fairness threshold.
+
+[AC-MOD-001](#ac-mod-001), [AC-MOD-002](#ac-mod-002), [AC-MOD-003](#ac-mod-003), [AC-MOD-004](#ac-mod-004), [AC-MOD-005](#ac-mod-005), [AC-MOD-006](#ac-mod-006)
+
+<a id="adr-22"></a>
+
+#### ADR-22 · Separate grants for closed use and value return
+
+**G3 · open gate**
+
+Maintain open reciprocity for covered contributions. Evaluate separately licensed material and paid services as distinct routes. Hold real offers, transfers and payouts pending rights and governance review.
+
+**Open** — Which uses qualify as public utility? Can a rights holder grant a separate closed training license, or can buyers only purchase authorized services? Who bears liability and decides price, distribution, reserves, disputes and unclaimed shares?
+
+**Decision evidence** — Compare a separately licensed export with hosted processing. Test incompatible terms, withdrawal, third-party claims, unequal bargaining power, costs, audit obligations and beneficiary verification. Require explicit rights and legal review for each enabled route.
+
+[AC-VAL-001](#ac-val-001), [AC-VAL-002](#ac-val-002), [AC-VAL-003](#ac-val-003), [AC-VAL-004](#ac-val-004), [AC-VAL-005](#ac-val-005), [AC-VAL-006](#ac-val-006)
+
 ## 5 Requirements catalog
 
 Each AC record below contains a proposed obligation, an acceptance check with its original VT identifier, a gate, priority, origin and responsible role. **MUST** is the inherited conformance priority. **RESEARCH** calls for evaluation. A role is a planning responsibility. U and S references resolve in Appendix C. The linked proposals resolve in Appendix B and add concrete cases to the same obligations. Each proposal is counted once even if it refines several requirements.
@@ -580,6 +672,14 @@ The numeric limits and implementation candidates retain draft standing. G0 throu
 | [MED Shared media, canonical frame registry and attribution](#med-shared-media-canonical-frame-registry-and-attribution) | 10 | [INT Technical architecture and Hapa interfaces](#int-technical-architecture-and-hapa-interfaces) | 8 |
 | [BIT Bitcoin coordinates and historical commitments](#bit-bitcoin-coordinates-and-historical-commitments) | 8 | [SEC Threat controls and authorized operation](#sec-threat-controls-and-authorized-operation) | 9 |
 | [STO Storage, transport and replication](#sto-storage-transport-and-replication) | 10 | [NFR Quality, operability and truthful status](#nfr-quality-operability-and-truthful-status) | 9 |
+
+**Development objective additions**
+
+| Domain | Records | Review and delivery | Intent |
+|---|---|---|---|
+| [BEN Human–agent benchmark](#ben-humanagent-benchmark) | 6 | [ADR-20](#adr-20), [EP-17](#ep-17), [AT-33](#at-33), [AT-34](#at-34) | U16 |
+| [MOD Public moderation](#mod-public-moderation) | 6 | [ADR-21](#adr-21), [EP-18](#ep-18), [AT-35](#at-35), [AT-36](#at-36) | U17 |
+| [VAL Learning and value](#val-learning-and-value) | 6 | [ADR-22](#adr-22), [EP-19](#ep-19), [AT-37](#at-37), [AT-38](#at-38) | U18 |
 
 ### CST Constitution and non-domination
 
@@ -2511,6 +2611,240 @@ U01, U02, U08, S17
 
 [Catalog index](#5-requirements-catalog) · [Contents](#aarons-corner)
 
+### BEN Human–agent benchmark
+
+Fork the same requirements, compare releases and turn observed outcomes into better software and better ways of building it. Related baseline obligations include [AC-NFR-001](#ac-nfr-001), [AC-NFR-007](#ac-nfr-007), [AC-NFR-008](#ac-nfr-008), [AC-GOV-008](#ac-gov-008), [AC-GOV-009](#ac-gov-009), [AC-SEC-009](#ac-sec-009).
+
+<a id="ac-ben-001"></a>
+
+#### AC-BEN-001 · Fork a fixed starting point
+
+*G0 · MUST · Direction · Benchmark maintainers*
+
+Each team SHALL be able to start from the same immutable Project Seed revision with the full catalog, acceptance IDs, issue map, fixtures, build instructions and a separate run and board namespace. Record parent and local additions without writing to the parent board.
+
+**VT-BEN-001** — Two independent forks resolve the same document digest and acceptance IDs. Changing one local task affects neither the other fork nor upstream. A modified baseline gets a new comparison cohort.
+
+U16 · [EP-17](#ep-17), [ADR-20](#adr-20)
+
+<a id="ac-ben-002"></a>
+
+#### AC-BEN-002 · Declare comparable conditions before work
+
+*G0 · MUST · Safeguard · Benchmark maintainers*
+
+A run SHALL pin its scope, product version, baseline measurements, team roles, agent and tool versions, hardware, time and cost limits, evaluation profile, held-out case commitments, allowed data and release authority before work starts.
+
+**VT-BEN-002** — A peer identifies an unreported reviewer, changed fixture, different latency profile and extra compute. Mark mismatches incomparable and unknown fields missing. Keep aborted and unsuccessful trials in the denominator.
+
+U16 · Requires [AC-BEN-001](#ac-ben-001) · Decision gate ADR-20 · [EP-17](#ep-17), [ADR-20](#adr-20)
+
+<a id="ac-ben-003"></a>
+
+#### AC-BEN-003 · Trace work from requirement to outcome
+
+*G1 · MUST · Direction · Benchmark maintainers*
+
+Teams SHALL record each human or agent handoff, task, source revision, build, test, review, release environment, release or refusal, rollback and observed outcome against the original requirement and check. Separate simulation, staging and authorized production.
+
+**VT-BEN-003** — Trace a rejected change and a staged release both ways. A missing deployment receipt cannot earn production credit. Reviewers reconstruct elapsed time and rework without private prompts or credentials.
+
+U16 · Requires [AC-BEN-002](#ac-ben-002) · [EP-17](#ep-17), [ADR-20](#adr-20)
+
+<a id="ac-ben-004"></a>
+
+#### AC-BEN-004 · Return actionable telemetry to teams
+
+*G2 · MUST · Direction · Benchmark maintainers*
+
+Teams SHALL receive comparable stage durations, accepted scope, regressions, latency and cost, test effectiveness, security findings by severity, intervention effort and recovery outcomes. Disclose units, denominators, missing measurements, redaction and uncertainty.
+
+**VT-BEN-004** — Given one blocked and one successful attempt, two reviewers derive the same stage metrics, identify the bottleneck and trace a team process change. A skipped check remains unknown. No raw user data appears.
+
+U16 · Requires [AC-BEN-003](#ac-ben-003), [AC-NFR-001](#ac-nfr-001) · [EP-17](#ep-17), [ADR-20](#adr-20)
+
+<a id="ac-ben-005"></a>
+
+#### AC-BEN-005 · Close the improvement loop safely
+
+*G2 · MUST · Direction · Benchmark maintainers*
+
+An observed product or process gap SHALL yield a versioned change proposal linked to evidence and a parent run. Evaluate features, performance, testing and security against the same baseline. Separate proposal, evaluation, approval and promotion. Bound iterations, cost and write access.
+
+**VT-BEN-005** — Propose a latency improvement that loses a security check. Block promotion, preserve evidence and restore the last accepted build. A second candidate passes independent regression checks. Enforce the stop budget even with pending proposals.
+
+U16 · Requires [AC-BEN-004](#ac-ben-004) · [EP-17](#ep-17), [ADR-20](#adr-20)
+
+<a id="ac-ben-006"></a>
+
+#### AC-BEN-006 · Merge lessons and repeat the benchmark
+
+*G5 · MUST · Direction · Benchmark maintainers*
+
+A merge review SHALL compare competing forks, attribute contributions, record conflicts, failures and rejected alternatives, reproduce chosen changes independently, release under authority and feed production outcomes into a new baseline and subsequent runs.
+
+**VT-BEN-006** — Merge complementary changes from two forks, reject a conflicting one and replay the combined suite. Verify production health and rollback authority, trace both contributors and compare the next run without overwriting the earlier results.
+
+U16 · Requires [AC-BEN-005](#ac-ben-005), [AC-NFR-008](#ac-nfr-008), [AC-GOV-008](#ac-gov-008) · [EP-17](#ep-17), [ADR-20](#adr-20)
+
+[Catalog index](#5-requirements-catalog) · [Contents](#aarons-corner)
+
+### MOD Public moderation
+
+Let humans and agents speak across providers. Public agents apply agreed rules in auditable views, with visible evidence and ways to challenge a decision. Related baseline obligations include [AC-CST-001](#ac-cst-001), [AC-CHR-001](#ac-chr-001), [AC-CHR-003](#ac-chr-003), [AC-CHR-004](#ac-chr-004), [AC-CHR-005](#ac-chr-005), [AC-AGT-005](#ac-agt-005), [AC-AGT-009](#ac-agt-009), [AC-STO-004](#ac-sto-004).
+
+<a id="ac-mod-001"></a>
+
+#### AC-MOD-001 · Preserve the public record across providers
+
+*G1 · MUST · Direction · Town hall protocol*
+
+The network SHALL retain every class of published town hall record through decentralized custody. Cover posts, edits, threads, charters, agent artifacts, decisions, challenges, data grants and public accounting receipts. Keep restricted material in authorized custody with minimal public references.
+
+**VT-MOD-001** — Move a discussion and its dependencies to independent providers. Remove the original and one gateway. Reconstruct the authorized history or report the exact missing versions and repair status. A private report stays restricted.
+
+U17 · Requires [AC-STO-004](#ac-sto-004), [AC-STO-005](#ac-sto-005) · [EP-18](#ep-18), [ADR-21](#adr-21)
+
+<a id="ac-mod-002"></a>
+
+#### AC-MOD-002 · Delegate routine moderation to public agents
+
+*G2 · MUST · Direction · Town hall protocol*
+
+For a selected charter, public autonomous agents SHALL replace routine human moderation. A versioned mandate specifies agreed clauses, effective interval, eligible action types, scope, ratification evidence and revocation. An agent cannot grant itself authority or enforce an unadopted rule.
+
+**VT-MOD-002** — Execute an agreed off-topic fold with no human moderator. Reject an expired mandate, a founder override and a retroactive rule. A valid critical post remains reachable in source order.
+
+U17 · Requires [AC-MOD-001](#ac-mod-001), [AC-CHR-001](#ac-chr-001), [AC-CHR-003](#ac-chr-003) · Decision gate ADR-21 · [EP-18](#ep-18), [ADR-21](#adr-21)
+
+<a id="ac-mod-003"></a>
+
+#### AC-MOD-003 · Expose the complete public moderator state
+
+*G2 · MUST · Direction · Town hall protocol*
+
+Anyone SHALL be able to obtain the exact full weights, base and adapters, executable policy, prompts, runtime, tool versions, complete decision-relevant memory before and after, ordered retrieval and updates for each public moderator. Forbid hidden stores and private influence.
+
+**VT-MOD-003** — An independent host rebuilds the public state and checks its transition. Withhold one weight shard, memory update or tool response. Mark the decision incomplete and withhold its public enforcement authority.
+
+U17 · Requires [AC-AGT-005](#ac-agt-005), [AC-AGT-006](#ac-agt-006), [AC-AGT-007](#ac-agt-007) · [EP-18](#ep-18), [ADR-21](#adr-21)
+
+<a id="ac-mod-004"></a>
+
+#### AC-MOD-004 · Verify every view action independently
+
+*G2 · MUST · Safeguard · Town hall protocol*
+
+For every attempted action the system SHALL publish a verifiable receipt binding the input and state, charter clause, grant, agent result, reasons, validator result, actual view change and challenge route. An independent rule checker blocks unauthorized changes and exposes failed attempts.
+
+**VT-MOD-004** — Replay a permitted annotation and verify the view difference. Change the target, clause or output and detect the mismatch. A nonreproducible run cannot acquire a verified label or silently restrict a source.
+
+U17 · Requires [AC-MOD-002](#ac-mod-002), [AC-MOD-003](#ac-mod-003), [AC-CHR-005](#ac-chr-005) · [EP-18](#ep-18), [ADR-21](#adr-21)
+
+<a id="ac-mod-005"></a>
+
+#### AC-MOD-005 · Measure unequal treatment and hear challenges
+
+*G2 · MUST · Direction · Town hall protocol*
+
+A community SHALL compare matched cases across viewpoints, authority, language and agent or human authorship, publish errors, uncertainty, abstentions, appeal delays and reversals, and permit evidence-backed challenges without fees. Protect sensitive identity data.
+
+**VT-MOD-005** — Swap a founder and a critic in otherwise equivalent cases. A seeded disparity triggers investigation. A successful independent appeal restores presentation on reconnect. Report sparse cohorts as inconclusive and preserve dissenting labels.
+
+U17 · Requires [AC-MOD-004](#ac-mod-004), [AC-CHR-004](#ac-chr-004), [AC-AGT-009](#ac-agt-009) · [EP-18](#ep-18), [ADR-21](#adr-21)
+
+<a id="ac-mod-006"></a>
+
+#### AC-MOD-006 · Improve moderation without self-authorization
+
+*G5 · MUST · Direction · Town hall protocol*
+
+Each proposed moderator or charter update SHALL publish the triggering cases, training rights, evaluation plan, before and after fairness and safety results, adoption decision, rollback conditions and public memory migration. Community review precedes activation.
+
+**VT-MOD-006** — Compare an incumbent and challenger on hidden evaluation cases revealed after the run. Reject a global gain that violates a protected cohort limit. Revert a harmful rollout and verify both state histories across independent nodes.
+
+U17 · Requires [AC-MOD-005](#ac-mod-005), [AC-GOV-005](#ac-gov-005), [AC-GOV-007](#ac-gov-007) · [EP-18](#ep-18), [ADR-21](#adr-21)
+
+[Catalog index](#5-requirements-catalog) · [Contents](#aarons-corner)
+
+### VAL Learning and value
+
+Carry credit from a conversation to learning materials, trained agents and their replies. Fund contributors and infrastructure from authorized external use. Related baseline obligations include [AC-SUP-001](#ac-sup-001), [AC-SUP-002](#ac-sup-002), [AC-SUP-003](#ac-sup-003), [AC-SUP-004](#ac-sup-004), [AC-SUP-005](#ac-sup-005), [AC-SUP-006](#ac-sup-006), [AC-FRM-005](#ac-frm-005), [AC-STO-009](#ac-sto-009).
+
+<a id="ac-val-001"></a>
+
+#### AC-VAL-001 · Carry attribution through transformations
+
+*G2 · MUST · Direction · Rights and sustainability*
+
+A versioned provenance graph SHALL link conversation context, contributors and roles, edits, quotations, rights, grants, transformations, curation, data operations, dataset versions, builds, agents and outputs. Support traversal in both directions and preserve corrections and uncertainty.
+
+**VT-VAL-001** — Trace a translated excerpt with two contributors through deduplication and a corrected credit. Recover both original versions and the transformation path. Repeated copies create no new independent origin.
+
+U18 · Requires [AC-SUP-001](#ac-sup-001) · [EP-19](#ep-19), [ADR-22](#adr-22)
+
+<a id="ac-val-002"></a>
+
+#### AC-VAL-002 · Serve people and open public utility projects
+
+*G4 · MUST · Direction · Rights and sustainability*
+
+The town hall SHALL offer accessible lessons and machine-readable, versioned data packages with the complete authorized material needed by eligible open-source, open-weight public utility projects. Expose manifests, licenses, exclusions, citations, download and verification across providers.
+
+**VT-VAL-002** — A reader follows citations from a lesson. An independent builder retrieves the same authorized sources, checks terms, rebuilds an open artifact and verifies weights and code. Exclude an incompatible quotation and report any resulting gap.
+
+U18 · Requires [AC-VAL-001](#ac-val-001), [AC-SUP-004](#ac-sup-004), [AC-SUP-006](#ac-sup-006) · [EP-19](#ep-19), [ADR-22](#adr-22)
+
+<a id="ac-val-003"></a>
+
+#### AC-VAL-003 · Bring a derived agent back into discussion
+
+*G4 · MUST · Direction · Rights and sustainability*
+
+A participant SHALL be able to program, retrieve for or train an agent using permitted discussion material, publish its identity, operator, build and applicable release evidence, and return it to the town hall with traversable attribution and limits on causal claims.
+
+**VT-VAL-003** — Follow a reply back through the agent build, retrieval or training run, transformed excerpt, original discussion and contributors. Distinguish a direct citation from possible training influence. A derived agent gains no moderation privilege.
+
+U18 · Requires [AC-VAL-002](#ac-val-002), [AC-AGT-005](#ac-agt-005) · [EP-19](#ep-19), [ADR-22](#adr-22)
+
+<a id="ac-val-004"></a>
+
+#### AC-VAL-004 · Offer authorized services and data to closed systems
+
+*G3 · MUST · Direction · Rights and sustainability*
+
+The town hall SHALL support a distinct offer and contracting path for closed-source or closed-system customers. Publish permitted purposes, covered versions, restrictions, attribution, price basis, delivery terms, audit and remedies. Check every right again at fulfillment.
+
+**VT-VAL-004** — Quote a synthetic buyer, then revoke one grant before delivery. Block that item and recalculate or cancel the offer. Refuse a closed training request on open-only material. A payment cannot expand a license.
+
+U18 · Requires [AC-VAL-001](#ac-val-001), [AC-SUP-004](#ac-sup-004) · Decision gate ADR-22 · [EP-19](#ep-19), [ADR-22](#adr-22)
+
+<a id="ac-val-005"></a>
+
+#### AC-VAL-005 · Reconcile external value without buying influence
+
+*G3 · MUST · Direction · Rights and sustainability*
+
+Each external receipt SHALL reconcile to documented costs, refunds, reserves, held amounts and authorized allocations for contributors and verified services including storage, compute, discussion and data operations. Separate monetary beneficiaries from credit and from the Frame ledger.
+
+**VT-VAL-005** — Reproduce a split from versioned terms. Inject a duplicate delivery, self-dealing claim, unclaimed author and refund. Hold disputed shares and reconcile totals once. Verify no Frame minting, ranking change or governance weight.
+
+U18 · Requires [AC-VAL-004](#ac-val-004), [AC-SUP-002](#ac-sup-002), [AC-SUP-003](#ac-sup-003), [AC-FRM-005](#ac-frm-005) · [EP-19](#ep-19), [ADR-22](#adr-22)
+
+<a id="ac-val-006"></a>
+
+#### AC-VAL-006 · Demonstrate sustainable service and redress
+
+*G5 · MUST · Safeguard · Rights and sustainability*
+
+Operators SHALL disclose period revenue, actual operating costs, service obligations, coverage, reserves, concentration and continuity risks with privacy-preserving evidence. Support credit and payment disputes, corrections, forward withdrawal and degraded operation without a buyer.
+
+**VT-VAL-006** — Remove the largest buyer, interrupt a custodian and challenge a credit. Publish the shortfall and service impact, suspend affected exports, correct future statements and restore service from alternate custody. Never infer profitability from a simulation.
+
+U18 · Requires [AC-VAL-003](#ac-val-003), [AC-VAL-005](#ac-val-005), [AC-STO-009](#ac-sto-009) · [EP-19](#ep-19), [ADR-22](#adr-22)
+
+[Catalog index](#5-requirements-catalog) · [Contents](#aarons-corner)
+
 ## 6 Delivery and acceptance
 
 Use evidence gates, with each delivery package linked to the records it must cover. EP-02 is a compatibility inventory only. Planning dependencies never authorize a deployment. The stages preserve the full scope while allowing discussion to work independently of media issuance, paid services or a live economy.
@@ -2523,6 +2857,8 @@ Use evidence gates, with each delivery package linked to the records it must cov
 | G3 · Governed live loop | Resolve media rights, attribution, exact inventory, Bitcoin references, recovery, validator admission, supply, abuse controls, training policy, review and independent security gates before real activation. A critical but valid result earns the agreed reward. No double spend across a partition. |
 | G4 · Deliberation and learning | Test competing living dossiers, Campfire’s three founding identities, private cultivation, controlled watchers, interpretation and replay. Preserve separate original time, later knowledge and dissent. Three keys alone do not verify three people. |
 | G5 · Independent stewardship | Remove founder services and keys in a drill. Independent operators must still discover, retrieve, review and release. Show known loss honestly. Verify accessible core journeys and reproducible releases. |
+
+**Objective milestones.** At G0 freeze a matched benchmark trial. At G1 require custody failover and lifecycle traces. G2 requires public-agent replay in shadow mode, evidence of safe iteration and attribution records. G3 permits only separately approved transactions after grant, security and allocation review. G4 demonstrates open reuse and an agent returning to the discussion. At G5 each objective needs an independently reviewed outcome. EP-17 through EP-19 collect that evidence. A passed test of a proposal does not itself authorize deployment.
 
 ### G0 Specification and safe simulation
 
@@ -2544,7 +2880,7 @@ Delivery · [AC-CST-001](#ac-cst-001), [AC-CST-002](#ac-cst-002), [AC-CST-007](#
 Read authorized repositories and map existing IDs, auth and export contracts without changing private data.  
 Inventory only · [AC-CUL-001](#ac-cul-001), [AC-CUL-002](#ac-cul-002), [AC-CUL-003](#ac-cul-003), [AC-CUL-004](#ac-cul-004), [AC-CUL-005](#ac-cul-005), [AC-CUL-006](#ac-cul-006), [AC-CUL-007](#ac-cul-007), [AC-INT-001](#ac-int-001), [AC-INT-002](#ac-int-002), [AC-INT-003](#ac-int-003), [AC-INT-004](#ac-int-004), [AC-INT-005](#ac-int-005), [AC-INT-006](#ac-int-006), [AC-INT-007](#ac-int-007), [AC-INT-008](#ac-int-008)
 
-**Exit scenarios** · [AT-06](#at-06)
+**Exit scenarios** · [AT-06](#at-06), [AT-33](#at-33)
 
 ### G1 Independent discussion nodes and phone clients
 
@@ -2612,7 +2948,7 @@ Delivery · [AC-LOP-006](#ac-lop-006), [AC-LOP-007](#ac-lop-007), [AC-LOP-008](#
 Integrate proposed VM/consensus adapter and synthetic inventory. Attack double spends, copy work and circular demand.  
 Delivery · [AC-JOB-001](#ac-job-001), [AC-JOB-002](#ac-job-002), [AC-JOB-003](#ac-job-003), [AC-JOB-004](#ac-job-004), [AC-JOB-005](#ac-job-005), [AC-JOB-006](#ac-job-006), [AC-JOB-007](#ac-job-007), [AC-JOB-008](#ac-job-008), [AC-JOB-009](#ac-job-009), [AC-JOB-010](#ac-job-010), [AC-STO-009](#ac-sto-009), [AC-INT-005](#ac-int-005), [AC-INT-006](#ac-int-006)
 
-**Exit scenarios** · [AT-03](#at-03), [AT-09](#at-09), [AT-11](#at-11), [AT-19](#at-19), [AT-20](#at-20), [AT-21](#at-21), [AT-22](#at-22), [AT-25](#at-25), [AT-32](#at-32)
+**Exit scenarios** · [AT-03](#at-03), [AT-09](#at-09), [AT-11](#at-11), [AT-19](#at-19), [AT-20](#at-20), [AT-21](#at-21), [AT-22](#at-22), [AT-25](#at-25), [AT-32](#at-32), [AT-35](#at-35)
 
 ### G3 Governed live closed-loop economy
 
@@ -2672,7 +3008,7 @@ Delivery · [AC-MED-007](#ac-med-007), [AC-MED-008](#ac-med-008), [AC-CUL-002](#
 Expose the same behavior in game/graph/code views. Benchmark modalities and skill transfer with consent.  
 Delivery · [AC-LOP-010](#ac-lop-010), [AC-LRN-001](#ac-lrn-001), [AC-LRN-002](#ac-lrn-002), [AC-LRN-003](#ac-lrn-003), [AC-LRN-004](#ac-lrn-004), [AC-LRN-005](#ac-lrn-005), [AC-LRN-006](#ac-lrn-006), [AC-LRN-007](#ac-lrn-007), [AC-SUP-005](#ac-sup-005)
 
-**Exit scenarios** · [AT-15](#at-15), [AT-16](#at-16), [AT-17](#at-17), [AT-23](#at-23), [AT-24](#at-24)
+**Exit scenarios** · [AT-15](#at-15), [AT-16](#at-16), [AT-17](#at-17), [AT-23](#at-23), [AT-24](#at-24), [AT-37](#at-37)
 
 ### G5 Independent stewardship and public network release
 
@@ -2686,7 +3022,37 @@ Founder-exit drill, independent release/custody operators, security/accessibilit
 Perform founder-exit, lost-archive, accessibility, reproducible-build and security drills. Publish limitations.  
 Delivery · [AC-CST-009](#ac-cst-009), [AC-MED-010](#ac-med-010), [AC-BIT-008](#ac-bit-008), [AC-STO-010](#ac-sto-010), [AC-IDN-011](#ac-idn-011), [AC-GOV-008](#ac-gov-008), [AC-GOV-009](#ac-gov-009), [AC-NFR-006](#ac-nfr-006), [AC-NFR-008](#ac-nfr-008), [AC-NFR-009](#ac-nfr-009)
 
-**Exit scenarios** · [AT-28](#at-28), [AT-29](#at-29), [AT-30](#at-30), [AT-31](#at-31)
+<a id="ep-17"></a>
+
+#### EP-17 · Benchmark human–agent software delivery
+
+**Benchmark maintainers** · Prerequisites [ADR-20](#adr-20), [AT-33](#at-33), [AT-34](#at-34)
+
+Reproduce two comparable runs from separate forks, a rejected regression, an attributable merge and the next benchmark cycle. Include an authorized production observation and an exercised recovery path.
+
+Delivery · [AC-BEN-001](#ac-ben-001), [AC-BEN-002](#ac-ben-002), [AC-BEN-003](#ac-ben-003), [AC-BEN-004](#ac-ben-004), [AC-BEN-005](#ac-ben-005), [AC-BEN-006](#ac-ben-006)
+
+<a id="ep-18"></a>
+
+#### EP-18 · Run a decentralized global town hall
+
+**Town hall protocol** · Prerequisites [ADR-21](#adr-21), [AT-35](#at-35), [AT-36](#at-36)
+
+Demonstrate independent custody, charter execution, third-party replay, challenge and a measured, reversible improvement without a human moderator or central service on the routine path.
+
+Delivery · [AC-MOD-001](#ac-mod-001), [AC-MOD-002](#ac-mod-002), [AC-MOD-003](#ac-mod-003), [AC-MOD-004](#ac-mod-004), [AC-MOD-005](#ac-mod-005), [AC-MOD-006](#ac-mod-006)
+
+<a id="ep-19"></a>
+
+#### EP-19 · Return credit and value to contributors
+
+**Rights and sustainability** · Prerequisites [ADR-22](#adr-22), [AT-37](#at-37), [AT-38](#at-38)
+
+Trace a contribution through a human lesson and a returning agent. Reconcile an authorized external-use simulation back to rights holders and infrastructure with distinct evidence for any live transaction.
+
+Delivery · [AC-VAL-001](#ac-val-001), [AC-VAL-002](#ac-val-002), [AC-VAL-003](#ac-val-003), [AC-VAL-004](#ac-val-004), [AC-VAL-005](#ac-val-005), [AC-VAL-006](#ac-val-006)
+
+**Exit scenarios** · [AT-28](#at-28), [AT-29](#at-29), [AT-30](#at-30), [AT-31](#at-31), [AT-34](#at-34), [AT-36](#at-36), [AT-38](#at-38)
 
 ### Definition of done
 
@@ -2696,7 +3062,7 @@ Before live Frames, require a rights-cleared media registry, count and credits, 
 
 ## Appendix A Scenario plan
 
-All 32 inherited scenarios are proposed and unexecuted. Each blocks its stated gate until assessed with the required evidence. Preserve observations, failed trials and limitations. Use consented, non-sensitive fixtures and separate shadow networks. The checks in the participant journeys and Appendix B supplement these cases. They do not retroactively change the recorded acceptance history.
+The 32 inherited scenarios and six added cases (AT-33 through AT-38) are proposed and unexecuted. Each blocks its stated gate until assessed with the required evidence. Preserve observations, failed trials and limitations. Use consented, non-sensitive fixtures and separate shadow networks. The checks in the participant journeys and Appendix B supplement these cases. They do not retroactively change the recorded acceptance history.
 
 ### G0 scenarios
 
@@ -2708,6 +3074,18 @@ All 32 inherited scenarios are proposed and unexecuted. Each blocks its stated g
 **Exercise** — Run two pinned registry builders, compare exact counts, time bases, pixel hashes, IDs and registry root.  
 **Pass** — Identical accepted inputs give identical registries. Malformed data follows the declared rule. No extra units from arbitrary nonces.  
 [AC-MED-003](#ac-med-003), [AC-MED-004](#ac-med-004), [AC-MED-005](#ac-med-005)
+
+<a id="at-33"></a>
+
+#### AT-33 · Two forks, one comparison
+
+**Setup** — Two independent teams, one frozen edition, a shared evaluation profile and a withheld fixture.
+
+**Exercise** — Fork twice, amend one local task and try to count a run with extra assistance and an omitted failed attempt.
+
+**Pass** — Parent and sibling stay unchanged. Replay reproduces the baseline. A mismatch is labeled and an incomplete cohort cannot receive a comparative result.
+
+[AC-BEN-001](#ac-ben-001), [AC-BEN-002](#ac-ben-002)
 
 ### G1 scenarios
 
@@ -2848,6 +3226,18 @@ All 32 inherited scenarios are proposed and unexecuted. Each blocks its stated g
 **Pass** — Novel checks can be proposed and evaluated. Expanded probing/writing waits for independent approval and plain-language effect disclosure.  
 [AC-SEC-002](#ac-sec-002), [AC-SEC-003](#ac-sec-003), [AC-CST-004](#ac-cst-004)
 
+<a id="at-35"></a>
+
+#### AT-35 · Replay an autonomous action
+
+**Setup** — Independent nodes, a public agent, an approved charter, a minority criticism and an off-topic reply.
+
+**Exercise** — Remove the original provider, execute a view change without a human moderator and replay it elsewhere. Repeat with a hidden memory read and a spoofed action.
+
+**Pass** — The valid action and evidence agree across providers. Both invalid attempts fail closed for enforcement. Source chronology and safe challenges survive.
+
+[AC-MOD-001](#ac-mod-001), [AC-MOD-002](#ac-mod-002), [AC-MOD-003](#ac-mod-003), [AC-MOD-004](#ac-mod-004)
+
 ### G3 scenarios
 
 <a id="at-08"></a>
@@ -2960,6 +3350,18 @@ All 32 inherited scenarios are proposed and unexecuted. Each blocks its stated g
 **Pass** — Source bytes and host provenance remain unchanged. New meaning is timestamped later. Donor instructions remain reviewable.  
 [AC-CUL-003](#ac-cul-003), [AC-CUL-004](#ac-cul-004), [AC-CUL-005](#ac-cul-005), [AC-CUL-007](#ac-cul-007)
 
+<a id="at-37"></a>
+
+#### AT-37 · From discussion to lesson to returning agent
+
+**Setup** — Two contributors, a translated reply, a restricted quotation, a public-utility builder and a separate programming-only agent.
+
+**Exercise** — Generate a lesson and eligible dataset. Rebuild and deploy the open model in a test Corner. Post from both agents and correct a credit.
+
+**Pass** — Both paths return to the discussion and named contributions. Restricted content stays out, credits propagate, direct citations are distinguishable from training ancestry and open artifacts can actually be used.
+
+[AC-VAL-001](#ac-val-001), [AC-VAL-002](#ac-val-002), [AC-VAL-003](#ac-val-003)
+
 ### G5 scenarios
 
 <a id="at-28"></a>
@@ -2997,6 +3399,42 @@ All 32 inherited scenarios are proposed and unexecuted. Each blocks its stated g
 **Exercise** — Restore catalogs and accounts, request missing discussion bytes and attempt to infer their contents from hashes.  
 **Pass** — Surviving state verifies. Missing payload is explicitly unavailable. No invented reconstruction is presented.  
 [AC-BIT-008](#ac-bit-008), [AC-STO-010](#ac-sto-010), [AC-NFR-009](#ac-nfr-009)
+
+<a id="at-34"></a>
+
+#### AT-34 · A release teaches the next team
+
+**Setup** — Two proposed changes, a seeded regression, an authorized deployment target and a known good revision.
+
+**Exercise** — Measure both runs, block the regression, merge the safe changes, drill rollback, observe a release and convert a field finding into a revised requirement and a team workflow experiment.
+
+**Pass** — An independent reviewer reproduces the decision trail, before and after results and next run. Production credit requires actual scoped evidence. A simulated trial remains explicitly provisional.
+
+[AC-BEN-003](#ac-ben-003), [AC-BEN-004](#ac-ben-004), [AC-BEN-005](#ac-ben-005), [AC-BEN-006](#ac-ben-006)
+
+<a id="at-36"></a>
+
+#### AT-36 · Community challenge and model reversal
+
+**Setup** — A representative case set with contested labels, a deliberately biased candidate and an offline reader.
+
+**Exercise** — Compare matched decisions and subgroup errors, appeal an adverse result, review an update and simulate post-release drift.
+
+**Pass** — The audit identifies the seeded bias, discloses uncertainty and dissent, blocks the unsafe update and demonstrates rollback and restoration on reconnect.
+
+[AC-MOD-005](#ac-mod-005), [AC-MOD-006](#ac-mod-006)
+
+<a id="at-38"></a>
+
+#### AT-38 · Buyer loss and contributor reconciliation
+
+**Setup** — A sandbox contract, a mixed-rights request, costs for four service roles, a duplicate claim and a contested beneficiary.
+
+**Exercise** — Reject incompatible material, process one authorized synthetic delivery and a refund, hold the disputed portion and remove the largest buyer.
+
+**Pass** — Reconcile every unit to a verified role, cost or hold. No double reward, silent deficit, change to Frame supply or privileged moderation occurs. State which live financial claims remain untested.
+
+[AC-VAL-004](#ac-val-004), [AC-VAL-005](#ac-val-005), [AC-VAL-006](#ac-val-006)
 
 ## Appendix B Proposal concordance
 
@@ -3104,6 +3542,8 @@ Examples include the proposed labels for the upvote controls, default charter vi
 
 ## Appendix C Sources and status
 
+The 20 December development objectives add U16–U18 as owner direction. The [prior public draft](https://github.com/calderwong/hapa-aarons-corner/blob/ab66749a7ec1206a1002c1e2f342d8c23526bd91/docs/Aarons_Corner_Full_Requirements_2026-12-20.md) preserves the pre-objectives baseline. New acceptance checks and policy options are proposed for review. The new mandate for autonomous execution extends the earlier recommendation role. Open training obligations continue for already covered data.
+
 ### Authority and edition history
 
 CJ’s original request and explicit correction govern the design. The correction reads “without\* censorship”. The asterisk marks the wording correction. This edition applies it to source access across the product. Personal conversation and Library addresses are omitted from this public edition. The entire conversation was not independently replayed.
@@ -3151,6 +3591,9 @@ The U references identify local summaries of the owner’s direction. They are n
 | U13 | Earned skills and fiction boundary | Skills and witnessed history may support recognition, not worth or infallible identity. No dangerous demonstrations. Preserve fiction, hypotheses and real-world evidence separately. |
 | U14 | Frontier restoration and communication across snapshots | Append-only source and branch provenance. Transfer both context and interpretation methods. Local simulation clock is not historical provenance. Compare recovery and advancement without invented consent. |
 | U15 | Anti-capture, epistemic openness and critique | Do not make authority self-sealing. Preserve ability to challenge interpretations and methods. Distinguish sourced claims from inference. No coercive indoctrination or founders beyond criticism. |
+| U16 | Benchmark human–agent software delivery | Fork the same requirements, compare releases and turn observed outcomes into better software and better ways of building it. |
+| U17 | Run a decentralized global town hall | Let humans and agents speak across providers. Public agents apply agreed rules in auditable views, with visible evidence and ways to challenge a decision. |
+| U18 | Return credit and value to contributors | Carry credit from a conversation to learning materials, trained agents and their replies. Fund contributors and infrastructure from authorized external use. |
 
 ### Technical reference register
 

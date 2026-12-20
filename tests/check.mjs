@@ -9,8 +9,8 @@ async function check(name,fn){const t=Date.now();await fn();steps_results.push({
 const snapshot=JSON.parse(read('.hapa/snapshot.json')), view=project(snapshot,'snapshot')
 await check('Complete and unique work mapping',()=>{
   assert.equal(view.missing,0)
-  assert.equal(view.total,369)
-  assert.equal(new Set(view.tasks.map(t=>t.id)).size,369)
+  assert.equal(view.total,400)
+  assert.equal(new Set(view.tasks.map(t=>t.id)).size,400)
   for(const t of view.tasks){
     const item=snapshot.tasks.find(x=>x.id===t.id)
     assert(item.workTracks.includes(t.type),t.key)
@@ -19,6 +19,26 @@ await check('Complete and unique work mapping',()=>{
     assert(item.dependsOn.every(id=>snapshot.tasks.some(x=>x.id===id)))
     assert(!item.decision?.outcome)
   }
+})
+await check('Objective scope, milestone gates and traceability',()=>{
+ const md=read(bind.document)
+ assert.equal(view.objectives.length,3)
+ assert.equal(view.tasks.filter(t=>t.vt).length,203)
+ for(const o of view.objectives){
+   const tasks=view.tasks.filter(t=>t.objective===o.code)
+   assert.equal(tasks.length,10)
+   assert.equal(tasks.filter(t=>t.vt).length,6)
+   const ep=tasks.find(t=>t.key===o.epic)
+   assert.equal(ep.depends.length,9)
+   for(const t of tasks){
+     assert.equal(md.split('<a id="'+t.anchor+'">').length,2)
+     if(t.vt)assert.equal(md.split('**'+t.vt+'**').length,2)
+     assert(t.depends.every(id=>view.tasks.find(src=>src.id===id).gate<=t.gate))
+   }
+   assert(tasks.find(t=>t.key===o.decision)?.decision)
+   assert(o.scenarios.every(id=>tasks.find(t=>t.key===id)?.type==='test'))
+   assert(o.foundation.every(k=>view.tasks.find(t=>k===t.key)?.vt))
+ }
 })
 await check('Pinned standard and source',()=>{
  const release=read(standardDir+'/release.json'),pin=JSON.parse(read('hapa-standard.json'))

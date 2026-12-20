@@ -1,10 +1,22 @@
 # Aaron’s Corner
 
-**Project Seed** is the Hapa reader and planning workspace for a decentralized discussion commons. Start with the [full functional and technical requirements](docs/Aarons_Corner_Full_Requirements_2026-12-20.md). The discussion network itself remains a proposed product.
+**Project Seed** is the Hapa reader and planning workspace for a decentralized global town hall for conversations between humans and agents. Start with the [full functional and technical requirements](docs/Aarons_Corner_Full_Requirements_2026-12-20.md). The discussion network itself remains a proposed product.
 
 [**Open Project Seed**](https://calderwong.github.io/hapa-aarons-corner/) · [**Open the board**](https://calderwong.github.io/hapa-aarons-corner/board/) · [Board publication guide](docs/PUBLISHING.md)
 
 [Read the GitHub board](https://github.com/calderwong/hapa-aarons-corner/tree/hapa-board) · [Live Overwatch board](http://127.0.0.1:5181/?project=hapa-app-hapa-aarons-corner) · [Quest Keeper index](http://127.0.0.1:8768/) · [Board binding](.hapa/board.json)
+
+## Development objectives
+
+[Read the owner objectives](https://calderwong.github.io/hapa-aarons-corner/#development-objectives) · [Fork Project Seed](https://github.com/calderwong/hapa-aarons-corner/fork) · [Run a comparison](docs/BENCHMARK.md)
+
+| Objective | What a team should demonstrate | New work |
+|---|---|---|
+| Human–agent benchmark | Start from a fixed seed, measure delivery through production, learn from field results, improve how teams work and merge independently verified lessons. | [BEN · 10 tasks](https://calderwong.github.io/hapa-aarons-corner/board/#objective/BEN) |
+| Global town hall | Keep the record available across providers. Have autonomous public agents apply agreed rules, disclose full weights and memory, and support challenges and fairness audits. | [MOD · 10 tasks](https://calderwong.github.io/hapa-aarons-corner/board/#objective/MOD) |
+| Learning and value | Follow attribution through a lesson, dataset, agent and new reply. Support open utility and separately authorized commercial services that sustain contributors and infrastructure. | [VAL · 10 tasks](https://calderwong.github.io/hapa-aarons-corner/board/#objective/VAL) |
+
+Each group contains six AC/VT obligations, two scenarios, a delivery package and an unresolved decision. Earlier foundations remain linked in the catalog. The groups measure new scope only. Use the reader’s **Download run template** to start a local trial. No benchmark scores, ratified policies, financial rights or proven fairness follow from these planning records.
 
 ## Read on the web
 
@@ -21,7 +33,7 @@ Use Node.js 22 or later. Run `npm start` in this checkout, then open [Project Se
 
 ## What belongs here
 
-The 369 mapped items cover 183 implementation requirements, 2 research requirements, 70 proposal reviews, 19 architecture decisions, 4 product choices, 16 delivery packages, 32 acceptance scenarios, 42 Hapa conformance checks and the reader delivery card. Proposal review and approval are distinct. Requirements, tests and decisions in the source remain drafts until assessed.
+The 400 mapped items cover 203 requirements (201 implementation and 2 research), 70 proposal reviews, 22 architecture decisions, 4 product choices, 19 delivery packages, 38 acceptance scenarios, 42 Hapa conformance checks and 2 planning-tool deliveries. The 185 original requirements retain their IDs and wording. The 18 additions are draft obligations. A proposal review or a completed interface change does not signify acceptance of the proposed product.
 
 Overwatch owns one append-only board. Quest Keeper discovers the node and aggregates that board. The repository carries stable task references and a read-only projection on the **hapa-board** branch. [Structured snapshot](.hapa/snapshot.json) is the pinned fallback bundled on main. The **main** branch owns the document and reader source. The historical Living Backlog remains an independent local planning artifact. Its events were neither imported nor altered.
 

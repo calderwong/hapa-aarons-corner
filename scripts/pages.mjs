@@ -13,7 +13,7 @@ assert.equal(bind.visibility,'public')
 assert.equal(digest(md),bind.digest)
 const view=project(cut,'snapshot')
 assert.equal(view.missing+view.additional,0)
-assert.equal(view.total,369)
+assert.equal(view.total,Object.keys(JSON.parse(read('.hapa/tasks.json'))).length)
 view.checked=cut.provenance.sourceUpdatedAt
 view.publication='reviewed snapshot'
 const docs=documents()

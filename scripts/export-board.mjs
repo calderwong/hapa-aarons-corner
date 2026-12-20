@@ -16,6 +16,8 @@ for(const file in files)files[file]=files[file].replace(/Private owner repositor
 const nav='[Project Seed]('+b.pages+') · [Public board]('+b.publicBoard+')'
 files['README.md']=files['README.md'].replace('[Source repository]',nav+' · [Source repository]').replace('Published by the existing Overwatch owner after changes; GitHub refresh is required. Offline/paused owners cannot publish newer events.', 'Reviewed publication. Local changes require a new snapshot.')
 files['board.html']=files['board.html'].replace('<h1></h1>','<nav><a href="'+b.pages+'">Project Seed</a><a href="'+b.publicBoard+'">Public board</a><a href="https://github.com/'+b.repository+'">GitHub repository</a></nav><h1></h1>')
+files['README.md']=files['README.md'].replace('## Kanban','## Development objectives\n\nEach group links to its ten new tasks. Earlier foundations remain in the full board.\n\n'+groups+'\n\n## Kanban')
+files['board.html']=files['board.html'].replace('<h1></h1>','<h1></h1><nav>'+view.objectives.map(o=>'<a href="'+b.publicBoard+'#objective/'+o.code+'">'+o.name+'</a>').join('')+'</nav>')
 fs.mkdirSync('.runtime',{recursive:true,mode:0o700})
 fs.mkdirSync('.runtime/board',{mode:0o700})
 for(const file of ['board.json','README.md','board.html'])fs.writeFileSync('.runtime/board/'+file,files[file],{flag:'wx',mode:0o600})

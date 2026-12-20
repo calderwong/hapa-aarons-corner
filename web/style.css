@@ -33,3 +33,16 @@ article table{font:14px/1.6 system-ui;border-collapse:collapse;width:100%;min-wi
 #stats .cta{width:100%}
 @media(min-width:1121px){#layout{grid-template-columns:minmax(235px,20%) minmax(0,1fr) minmax(278px,21%)}}
 @media(max-width:760px){#stats{max-width:440px}}
+#objectives{margin:26px 0 34px}
+#objectives .label a{text-decoration:none}
+.objective{display:flex;gap:16px;padding:18px 0;border-bottom:1px solid var(--line)}
+.objective .index{font:italic 26px/1 var(--serif);color:#9e4e2d}
+.objective h3{font:600 21px/1.25 var(--serif);letter-spacing:-.3px}
+.objective h3 a{text-decoration:none}
+.objective p,.trial p{margin:7px 0 10px;font-size:14px;line-height:1.5;color:#425450}
+.objective-links{display:flex;flex-wrap:wrap;gap:6px 17px;font:550 13px/1.5 system-ui;align-items:center}
+.objective-links span{color:var(--quiet);font:12px var(--mono)}
+.trial{background:#eef2e9;margin-top:20px;padding:16px 20px;border-radius:12px}
+.trial strong{font:600 18px var(--serif)}
+.trial .outline{background:var(--pine);color:white;border:0}
+@media(max-width:760px){.objective{gap:10px}.objective h3{font-size:19px}.objective-links{gap:7px 12px}.tools #objective{max-width:100%}}

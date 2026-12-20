@@ -20,6 +20,8 @@ for(const [key,title,question,options] of [
   ['RIGHTS','Publication and training','Can someone decline training terms and still publish?',['Separate non-training route','Propose amendment requiring reciprocity']],
   ['APPEAL','Independent review','Who may review charter appeals, handle conflicts and hear escalations?',['Rotating local panel','Independent cross-Corner review']]
 ]) add(key,title,'decision','G0',question,'Record alternatives, affected parties, explicit owner disposition, evidence, appeal route and effective scope.',{decision:{question,options:[...options,'Revise alternatives'],outcome:null},anchor:'4-decisions-and-alternatives'})
+export const objectives=JSON.parse(read('.hapa/objectives.json'))
+add('OBJECTIVES','Publish the development objectives and traceability views','delivery','G0','Integrate the three owner objectives into the master catalog, reader and linked boards. Preserve all issued IDs.','Verify catalog links, fork packet, objective filters, published snapshot and regression checks. No product acceptance is implied.',{anchor:'development-objectives'})
 let stage
 for (const m of md.matchAll(/^### (G\d) .*$|^#### ((?:AC-[A-Z]+-\d{3}|ADR-\d+|AT-\d+|EP-\d+)) · (.+)$/gm)){
   if(m[1]){stage=m[1];continue}
@@ -58,8 +60,25 @@ for(const r of catalog.requirements){
   add(r.id,r.pillar+' · '+r.requirement.split('.')[0].slice(0,85),'standard','Hapa',r.requirement,r.acceptance_cases.map(c=>c.case_id+' · '+c.expected).join(' '),{role:r.pillar})
 }
 export const byKey=new Map(records.map(r=>[r.key,r]))
-assert.equal(byKey.size,369)
-for(const [prefix,n] of Object.entries({'AC-':185,'UX2-':16,'UX3-':16,'UX4-':18,'TRN-':20,'ADR-':19,'AT-':32,'EP-':16,'HN-':42}))assert.equal(records.filter(r=>r.key.startsWith(prefix)).length,n)
+export const objectiveFor=key=>objectives.find(o=>key.startsWith('AC-'+o.code+'-')||[o.epic,o.decision,...o.scenarios].includes(key))
+for(const o of objectives){
+  assert(o.foundation.every(k=>byKey.has(k)))
+  for(const k of [o.epic,o.decision,...o.scenarios])assert(byKey.has(k))
+  const epic=byKey.get(o.epic)
+  epic.depends.push(o.decision,...o.scenarios)
+  const scoped=records.filter(r=>objectiveFor(r.key)===o)
+  assert.equal(scoped.length,10)
+  for(const r of scoped){
+    r.objective=o.code
+    if(r.type==='requirement'){
+      r.related=[o.epic,o.decision]
+      if(['AC-BEN-002','AC-MOD-002','AC-VAL-004'].includes(r.key))r.depends.push(o.decision)
+    }
+    if(r.type==='decision')r.decision.options=['Adopt proposal within reviewed scope','Revise proposal','Reject proposal']
+  }
+}
+assert.equal(byKey.size,400)
+for(const [prefix,n] of Object.entries({'AC-':203,'UX2-':16,'UX3-':16,'UX4-':18,'TRN-':20,'ADR-':22,'AT-':38,'EP-':19,'HN-':42}))assert.equal(records.filter(r=>r.key.startsWith(prefix)).length,n)
 export const ordered=[]
 const active=new Set(), seen=new Set()
 function visit(r){

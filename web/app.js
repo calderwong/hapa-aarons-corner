@@ -8,9 +8,9 @@ const labels={backlog:'Backlog',ready:'Ready',in_progress:'In progress',blocked:
 const date=s=>s?new Date(s).toLocaleString([], {month:'short',day:'numeric',hour:'numeric',minute:'2-digit'}):'No reading'
 const root='aarons-corner'
 let docs,data,chapters,byId,byKey,locations={},terms=[],active,scope,detailKey,pending=false
-const emptyFilters=()=>({search:'',type:'',status:'',gate:''})
+const emptyFilters=()=>({search:'',type:'',status:'',gate:'',objective:''})
 let filters=emptyFilters()
-const names={readme:'Repository guide',adoption:'Hapa standard',operations:'Operations',provenance:'Attribution',agents:'Agent guide'}
+const names={benchmark:'Benchmark guide',readme:'Repository guide',adoption:'Hapa standard',operations:'Operations',provenance:'Attribution',agents:'Agent guide'}
 async function get(path){
   if(pages){
     const resource={'/v1/docs':'edition.json','/v1/board':'tasks.json'}[path]
@@ -37,6 +37,8 @@ function parse(src){
   el.querySelectorAll('a[href]').forEach(a=>{
     let url=a.getAttribute('href')
     if(url.startsWith('#'))return
+    if(url===docs.binding.pages+'#development-objectives'){a.href='#development-objectives';return}
+    if(url==='BENCHMARK.md'||url==='docs/BENCHMARK.md'){a.href='#doc/benchmark';return}
     if(url===docs.binding.publicBoard&&pages){a.href='./board/';return}
     if(pages&&url.startsWith('http://')){a.removeAttribute('href');return}
     if(location.hash==='#doc/operations'&&url==='PUBLISHING.md')url='docs/'+url
@@ -86,7 +88,7 @@ function navigation(){
    return
  }
  const nav=(key,txt,n='',cls='')=>'<a class="'+cls+((active===key||scope>0&&chapters[scope]?.key===key)?' active':'')+'" href="#'+key+'">'+(n?'<span>'+n+'</span>':'')+esc(txt)+'</a>'
- $('nav').innerHTML='<h3>Requirements</h3>'+chapters.map((ch,i)=>(i===7?'<h3>Appendices</h3>':'')+nav(ch.key,ch.title.replace(/^([1-6]|Appendix [ABC]) /,''),i===0?'◉':i<7?'0'+i:'ABC'[i-7])+(i===5&&scope===5?ch.domains.map(([k,s])=>nav(k,s,'','domain')).join(''):'')).join('')+'<h3>Project documents</h3>'+Object.entries(names).map(([k,v])=>nav('doc/'+k,v)).join('')
+ $('nav').innerHTML='<h3>Requirements</h3>'+nav('development-objectives','Development objectives','↗')+chapters.map((ch,i)=>(i===7?'<h3>Appendices</h3>':'')+nav(ch.key,ch.title.replace(/^([1-6]|Appendix [ABC]) /,''),i===0?'◉':i<7?'0'+i:'ABC'[i-7])+(i===5&&scope===5?ch.domains.map(([k,s])=>nav(k,s,'','domain')).join(''):'')).join('')+'<h3>Project documents</h3>'+Object.entries(names).map(([k,v])=>nav('doc/'+k,v)).join('')
 }
 function requirementTotal(){
  return Object.values(data.requirements).reduce((sum,n)=>sum+n,0)
@@ -115,24 +117,75 @@ function telemetry(){
  $('notice').textContent=(data.error||(pages?'Published snapshot · '+new Date(data.checked).toLocaleDateString()+' · Read only':''))+(data.missing?' '+data.missing+' mapped tasks missing. Status unknown.':'')
  $('count').textContent=data.total
  $('stats').innerHTML=statusPanel()
- $('insight').innerHTML='<section><div class="label">Board source</div>'+external(pages?'./board/':docs.binding.publicBoard,'Public board')+external(docs.binding.url,'GitHub board')+(pages?external('https://github.com/'+docs.binding.repository,'Repository'):external(docs.binding.live,'Overwatch Kanban')+external('http://127.0.0.1:8768/','Quest Keeper'))+'<p>Last task update<br>'+date(data.updated)+'</p><p>'+(pages?'Snapshot':'Checked')+' '+date(data.checked)+'<br>Publication · '+esc(data.publication)+'</p></section><section><div class="label">Edition</div><p>185 requirements · 70 proposals<br>19 architecture decisions<br>32 scenarios · 16 epics</p><p>SHA-256 · '+data.edition.slice(0,12)+'</p></section>'
+ $('insight').innerHTML='<section><div class="label">Board source</div>'+external(pages?'./board/':docs.binding.publicBoard,'Public board')+external(docs.binding.url,'GitHub board')+(pages?external('https://github.com/'+docs.binding.repository,'Repository'):external(docs.binding.live,'Overwatch Kanban')+external('http://127.0.0.1:8768/','Quest Keeper'))+'<p>Last task update<br>'+date(data.updated)+'</p><p>'+(pages?'Snapshot':'Checked')+' '+date(data.checked)+'<br>Publication · '+esc(data.publication)+'</p></section><section><div class="label">Edition</div><p>'+requirementTotal()+' requirements · '+data.tasks.filter(t=>t.type==='proposal').length+' proposals<br>'+data.tasks.filter(t=>t.key.startsWith('ADR-')).length+' architecture decisions<br>'+data.tasks.filter(t=>t.type==='test').length+' scenarios · '+data.tasks.filter(t=>t.type==='epic').length+' epics</p><p>SHA-256 · '+data.edition.slice(0,12)+'</p></section>'
 }
 function select(id,title,choices){
  return '<select aria-label="'+title+'" id="'+id+'"><option value="">'+title+'</option>'+Object.entries(choices).map(([k,v])=>'<option value="'+k+'" '+(filters[id]===k?'selected':'')+'>'+esc(v)+'</option>').join('')+'</select>'
 }
 function showRows(){
  const q=filters.search.trim().toLowerCase()
- const rows=data.tasks.filter(t=>(!filters.status||t.column===filters.status)&&(!filters.type||(filters.type==='allAC'?t.key.startsWith('AC-'):filters.type==='other'?!t.key.startsWith('AC-'):t.type===filters.type))&&(!filters.gate||t.gate===filters.gate)&&(!q||[t.key,t.id,t.vt,t.title,t.description,...t.acceptance].join(' ').toLowerCase().includes(q)))
+ const rows=data.tasks.filter(t=>(!filters.objective||t.objective===filters.objective)&&(!filters.status||t.column===filters.status)&&(!filters.type||(filters.type==='allAC'?t.key.startsWith('AC-'):filters.type==='other'?!t.key.startsWith('AC-'):t.type===filters.type))&&(!filters.gate||t.gate===filters.gate)&&(!q||[t.key,t.id,t.vt,t.title,t.description,...t.acceptance].join(' ').toLowerCase().includes(q)))
  $('found').textContent=rows.length+' of '+data.total+' mapped tasks'+(data.additional?' · '+data.additional+' additional owner items':'')
  $('rows').innerHTML=rows.map(t=>'<button class="row" data-key="'+t.key+'"><div><span class="key">'+t.key+' &nbsp; / &nbsp; '+t.gate+' · '+t.type+'</span><strong>'+esc(t.title)+'</strong></div><span class="badge '+t.column+'">'+labels[t.column]+(t.waiting.length?' · '+t.waiting.length+' waiting':'')+'</span></button>').join('')||'<p>No tasks match these filters.</p>'
 }
 function boardPage(){
  const values=k=>Object.fromEntries([...new Set(data.tasks.map(t=>t[k]))].sort().map(v=>[v,v[0].toUpperCase()+v.slice(1)]))
- $('page').innerHTML='<div class="label">Aaron’s Corner / Quest Keeper</div><h1>Project tasks</h1><p class="muted">Inspect a task to see its acceptance check, dependencies and source.</p><div class="tools"><label class="search"><input id="search" aria-label="Search tasks" placeholder="Find a task…" value="'+esc(filters.search)+'"></label>'+select('type','All types',{allAC:'All '+requirementTotal()+' requirements',other:'Other tasks',...values('type')})+select('status','All states',labels)+select('gate','All gates',values('gate'))+'<button id="clear">Reset</button></div><p class="muted" id="found"></p><div id="rows"></div>'
- for(const k of ['type','status','gate','search'])$(k).oninput=()=>{filters[k]=$(k).value;showRows()}
- $('clear').onclick=()=>{filters=emptyFilters();boardPage()}
+ $('page').innerHTML='<div class="label">Aaron’s Corner / Quest Keeper</div><h1>Project tasks</h1><p class="muted">Inspect a task to see its acceptance check, dependencies and source.</p><div class="tools"><label class="search"><input id="search" aria-label="Search tasks" placeholder="Find a task…" value="'+esc(filters.search)+'"></label>'+select('objective','All objectives',Object.fromEntries(data.objectives.map(o=>[o.code,o.name])))+select('type','All types',{allAC:'All '+requirementTotal()+' requirements',other:'Other tasks',...values('type')})+select('status','All states',labels)+select('gate','All gates',values('gate'))+'<button id="clear">Reset</button></div><p class="muted" id="found"></p><div id="rows"></div>'
+ for(const k of ['type','status','gate','search','objective'])$(k).oninput=()=>{
+   filters[k]=$(k).value
+   if(k==='objective')history.replaceState(null,'',filters.objective?'#objective/'+filters.objective:'#board')
+   showRows()
+ }
+ $('clear').onclick=()=>{filters=emptyFilters();history.replaceState(null,'','#board');boardPage()}
  showRows()
 }
+function objectivePanel(){
+ const items=data.objectives.map((o,i)=>{
+   const records=data.tasks.filter(t=>t.objective===o.code)
+   const requirements=records.filter(t=>t.vt)
+   const verified=requirements.filter(t=>t.column==='done'&&t.verification==='passed'&&t.evidence>0).length
+   const board=(pages?'./board/':docs.binding.publicBoard)+'#objective/'+o.code
+   return `<section class="objective">
+    <span class="index">0${i+1}</span>
+    <div><h3><a href="#${o.anchor}">${esc(o.title)} →</a></h3>
+    <p>${esc(o.summary)}</p>
+    <div class="objective-links"><span>${verified}/${requirements.length} verified</span>
+    <a href="#objective/${o.code}">${records.length} tasks</a>
+    <a href="#${o.decision.toLowerCase()}">${o.decision}</a>
+    <a href="${board}">Board ↗</a></div></div>
+   </section>`
+ }).join('')
+ return `<div id="objectives"><div class="label"><a href="#development-objectives">Development objectives</a></div>
+   ${items}
+   <div class="trial"><strong>Start a benchmark run</strong>
+    <p>Keep a local copy of the baseline and record your team’s results. Nothing is submitted.</p>
+    <div class="objective-links"><button class="outline" id="packet">Download run template</button>
+    <a href="#doc/benchmark">Run guide</a>${external('https://github.com/'+docs.binding.repository+'/fork','Fork on GitHub')}</div>
+   </div></div>`
+}
+function downloadPacket(){
+ const id=crypto.randomUUID()
+ const run={
+   format:'aarons-corner.run/1',runId:id,parentRuns:[],status:'unstarted',
+   baseline:{repository:docs.binding.repository,commit:null,document:docs.binding.document,sha256:data.edition,
+    requirementsMarkdown:docs.requirements,objectives:data.objectives,
+    tasks:data.tasks.map(t=>({key:t.key,upstreamTask:t.id,localTask:null,type:t.type,check:t.vt,gate:t.gate,objective:t.objective}))},
+   team:{workspace:null,fork:null,revision:null,roles:[],tools:[],models:[],reviewer:null},
+   profile:{cohort:null,selected:[],exclusions:[],environment:null,fixtures:[],heldOutCommitment:null,
+    authority:null,rights:[],budget:{time:null,cost:null,compute:null,iterations:null},stopRules:[],thresholds:[]},
+   observationFields:['attempt','requirement','check','stage','actorClass','revision','target','result','metric','units','sampleSize','elapsed','cost','evidence','redactions','limitations'],
+   attempts:[],observations:[],release:{target:null,authority:null,rollback:null,healthWindow:null,disposition:null},
+   review:{coverage:null,performance:null,testEffectiveness:null,security:null,teamFeedback:null,unknowns:[],failedAttempts:[]},
+   changes:[],merge:{parents:[],credits:[],alternatives:[],disposition:null,reviewer:null,nextRun:null}
+ }
+ const url=URL.createObjectURL(new Blob([JSON.stringify(run,null,2)],{type:'application/json'}))
+ const link=document.createElement('a')
+ link.href=url
+ link.download='aarons-corner-run-'+id+'.json'
+ link.click()
+ setTimeout(()=>URL.revokeObjectURL(url),10000)
+}
+
 function readerPage(i,hash){
  const ch=chapters[i]
  const src=i===0?ch.source.split('**Contents**')[0].split('\n').slice(5).join('\n'):ch.source
@@ -153,7 +206,10 @@ function readerPage(i,hash){
    }
  }
  $('page').replaceChildren(el)
- if(!i)$('page').prepend($('cover').content.cloneNode(true))
+ if(!i){
+   $('page').prepend($('cover').content.cloneNode(true))
+   el.insertAdjacentHTML('beforebegin',objectivePanel())
+ }
  const next=chapters[i+1],prev=chapters[i-1]
  $('page').insertAdjacentHTML('beforeend','<div class="pager">'+(prev?'<a href="#'+prev.key+'">← '+esc(prev.title)+'</a>':'<a href="#5-requirements-catalog">Open catalog ↗</a>')+(next?'<a href="#'+next.key+'">'+esc(next.title)+' →</a>':'<a href="#'+root+'">Back to overview ↑</a>')+'</div>')
  if(hash!==ch.key){
@@ -168,7 +224,10 @@ function route(){
  const task=hash.startsWith('task/')?hash.slice(5):''
  if(!task)$('detail').close()
  active=hash;scope=Object.hasOwn(locations,hash)?locations[hash]:0
- const section=task||hash==='board'?'work':hash.startsWith('doc/')||hash==='docs'?'docs':'reader'
+ const group=data.objectives.find(o=>hash==='objective/'+o.code)
+ if(group)filters={...emptyFilters(),objective:group.code}
+ else if(hash==='board'&&filters.objective)filters=emptyFilters()
+ const section=task||group||hash==='board'?'work':hash.startsWith('doc/')||hash==='docs'?'docs':'reader'
  for(const id of ['reader','work','docs'])$(id).classList.toggle('active',id===section)
  $('left').classList.remove('open')
  navigation()
@@ -202,6 +261,7 @@ async function refresh(initial=false){
    if(!previous||initial)route()
    else{
      if($('rows'))showRows()
+     if($('objectives')&&!$('objectives').contains(document.activeElement))$('objectives').outerHTML=objectivePanel()
      if($('query').value)navigation()
      document.querySelectorAll('button.badge[data-key]').forEach(b=>b.outerHTML=badge(byKey.get(b.dataset.key)))
      if($('detail').open)inspect(detailKey)
@@ -218,6 +278,7 @@ $('nav').onclick=e=>{if(e.target.closest('a')){$('left').classList.remove('open'
 $('detail').onclose=()=>{if(location.hash.startsWith('#task/'))history.replaceState(null,'','#board')}
 $('io').ontoggle=async()=>{if($('io').open)try{$('log').innerHTML=(await get('/v1/io')).slice(0,8).map(x=>'<p>'+esc(x.route)+'<br>'+date(x.time)+' · '+Math.round(x.bytes/1024)+' KiB · '+x.ms+' ms · '+esc(x.state)+'</p>').join('')}catch{$('log').textContent='Traffic unavailable'}}
 document.addEventListener('click',e=>{
+ if(e.target.closest('#packet'))downloadPacket()
  const b=e.target.closest('[data-key]'),s=e.target.closest('[data-scope]')
  if(b)inspect(b.dataset.key)
  if(s){

@@ -8,10 +8,10 @@
   "provenance": {
     "owner": "hapa-overwatch-kanban",
     "policy": "hapa.repository-board-policy/v1",
-    "sourceEventCount": 371,
-    "sourceEventId": "evt_1797798723693_aaece6af",
-    "sourceUpdatedAt": "2026-12-20T20:32:03.693Z",
-    "sourceSha256": "e94173898655695e0b72738147d24b2a3886917b6b0d1a3c17c32a6a876ca71f",
+    "sourceEventCount": 404,
+    "sourceEventId": "evt_1797801388492_b735d54a",
+    "sourceUpdatedAt": "2026-12-20T21:16:28.492Z",
+    "sourceSha256": "8bde33c0f4c5d5338d98c85884226f84b9e6321c59ab6b2b06a4c5f043b2889f",
     "projection": "allowlisted task fields and strategies; private history and local evidence excluded",
     "authority": "coordination projection; assertions do not grant execution or certify acceptance"
   },
@@ -14990,6 +14990,1944 @@
       "explicitHoldCount": 0,
       "sourceEventId": "evt_1797797969710_f01240c3",
       "updatedAt": "2026-12-20T20:19:29.710Z",
+      "actor": "Codex"
+    },
+    {
+      "id": "ac-96a8bf05-9d38-41f4-826a-a115e901a7f2",
+      "title": "ADR-20 · Comparable runs and independent evaluation",
+      "description": "Publish a shared profile and report matched comparisons by lifecycle stage. Separate open exploration from scored trials. Will teams run independently with replay by a peer, or use a common evaluator? Decide permissible tools, held-out cases, allocation of human review, stopping rules, production access and who adjudicates disputed results.",
+      "column": "backlog",
+      "priority": "P0",
+      "owner": "Unassigned",
+      "workTracks": [
+        "decision"
+      ],
+      "dependsOn": [],
+      "acceptance": [
+        "Repeat a matched trial across two teams. Change one budget, disclose a leaked case and omit a failed attempt. Detect all three before comparing results. Publish uncertainty and the cost of independent replay."
+      ],
+      "nextAction": "Collect options and evidence for owner review. Leave the outcome open until recorded.",
+      "dependencyGates": [],
+      "verification": {
+        "status": "pending",
+        "note": "",
+        "evidenceCount": 0
+      },
+      "decision": {
+        "question": "Will teams run independently with replay by a peer, or use a common evaluator? Decide permissible tools, held-out cases, allocation of human review, stopping rules, production access and who adjudicates disputed results.",
+        "options": [
+          "Adopt proposal within reviewed scope",
+          "Revise proposal",
+          "Reject proposal"
+        ],
+        "outcome": null
+      },
+      "blockedBy": [],
+      "explicitHoldCount": 0,
+      "sourceEventId": "evt_1797801387796_13e25fd8",
+      "updatedAt": "2026-12-20T21:16:27.796Z",
+      "actor": "Codex"
+    },
+    {
+      "id": "ac-f3dce062-fd85-412f-af2f-60ad345cf423",
+      "title": "ADR-21 · Public authority and contested actions",
+      "description": "Authorize only replayable actions within explicit charter scopes. Keep independent review separate from routine autonomous enforcement. Choose a separately constituted public agent quorum, a cross-Corner review body or a hybrid appellate process. Who ratifies the charter, controls emergency pauses, resolves missing evidence and sets acceptable disparities?",
+      "column": "backlog",
+      "priority": "P2",
+      "owner": "Unassigned",
+      "workTracks": [
+        "decision"
+      ],
+      "dependsOn": [],
+      "acceptance": [
+        "Compare review independence, delay, accuracy, collusion risk and minority impact under identical disputes. No live authority follows from an unresolved review or fairness threshold."
+      ],
+      "nextAction": "Collect options and evidence for owner review. Leave the outcome open until recorded.",
+      "dependencyGates": [],
+      "verification": {
+        "status": "pending",
+        "note": "",
+        "evidenceCount": 0
+      },
+      "decision": {
+        "question": "Choose a separately constituted public agent quorum, a cross-Corner review body or a hybrid appellate process. Who ratifies the charter, controls emergency pauses, resolves missing evidence and sets acceptable disparities?",
+        "options": [
+          "Adopt proposal within reviewed scope",
+          "Revise proposal",
+          "Reject proposal"
+        ],
+        "outcome": null
+      },
+      "blockedBy": [],
+      "explicitHoldCount": 0,
+      "sourceEventId": "evt_1797801387816_be93dec7",
+      "updatedAt": "2026-12-20T21:16:27.816Z",
+      "actor": "Codex"
+    },
+    {
+      "id": "ac-f3561d30-19c2-4446-bdd1-77febad3af46",
+      "title": "ADR-22 · Separate grants for closed use and value return",
+      "description": "Maintain open reciprocity for covered contributions. Evaluate separately licensed material and paid services as distinct routes. Hold real offers, transfers and payouts pending rights and governance review. Which uses qualify as public utility? Can a rights holder grant a separate closed training license, or can buyers only purchase authorized services? Who bears liability and decides price, distribution, reserves, disputes and unclaimed shares?",
+      "column": "backlog",
+      "priority": "P2",
+      "owner": "Unassigned",
+      "workTracks": [
+        "decision"
+      ],
+      "dependsOn": [],
+      "acceptance": [
+        "Compare a separately licensed export with hosted processing. Test incompatible terms, withdrawal, third-party claims, unequal bargaining power, costs, audit obligations and beneficiary verification. Require explicit rights and legal review for each enabled route."
+      ],
+      "nextAction": "Collect options and evidence for owner review. Leave the outcome open until recorded.",
+      "dependencyGates": [],
+      "verification": {
+        "status": "pending",
+        "note": "",
+        "evidenceCount": 0
+      },
+      "decision": {
+        "question": "Which uses qualify as public utility? Can a rights holder grant a separate closed training license, or can buyers only purchase authorized services? Who bears liability and decides price, distribution, reserves, disputes and unclaimed shares?",
+        "options": [
+          "Adopt proposal within reviewed scope",
+          "Revise proposal",
+          "Reject proposal"
+        ],
+        "outcome": null
+      },
+      "blockedBy": [],
+      "explicitHoldCount": 0,
+      "sourceEventId": "evt_1797801387836_d5657af2",
+      "updatedAt": "2026-12-20T21:16:27.836Z",
+      "actor": "Codex"
+    },
+    {
+      "id": "ac-09d3d35a-168f-44ad-aa5c-53cf28f671c4",
+      "title": "AC-BEN-001 · Fork a fixed starting point",
+      "description": "Each team SHALL be able to start from the same immutable Project Seed revision with the full catalog, acceptance IDs, issue map, fixtures, build instructions and a separate run and board namespace. Record parent and local additions without writing to the parent board.",
+      "column": "backlog",
+      "priority": "P0",
+      "owner": "Unassigned",
+      "workTracks": [
+        "requirement"
+      ],
+      "dependsOn": [],
+      "acceptance": [
+        "VT-BEN-001 · Two independent forks resolve the same document digest and acceptance IDs. Changing one local task affects neither the other fork nor upstream. A modified baseline gets a new comparison cohort."
+      ],
+      "nextAction": "Implement the scoped behavior and record the named acceptance check.",
+      "dependencyGates": [],
+      "verification": {
+        "status": "pending",
+        "note": "",
+        "evidenceCount": 0
+      },
+      "decision": null,
+      "blockedBy": [],
+      "explicitHoldCount": 0,
+      "sourceEventId": "evt_1797801387856_0207bf04",
+      "updatedAt": "2026-12-20T21:16:27.856Z",
+      "actor": "Codex"
+    },
+    {
+      "id": "ac-e45bf23b-0415-4f17-b262-b7d07b8ae027",
+      "title": "AC-BEN-002 · Declare comparable conditions before work",
+      "description": "A run SHALL pin its scope, product version, baseline measurements, team roles, agent and tool versions, hardware, time and cost limits, evaluation profile, held-out case commitments, allowed data and release authority before work starts.",
+      "column": "backlog",
+      "priority": "P0",
+      "owner": "Unassigned",
+      "workTracks": [
+        "requirement"
+      ],
+      "dependsOn": [
+        "ac-09d3d35a-168f-44ad-aa5c-53cf28f671c4",
+        "ac-96a8bf05-9d38-41f4-826a-a115e901a7f2"
+      ],
+      "acceptance": [
+        "VT-BEN-002 · A peer identifies an unreported reviewer, changed fixture, different latency profile and extra compute. Mark mismatches incomparable and unknown fields missing. Keep aborted and unsuccessful trials in the denominator."
+      ],
+      "nextAction": "Implement the scoped behavior and record the named acceptance check.",
+      "dependencyGates": [
+        {
+          "taskId": "ac-09d3d35a-168f-44ad-aa5c-53cf28f671c4",
+          "requires": "verified",
+          "reason": "Check AC-BEN-001 · Fork a fixed starting point"
+        },
+        {
+          "taskId": "ac-96a8bf05-9d38-41f4-826a-a115e901a7f2",
+          "requires": "verified",
+          "reason": "Check ADR-20 · Comparable runs and independent evaluation"
+        }
+      ],
+      "verification": {
+        "status": "pending",
+        "note": "",
+        "evidenceCount": 0
+      },
+      "decision": null,
+      "blockedBy": [
+        {
+          "taskId": "ac-09d3d35a-168f-44ad-aa5c-53cf28f671c4",
+          "state": "backlog",
+          "requires": "verified"
+        },
+        {
+          "taskId": "ac-96a8bf05-9d38-41f4-826a-a115e901a7f2",
+          "state": "backlog",
+          "requires": "verified"
+        }
+      ],
+      "explicitHoldCount": 0,
+      "sourceEventId": "evt_1797801387875_3161ef77",
+      "updatedAt": "2026-12-20T21:16:27.875Z",
+      "actor": "Codex"
+    },
+    {
+      "id": "ac-0e475d83-8df2-4030-9759-d5d26844a0df",
+      "title": "AC-BEN-003 · Trace work from requirement to outcome",
+      "description": "Teams SHALL record each human or agent handoff, task, source revision, build, test, review, release environment, release or refusal, rollback and observed outcome against the original requirement and check. Separate simulation, staging and authorized production.",
+      "column": "backlog",
+      "priority": "P1",
+      "owner": "Unassigned",
+      "workTracks": [
+        "requirement"
+      ],
+      "dependsOn": [
+        "ac-e45bf23b-0415-4f17-b262-b7d07b8ae027"
+      ],
+      "acceptance": [
+        "VT-BEN-003 · Trace a rejected change and a staged release both ways. A missing deployment receipt cannot earn production credit. Reviewers reconstruct elapsed time and rework without private prompts or credentials."
+      ],
+      "nextAction": "Implement the scoped behavior and record the named acceptance check.",
+      "dependencyGates": [
+        {
+          "taskId": "ac-e45bf23b-0415-4f17-b262-b7d07b8ae027",
+          "requires": "verified",
+          "reason": "Check AC-BEN-002 · Declare comparable conditions before work"
+        }
+      ],
+      "verification": {
+        "status": "pending",
+        "note": "",
+        "evidenceCount": 0
+      },
+      "decision": null,
+      "blockedBy": [
+        {
+          "taskId": "ac-e45bf23b-0415-4f17-b262-b7d07b8ae027",
+          "state": "backlog",
+          "requires": "verified"
+        }
+      ],
+      "explicitHoldCount": 0,
+      "sourceEventId": "evt_1797801387894_9e551a5e",
+      "updatedAt": "2026-12-20T21:16:27.894Z",
+      "actor": "Codex"
+    },
+    {
+      "id": "ac-d7d0fa0b-6356-4562-a52f-42c7c66f7ee2",
+      "title": "AC-BEN-004 · Return actionable telemetry to teams",
+      "description": "Teams SHALL receive comparable stage durations, accepted scope, regressions, latency and cost, test effectiveness, security findings by severity, intervention effort and recovery outcomes. Disclose units, denominators, missing measurements, redaction and uncertainty.",
+      "column": "backlog",
+      "priority": "P2",
+      "owner": "Unassigned",
+      "workTracks": [
+        "requirement"
+      ],
+      "dependsOn": [
+        "ac-0e475d83-8df2-4030-9759-d5d26844a0df",
+        "ac-e6d5f774-4ac6-43bd-a85d-0668568b8ebb"
+      ],
+      "acceptance": [
+        "VT-BEN-004 · Given one blocked and one successful attempt, two reviewers derive the same stage metrics, identify the bottleneck and trace a team process change. A skipped check remains unknown. No raw user data appears."
+      ],
+      "nextAction": "Implement the scoped behavior and record the named acceptance check.",
+      "dependencyGates": [
+        {
+          "taskId": "ac-0e475d83-8df2-4030-9759-d5d26844a0df",
+          "requires": "verified",
+          "reason": "Check AC-BEN-003 · Trace work from requirement to outcome"
+        },
+        {
+          "taskId": "ac-e6d5f774-4ac6-43bd-a85d-0668568b8ebb",
+          "requires": "verified",
+          "reason": "Check AC-NFR-001 · Measured test profiles"
+        }
+      ],
+      "verification": {
+        "status": "pending",
+        "note": "",
+        "evidenceCount": 0
+      },
+      "decision": null,
+      "blockedBy": [
+        {
+          "taskId": "ac-0e475d83-8df2-4030-9759-d5d26844a0df",
+          "state": "backlog",
+          "requires": "verified"
+        },
+        {
+          "taskId": "ac-e6d5f774-4ac6-43bd-a85d-0668568b8ebb",
+          "state": "backlog",
+          "requires": "verified"
+        }
+      ],
+      "explicitHoldCount": 0,
+      "sourceEventId": "evt_1797801387912_c1d42eb9",
+      "updatedAt": "2026-12-20T21:16:27.912Z",
+      "actor": "Codex"
+    },
+    {
+      "id": "ac-9f28c179-45a9-4273-bdbf-6a92021e5475",
+      "title": "AC-BEN-005 · Close the improvement loop safely",
+      "description": "An observed product or process gap SHALL yield a versioned change proposal linked to evidence and a parent run. Evaluate features, performance, testing and security against the same baseline. Separate proposal, evaluation, approval and promotion. Bound iterations, cost and write access.",
+      "column": "backlog",
+      "priority": "P2",
+      "owner": "Unassigned",
+      "workTracks": [
+        "requirement"
+      ],
+      "dependsOn": [
+        "ac-d7d0fa0b-6356-4562-a52f-42c7c66f7ee2"
+      ],
+      "acceptance": [
+        "VT-BEN-005 · Propose a latency improvement that loses a security check. Block promotion, preserve evidence and restore the last accepted build. A second candidate passes independent regression checks. Enforce the stop budget even with pending proposals."
+      ],
+      "nextAction": "Implement the scoped behavior and record the named acceptance check.",
+      "dependencyGates": [
+        {
+          "taskId": "ac-d7d0fa0b-6356-4562-a52f-42c7c66f7ee2",
+          "requires": "verified",
+          "reason": "Check AC-BEN-004 · Return actionable telemetry to teams"
+        }
+      ],
+      "verification": {
+        "status": "pending",
+        "note": "",
+        "evidenceCount": 0
+      },
+      "decision": null,
+      "blockedBy": [
+        {
+          "taskId": "ac-d7d0fa0b-6356-4562-a52f-42c7c66f7ee2",
+          "state": "backlog",
+          "requires": "verified"
+        }
+      ],
+      "explicitHoldCount": 0,
+      "sourceEventId": "evt_1797801387932_a6267f06",
+      "updatedAt": "2026-12-20T21:16:27.932Z",
+      "actor": "Codex"
+    },
+    {
+      "id": "ac-e009f40d-beac-4486-8162-e7babbc142ae",
+      "title": "AC-BEN-006 · Merge lessons and repeat the benchmark",
+      "description": "A merge review SHALL compare competing forks, attribute contributions, record conflicts, failures and rejected alternatives, reproduce chosen changes independently, release under authority and feed production outcomes into a new baseline and subsequent runs.",
+      "column": "backlog",
+      "priority": "P2",
+      "owner": "Unassigned",
+      "workTracks": [
+        "requirement"
+      ],
+      "dependsOn": [
+        "ac-9f28c179-45a9-4273-bdbf-6a92021e5475",
+        "ac-7d75e3b4-74c0-4dd7-a97b-168b41de1f86",
+        "ac-2c17cc0c-ebf8-4f6d-b890-6eb2efac234a"
+      ],
+      "acceptance": [
+        "VT-BEN-006 · Merge complementary changes from two forks, reject a conflicting one and replay the combined suite. Verify production health and rollback authority, trace both contributors and compare the next run without overwriting the earlier results."
+      ],
+      "nextAction": "Implement the scoped behavior and record the named acceptance check.",
+      "dependencyGates": [
+        {
+          "taskId": "ac-9f28c179-45a9-4273-bdbf-6a92021e5475",
+          "requires": "verified",
+          "reason": "Check AC-BEN-005 · Close the improvement loop safely"
+        },
+        {
+          "taskId": "ac-7d75e3b4-74c0-4dd7-a97b-168b41de1f86",
+          "requires": "verified",
+          "reason": "Check AC-NFR-008 · Reproducible releases"
+        },
+        {
+          "taskId": "ac-2c17cc0c-ebf8-4f6d-b890-6eb2efac234a",
+          "requires": "verified",
+          "reason": "Check AC-GOV-008 · Fork and compatibility"
+        }
+      ],
+      "verification": {
+        "status": "pending",
+        "note": "",
+        "evidenceCount": 0
+      },
+      "decision": null,
+      "blockedBy": [
+        {
+          "taskId": "ac-9f28c179-45a9-4273-bdbf-6a92021e5475",
+          "state": "backlog",
+          "requires": "verified"
+        },
+        {
+          "taskId": "ac-7d75e3b4-74c0-4dd7-a97b-168b41de1f86",
+          "state": "backlog",
+          "requires": "verified"
+        },
+        {
+          "taskId": "ac-2c17cc0c-ebf8-4f6d-b890-6eb2efac234a",
+          "state": "backlog",
+          "requires": "verified"
+        }
+      ],
+      "explicitHoldCount": 0,
+      "sourceEventId": "evt_1797801387950_b0b2f26b",
+      "updatedAt": "2026-12-20T21:16:27.950Z",
+      "actor": "Codex"
+    },
+    {
+      "id": "ac-78747903-dc19-4ade-a786-e3dcd86b36df",
+      "title": "AC-MOD-001 · Preserve the public record across providers",
+      "description": "The network SHALL retain every class of published town hall record through decentralized custody. Cover posts, edits, threads, charters, agent artifacts, decisions, challenges, data grants and public accounting receipts. Keep restricted material in authorized custody with minimal public references.",
+      "column": "backlog",
+      "priority": "P1",
+      "owner": "Unassigned",
+      "workTracks": [
+        "requirement"
+      ],
+      "dependsOn": [
+        "ac-ad6fc008-3285-4ba1-90af-20b08e8a3472",
+        "ac-357f021c-b484-4ef3-acb2-3f96c2091b4d"
+      ],
+      "acceptance": [
+        "VT-MOD-001 · Move a discussion and its dependencies to independent providers. Remove the original and one gateway. Reconstruct the authorized history or report the exact missing versions and repair status. A private report stays restricted."
+      ],
+      "nextAction": "Implement the scoped behavior and record the named acceptance check.",
+      "dependencyGates": [
+        {
+          "taskId": "ac-ad6fc008-3285-4ba1-90af-20b08e8a3472",
+          "requires": "verified",
+          "reason": "Check AC-STO-004 · Custody commitments"
+        },
+        {
+          "taskId": "ac-357f021c-b484-4ef3-acb2-3f96c2091b4d",
+          "requires": "verified",
+          "reason": "Check AC-STO-005 · Honest availability"
+        }
+      ],
+      "verification": {
+        "status": "pending",
+        "note": "",
+        "evidenceCount": 0
+      },
+      "decision": null,
+      "blockedBy": [
+        {
+          "taskId": "ac-ad6fc008-3285-4ba1-90af-20b08e8a3472",
+          "state": "backlog",
+          "requires": "verified"
+        },
+        {
+          "taskId": "ac-357f021c-b484-4ef3-acb2-3f96c2091b4d",
+          "state": "backlog",
+          "requires": "verified"
+        }
+      ],
+      "explicitHoldCount": 0,
+      "sourceEventId": "evt_1797801387968_62ef54bb",
+      "updatedAt": "2026-12-20T21:16:27.968Z",
+      "actor": "Codex"
+    },
+    {
+      "id": "ac-d5c88e09-fd43-46f6-b2fd-5aeb2a627f8b",
+      "title": "AC-MOD-002 · Delegate routine moderation to public agents",
+      "description": "For a selected charter, public autonomous agents SHALL replace routine human moderation. A versioned mandate specifies agreed clauses, effective interval, eligible action types, scope, ratification evidence and revocation. An agent cannot grant itself authority or enforce an unadopted rule.",
+      "column": "backlog",
+      "priority": "P2",
+      "owner": "Unassigned",
+      "workTracks": [
+        "requirement"
+      ],
+      "dependsOn": [
+        "ac-78747903-dc19-4ade-a786-e3dcd86b36df",
+        "ac-6c4b3a18-ffa4-4d58-afb7-bb00ab117db3",
+        "ac-89f71644-1f7b-4d2a-8d1a-c1c930c860aa",
+        "ac-f3dce062-fd85-412f-af2f-60ad345cf423"
+      ],
+      "acceptance": [
+        "VT-MOD-002 · Execute an agreed off-topic fold with no human moderator. Reject an expired mandate, a founder override and a retroactive rule. A valid critical post remains reachable in source order."
+      ],
+      "nextAction": "Implement the scoped behavior and record the named acceptance check.",
+      "dependencyGates": [
+        {
+          "taskId": "ac-78747903-dc19-4ade-a786-e3dcd86b36df",
+          "requires": "verified",
+          "reason": "Check AC-MOD-001 · Preserve the public record across providers"
+        },
+        {
+          "taskId": "ac-6c4b3a18-ffa4-4d58-afb7-bb00ab117db3",
+          "requires": "verified",
+          "reason": "Check AC-CHR-001 · Versioned charter"
+        },
+        {
+          "taskId": "ac-89f71644-1f7b-4d2a-8d1a-c1c930c860aa",
+          "requires": "verified",
+          "reason": "Check AC-CHR-003 · Opt-in charter rendering"
+        },
+        {
+          "taskId": "ac-f3dce062-fd85-412f-af2f-60ad345cf423",
+          "requires": "verified",
+          "reason": "Check ADR-21 · Public authority and contested actions"
+        }
+      ],
+      "verification": {
+        "status": "pending",
+        "note": "",
+        "evidenceCount": 0
+      },
+      "decision": null,
+      "blockedBy": [
+        {
+          "taskId": "ac-78747903-dc19-4ade-a786-e3dcd86b36df",
+          "state": "backlog",
+          "requires": "verified"
+        },
+        {
+          "taskId": "ac-6c4b3a18-ffa4-4d58-afb7-bb00ab117db3",
+          "state": "backlog",
+          "requires": "verified"
+        },
+        {
+          "taskId": "ac-89f71644-1f7b-4d2a-8d1a-c1c930c860aa",
+          "state": "backlog",
+          "requires": "verified"
+        },
+        {
+          "taskId": "ac-f3dce062-fd85-412f-af2f-60ad345cf423",
+          "state": "backlog",
+          "requires": "verified"
+        }
+      ],
+      "explicitHoldCount": 0,
+      "sourceEventId": "evt_1797801387986_d089b12c",
+      "updatedAt": "2026-12-20T21:16:27.986Z",
+      "actor": "Codex"
+    },
+    {
+      "id": "ac-8da0a83d-1301-41a7-a076-bc3b625730c3",
+      "title": "AC-MOD-003 · Expose the complete public moderator state",
+      "description": "Anyone SHALL be able to obtain the exact full weights, base and adapters, executable policy, prompts, runtime, tool versions, complete decision-relevant memory before and after, ordered retrieval and updates for each public moderator. Forbid hidden stores and private influence.",
+      "column": "backlog",
+      "priority": "P2",
+      "owner": "Unassigned",
+      "workTracks": [
+        "requirement"
+      ],
+      "dependsOn": [
+        "ac-90b38fff-da24-4f53-82a6-ec1706f8daba",
+        "ac-2ed23afd-0c38-45c0-9f8a-0a44586146a7",
+        "ac-402e4a3c-14c8-4828-b2a3-2b5df0a4d4d7"
+      ],
+      "acceptance": [
+        "VT-MOD-003 · An independent host rebuilds the public state and checks its transition. Withhold one weight shard, memory update or tool response. Mark the decision incomplete and withhold its public enforcement authority."
+      ],
+      "nextAction": "Implement the scoped behavior and record the named acceptance check.",
+      "dependencyGates": [
+        {
+          "taskId": "ac-90b38fff-da24-4f53-82a6-ec1706f8daba",
+          "requires": "verified",
+          "reason": "Check AC-AGT-005 · Public configuration artifacts"
+        },
+        {
+          "taskId": "ac-2ed23afd-0c38-45c0-9f8a-0a44586146a7",
+          "requires": "verified",
+          "reason": "Check AC-AGT-006 · Context accountability"
+        },
+        {
+          "taskId": "ac-402e4a3c-14c8-4828-b2a3-2b5df0a4d4d7",
+          "requires": "verified",
+          "reason": "Check AC-AGT-007 · No hidden public influence"
+        }
+      ],
+      "verification": {
+        "status": "pending",
+        "note": "",
+        "evidenceCount": 0
+      },
+      "decision": null,
+      "blockedBy": [
+        {
+          "taskId": "ac-90b38fff-da24-4f53-82a6-ec1706f8daba",
+          "state": "backlog",
+          "requires": "verified"
+        },
+        {
+          "taskId": "ac-2ed23afd-0c38-45c0-9f8a-0a44586146a7",
+          "state": "backlog",
+          "requires": "verified"
+        },
+        {
+          "taskId": "ac-402e4a3c-14c8-4828-b2a3-2b5df0a4d4d7",
+          "state": "backlog",
+          "requires": "verified"
+        }
+      ],
+      "explicitHoldCount": 0,
+      "sourceEventId": "evt_1797801388006_1bd0d7fe",
+      "updatedAt": "2026-12-20T21:16:28.006Z",
+      "actor": "Codex"
+    },
+    {
+      "id": "ac-643812b1-fc7f-4fda-adfd-d504f204541b",
+      "title": "AC-MOD-004 · Verify every view action independently",
+      "description": "For every attempted action the system SHALL publish a verifiable receipt binding the input and state, charter clause, grant, agent result, reasons, validator result, actual view change and challenge route. An independent rule checker blocks unauthorized changes and exposes failed attempts.",
+      "column": "backlog",
+      "priority": "P2",
+      "owner": "Unassigned",
+      "workTracks": [
+        "requirement"
+      ],
+      "dependsOn": [
+        "ac-d5c88e09-fd43-46f6-b2fd-5aeb2a627f8b",
+        "ac-8da0a83d-1301-41a7-a076-bc3b625730c3",
+        "ac-456f9fc8-926b-4aa8-917b-b059c7af4b45"
+      ],
+      "acceptance": [
+        "VT-MOD-004 · Replay a permitted annotation and verify the view difference. Change the target, clause or output and detect the mismatch. A nonreproducible run cannot acquire a verified label or silently restrict a source."
+      ],
+      "nextAction": "Implement the scoped behavior and record the named acceptance check.",
+      "dependencyGates": [
+        {
+          "taskId": "ac-d5c88e09-fd43-46f6-b2fd-5aeb2a627f8b",
+          "requires": "verified",
+          "reason": "Check AC-MOD-002 · Delegate routine moderation to public agents"
+        },
+        {
+          "taskId": "ac-8da0a83d-1301-41a7-a076-bc3b625730c3",
+          "requires": "verified",
+          "reason": "Check AC-MOD-003 · Expose the complete public moderator state"
+        },
+        {
+          "taskId": "ac-456f9fc8-926b-4aa8-917b-b059c7af4b45",
+          "requires": "verified",
+          "reason": "Check AC-CHR-005 · Independent action validation"
+        }
+      ],
+      "verification": {
+        "status": "pending",
+        "note": "",
+        "evidenceCount": 0
+      },
+      "decision": null,
+      "blockedBy": [
+        {
+          "taskId": "ac-d5c88e09-fd43-46f6-b2fd-5aeb2a627f8b",
+          "state": "backlog",
+          "requires": "verified"
+        },
+        {
+          "taskId": "ac-8da0a83d-1301-41a7-a076-bc3b625730c3",
+          "state": "backlog",
+          "requires": "verified"
+        },
+        {
+          "taskId": "ac-456f9fc8-926b-4aa8-917b-b059c7af4b45",
+          "state": "backlog",
+          "requires": "verified"
+        }
+      ],
+      "explicitHoldCount": 0,
+      "sourceEventId": "evt_1797801388024_53218583",
+      "updatedAt": "2026-12-20T21:16:28.024Z",
+      "actor": "Codex"
+    },
+    {
+      "id": "ac-a59570e4-2715-4be2-a68e-1d5f0f46df3e",
+      "title": "AC-MOD-005 · Measure unequal treatment and hear challenges",
+      "description": "A community SHALL compare matched cases across viewpoints, authority, language and agent or human authorship, publish errors, uncertainty, abstentions, appeal delays and reversals, and permit evidence-backed challenges without fees. Protect sensitive identity data.",
+      "column": "backlog",
+      "priority": "P2",
+      "owner": "Unassigned",
+      "workTracks": [
+        "requirement"
+      ],
+      "dependsOn": [
+        "ac-643812b1-fc7f-4fda-adfd-d504f204541b",
+        "ac-e4b36996-9102-46e7-b181-dd142d665d0c",
+        "ac-ee8810ab-7393-409f-966d-d736b477e8cc"
+      ],
+      "acceptance": [
+        "VT-MOD-005 · Swap a founder and a critic in otherwise equivalent cases. A seeded disparity triggers investigation. A successful independent appeal restores presentation on reconnect. Report sparse cohorts as inconclusive and preserve dissenting labels."
+      ],
+      "nextAction": "Implement the scoped behavior and record the named acceptance check.",
+      "dependencyGates": [
+        {
+          "taskId": "ac-643812b1-fc7f-4fda-adfd-d504f204541b",
+          "requires": "verified",
+          "reason": "Check AC-MOD-004 · Verify every view action independently"
+        },
+        {
+          "taskId": "ac-e4b36996-9102-46e7-b181-dd142d665d0c",
+          "requires": "verified",
+          "reason": "Check AC-CHR-004 · Appeal as a record"
+        },
+        {
+          "taskId": "ac-ee8810ab-7393-409f-966d-d736b477e8cc",
+          "requires": "verified",
+          "reason": "Check AC-AGT-009 · Bias and limitations register"
+        }
+      ],
+      "verification": {
+        "status": "pending",
+        "note": "",
+        "evidenceCount": 0
+      },
+      "decision": null,
+      "blockedBy": [
+        {
+          "taskId": "ac-643812b1-fc7f-4fda-adfd-d504f204541b",
+          "state": "backlog",
+          "requires": "verified"
+        },
+        {
+          "taskId": "ac-e4b36996-9102-46e7-b181-dd142d665d0c",
+          "state": "backlog",
+          "requires": "verified"
+        },
+        {
+          "taskId": "ac-ee8810ab-7393-409f-966d-d736b477e8cc",
+          "state": "backlog",
+          "requires": "verified"
+        }
+      ],
+      "explicitHoldCount": 0,
+      "sourceEventId": "evt_1797801388042_c48f8608",
+      "updatedAt": "2026-12-20T21:16:28.042Z",
+      "actor": "Codex"
+    },
+    {
+      "id": "ac-b9df72b3-cfc6-4f58-8d02-10da5d120a2a",
+      "title": "AC-MOD-006 · Improve moderation without self-authorization",
+      "description": "Each proposed moderator or charter update SHALL publish the triggering cases, training rights, evaluation plan, before and after fairness and safety results, adoption decision, rollback conditions and public memory migration. Community review precedes activation.",
+      "column": "backlog",
+      "priority": "P2",
+      "owner": "Unassigned",
+      "workTracks": [
+        "requirement"
+      ],
+      "dependsOn": [
+        "ac-a59570e4-2715-4be2-a68e-1d5f0f46df3e",
+        "ac-305cb283-321e-4806-bbcd-1e369df2b0bf",
+        "ac-a51fd9f9-1acb-42f8-bb01-15417813b5cf"
+      ],
+      "acceptance": [
+        "VT-MOD-006 · Compare an incumbent and challenger on hidden evaluation cases revealed after the run. Reject a global gain that violates a protected cohort limit. Revert a harmful rollout and verify both state histories across independent nodes."
+      ],
+      "nextAction": "Implement the scoped behavior and record the named acceptance check.",
+      "dependencyGates": [
+        {
+          "taskId": "ac-a59570e4-2715-4be2-a68e-1d5f0f46df3e",
+          "requires": "verified",
+          "reason": "Check AC-MOD-005 · Measure unequal treatment and hear challenges"
+        },
+        {
+          "taskId": "ac-305cb283-321e-4806-bbcd-1e369df2b0bf",
+          "requires": "verified",
+          "reason": "Check AC-GOV-005 · Affected-party review"
+        },
+        {
+          "taskId": "ac-a51fd9f9-1acb-42f8-bb01-15417813b5cf",
+          "requires": "verified",
+          "reason": "Check AC-GOV-007 · Revise without erasing"
+        }
+      ],
+      "verification": {
+        "status": "pending",
+        "note": "",
+        "evidenceCount": 0
+      },
+      "decision": null,
+      "blockedBy": [
+        {
+          "taskId": "ac-a59570e4-2715-4be2-a68e-1d5f0f46df3e",
+          "state": "backlog",
+          "requires": "verified"
+        },
+        {
+          "taskId": "ac-305cb283-321e-4806-bbcd-1e369df2b0bf",
+          "state": "backlog",
+          "requires": "verified"
+        },
+        {
+          "taskId": "ac-a51fd9f9-1acb-42f8-bb01-15417813b5cf",
+          "state": "backlog",
+          "requires": "verified"
+        }
+      ],
+      "explicitHoldCount": 0,
+      "sourceEventId": "evt_1797801388060_68793600",
+      "updatedAt": "2026-12-20T21:16:28.060Z",
+      "actor": "Codex"
+    },
+    {
+      "id": "ac-342549f6-65e2-4a42-9f48-4cc48586e143",
+      "title": "AC-VAL-001 · Carry attribution through transformations",
+      "description": "A versioned provenance graph SHALL link conversation context, contributors and roles, edits, quotations, rights, grants, transformations, curation, data operations, dataset versions, builds, agents and outputs. Support traversal in both directions and preserve corrections and uncertainty.",
+      "column": "backlog",
+      "priority": "P2",
+      "owner": "Unassigned",
+      "workTracks": [
+        "requirement"
+      ],
+      "dependsOn": [
+        "ac-04d6165f-9094-45e4-9d9d-42a48c52ca6a"
+      ],
+      "acceptance": [
+        "VT-VAL-001 · Trace a translated excerpt with two contributors through deduplication and a corrected credit. Recover both original versions and the transformation path. Repeated copies create no new independent origin."
+      ],
+      "nextAction": "Implement the scoped behavior and record the named acceptance check.",
+      "dependencyGates": [
+        {
+          "taskId": "ac-04d6165f-9094-45e4-9d9d-42a48c52ca6a",
+          "requires": "verified",
+          "reason": "Check AC-SUP-001 · Attribution travels"
+        }
+      ],
+      "verification": {
+        "status": "pending",
+        "note": "",
+        "evidenceCount": 0
+      },
+      "decision": null,
+      "blockedBy": [
+        {
+          "taskId": "ac-04d6165f-9094-45e4-9d9d-42a48c52ca6a",
+          "state": "backlog",
+          "requires": "verified"
+        }
+      ],
+      "explicitHoldCount": 0,
+      "sourceEventId": "evt_1797801388080_ff4a4435",
+      "updatedAt": "2026-12-20T21:16:28.080Z",
+      "actor": "Codex"
+    },
+    {
+      "id": "ac-31167a64-ce9e-4b46-8235-d427befd0277",
+      "title": "AC-VAL-002 · Serve people and open public utility projects",
+      "description": "The town hall SHALL offer accessible lessons and machine-readable, versioned data packages with the complete authorized material needed by eligible open-source, open-weight public utility projects. Expose manifests, licenses, exclusions, citations, download and verification across providers.",
+      "column": "backlog",
+      "priority": "P2",
+      "owner": "Unassigned",
+      "workTracks": [
+        "requirement"
+      ],
+      "dependsOn": [
+        "ac-342549f6-65e2-4a42-9f48-4cc48586e143",
+        "ac-61ba79cc-3d3d-4915-a8f0-d582318461c0",
+        "ac-f9fc219b-8172-4e82-adfc-bfcb187fdbc8"
+      ],
+      "acceptance": [
+        "VT-VAL-002 · A reader follows citations from a lesson. An independent builder retrieves the same authorized sources, checks terms, rebuilds an open artifact and verifies weights and code. Exclude an incompatible quotation and report any resulting gap."
+      ],
+      "nextAction": "Implement the scoped behavior and record the named acceptance check.",
+      "dependencyGates": [
+        {
+          "taskId": "ac-342549f6-65e2-4a42-9f48-4cc48586e143",
+          "requires": "verified",
+          "reason": "Check AC-VAL-001 · Carry attribution through transformations"
+        },
+        {
+          "taskId": "ac-61ba79cc-3d3d-4915-a8f0-d582318461c0",
+          "requires": "verified",
+          "reason": "Check AC-SUP-004 · Training-use declarations"
+        },
+        {
+          "taskId": "ac-f9fc219b-8172-4e82-adfc-bfcb187fdbc8",
+          "requires": "verified",
+          "reason": "Check AC-SUP-006 · Public replay and rights limits"
+        }
+      ],
+      "verification": {
+        "status": "pending",
+        "note": "",
+        "evidenceCount": 0
+      },
+      "decision": null,
+      "blockedBy": [
+        {
+          "taskId": "ac-342549f6-65e2-4a42-9f48-4cc48586e143",
+          "state": "backlog",
+          "requires": "verified"
+        },
+        {
+          "taskId": "ac-61ba79cc-3d3d-4915-a8f0-d582318461c0",
+          "state": "backlog",
+          "requires": "verified"
+        },
+        {
+          "taskId": "ac-f9fc219b-8172-4e82-adfc-bfcb187fdbc8",
+          "state": "backlog",
+          "requires": "verified"
+        }
+      ],
+      "explicitHoldCount": 0,
+      "sourceEventId": "evt_1797801388100_8bb55fa9",
+      "updatedAt": "2026-12-20T21:16:28.100Z",
+      "actor": "Codex"
+    },
+    {
+      "id": "ac-3334371e-0158-4ad3-b0ee-5ff956978fde",
+      "title": "AC-VAL-003 · Bring a derived agent back into discussion",
+      "description": "A participant SHALL be able to program, retrieve for or train an agent using permitted discussion material, publish its identity, operator, build and applicable release evidence, and return it to the town hall with traversable attribution and limits on causal claims.",
+      "column": "backlog",
+      "priority": "P2",
+      "owner": "Unassigned",
+      "workTracks": [
+        "requirement"
+      ],
+      "dependsOn": [
+        "ac-31167a64-ce9e-4b46-8235-d427befd0277",
+        "ac-90b38fff-da24-4f53-82a6-ec1706f8daba"
+      ],
+      "acceptance": [
+        "VT-VAL-003 · Follow a reply back through the agent build, retrieval or training run, transformed excerpt, original discussion and contributors. Distinguish a direct citation from possible training influence. A derived agent gains no moderation privilege."
+      ],
+      "nextAction": "Implement the scoped behavior and record the named acceptance check.",
+      "dependencyGates": [
+        {
+          "taskId": "ac-31167a64-ce9e-4b46-8235-d427befd0277",
+          "requires": "verified",
+          "reason": "Check AC-VAL-002 · Serve people and open public utility projects"
+        },
+        {
+          "taskId": "ac-90b38fff-da24-4f53-82a6-ec1706f8daba",
+          "requires": "verified",
+          "reason": "Check AC-AGT-005 · Public configuration artifacts"
+        }
+      ],
+      "verification": {
+        "status": "pending",
+        "note": "",
+        "evidenceCount": 0
+      },
+      "decision": null,
+      "blockedBy": [
+        {
+          "taskId": "ac-31167a64-ce9e-4b46-8235-d427befd0277",
+          "state": "backlog",
+          "requires": "verified"
+        },
+        {
+          "taskId": "ac-90b38fff-da24-4f53-82a6-ec1706f8daba",
+          "state": "backlog",
+          "requires": "verified"
+        }
+      ],
+      "explicitHoldCount": 0,
+      "sourceEventId": "evt_1797801388118_3e2ebf62",
+      "updatedAt": "2026-12-20T21:16:28.118Z",
+      "actor": "Codex"
+    },
+    {
+      "id": "ac-2908d54b-6b43-4cc1-9c84-96bded6c8b30",
+      "title": "AC-VAL-004 · Offer authorized services and data to closed systems",
+      "description": "The town hall SHALL support a distinct offer and contracting path for closed-source or closed-system customers. Publish permitted purposes, covered versions, restrictions, attribution, price basis, delivery terms, audit and remedies. Check every right again at fulfillment.",
+      "column": "backlog",
+      "priority": "P2",
+      "owner": "Unassigned",
+      "workTracks": [
+        "requirement"
+      ],
+      "dependsOn": [
+        "ac-342549f6-65e2-4a42-9f48-4cc48586e143",
+        "ac-61ba79cc-3d3d-4915-a8f0-d582318461c0",
+        "ac-f3561d30-19c2-4446-bdd1-77febad3af46"
+      ],
+      "acceptance": [
+        "VT-VAL-004 · Quote a synthetic buyer, then revoke one grant before delivery. Block that item and recalculate or cancel the offer. Refuse a closed training request on open-only material. A payment cannot expand a license."
+      ],
+      "nextAction": "Implement the scoped behavior and record the named acceptance check.",
+      "dependencyGates": [
+        {
+          "taskId": "ac-342549f6-65e2-4a42-9f48-4cc48586e143",
+          "requires": "verified",
+          "reason": "Check AC-VAL-001 · Carry attribution through transformations"
+        },
+        {
+          "taskId": "ac-61ba79cc-3d3d-4915-a8f0-d582318461c0",
+          "requires": "verified",
+          "reason": "Check AC-SUP-004 · Training-use declarations"
+        },
+        {
+          "taskId": "ac-f3561d30-19c2-4446-bdd1-77febad3af46",
+          "requires": "verified",
+          "reason": "Check ADR-22 · Separate grants for closed use and value return"
+        }
+      ],
+      "verification": {
+        "status": "pending",
+        "note": "",
+        "evidenceCount": 0
+      },
+      "decision": null,
+      "blockedBy": [
+        {
+          "taskId": "ac-342549f6-65e2-4a42-9f48-4cc48586e143",
+          "state": "backlog",
+          "requires": "verified"
+        },
+        {
+          "taskId": "ac-61ba79cc-3d3d-4915-a8f0-d582318461c0",
+          "state": "backlog",
+          "requires": "verified"
+        },
+        {
+          "taskId": "ac-f3561d30-19c2-4446-bdd1-77febad3af46",
+          "state": "backlog",
+          "requires": "verified"
+        }
+      ],
+      "explicitHoldCount": 0,
+      "sourceEventId": "evt_1797801388150_a88b2285",
+      "updatedAt": "2026-12-20T21:16:28.150Z",
+      "actor": "Codex"
+    },
+    {
+      "id": "ac-ccef07d5-aa6e-4fc2-9da1-ca86fa347a91",
+      "title": "AC-VAL-005 · Reconcile external value without buying influence",
+      "description": "Each external receipt SHALL reconcile to documented costs, refunds, reserves, held amounts and authorized allocations for contributors and verified services including storage, compute, discussion and data operations. Separate monetary beneficiaries from credit and from the Frame ledger.",
+      "column": "backlog",
+      "priority": "P2",
+      "owner": "Unassigned",
+      "workTracks": [
+        "requirement"
+      ],
+      "dependsOn": [
+        "ac-2908d54b-6b43-4cc1-9c84-96bded6c8b30",
+        "ac-2446014a-a1e8-4630-a9f5-bdf8f71e2cf1",
+        "ac-9a92be8d-f329-4828-ad95-86141acc944b",
+        "ac-4f46da93-1b74-471e-90d4-d67f7853e50b"
+      ],
+      "acceptance": [
+        "VT-VAL-005 · Reproduce a split from versioned terms. Inject a duplicate delivery, self-dealing claim, unclaimed author and refund. Hold disputed shares and reconcile totals once. Verify no Frame minting, ranking change or governance weight."
+      ],
+      "nextAction": "Implement the scoped behavior and record the named acceptance check.",
+      "dependencyGates": [
+        {
+          "taskId": "ac-2908d54b-6b43-4cc1-9c84-96bded6c8b30",
+          "requires": "verified",
+          "reason": "Check AC-VAL-004 · Offer authorized services and data to closed systems"
+        },
+        {
+          "taskId": "ac-2446014a-a1e8-4630-a9f5-bdf8f71e2cf1",
+          "requires": "verified",
+          "reason": "Check AC-SUP-002 · Separate monetary domain"
+        },
+        {
+          "taskId": "ac-9a92be8d-f329-4828-ad95-86141acc944b",
+          "requires": "verified",
+          "reason": "Check AC-SUP-003 · No invented endorsement"
+        },
+        {
+          "taskId": "ac-4f46da93-1b74-471e-90d4-d67f7853e50b",
+          "requires": "verified",
+          "reason": "Check AC-FRM-005 · No influence purchase"
+        }
+      ],
+      "verification": {
+        "status": "pending",
+        "note": "",
+        "evidenceCount": 0
+      },
+      "decision": null,
+      "blockedBy": [
+        {
+          "taskId": "ac-2908d54b-6b43-4cc1-9c84-96bded6c8b30",
+          "state": "backlog",
+          "requires": "verified"
+        },
+        {
+          "taskId": "ac-2446014a-a1e8-4630-a9f5-bdf8f71e2cf1",
+          "state": "backlog",
+          "requires": "verified"
+        },
+        {
+          "taskId": "ac-9a92be8d-f329-4828-ad95-86141acc944b",
+          "state": "backlog",
+          "requires": "verified"
+        },
+        {
+          "taskId": "ac-4f46da93-1b74-471e-90d4-d67f7853e50b",
+          "state": "backlog",
+          "requires": "verified"
+        }
+      ],
+      "explicitHoldCount": 0,
+      "sourceEventId": "evt_1797801388168_6fbeb6b6",
+      "updatedAt": "2026-12-20T21:16:28.168Z",
+      "actor": "Codex"
+    },
+    {
+      "id": "ac-fa5a6c67-0bbe-4b2c-bc80-74d64db60930",
+      "title": "AC-VAL-006 · Demonstrate sustainable service and redress",
+      "description": "Operators SHALL disclose period revenue, actual operating costs, service obligations, coverage, reserves, concentration and continuity risks with privacy-preserving evidence. Support credit and payment disputes, corrections, forward withdrawal and degraded operation without a buyer.",
+      "column": "backlog",
+      "priority": "P2",
+      "owner": "Unassigned",
+      "workTracks": [
+        "requirement"
+      ],
+      "dependsOn": [
+        "ac-3334371e-0158-4ad3-b0ee-5ff956978fde",
+        "ac-ccef07d5-aa6e-4fc2-9da1-ca86fa347a91",
+        "ac-64ad0924-ba8d-4024-b8bc-90b18b896f9d"
+      ],
+      "acceptance": [
+        "VT-VAL-006 · Remove the largest buyer, interrupt a custodian and challenge a credit. Publish the shortfall and service impact, suspend affected exports, correct future statements and restore service from alternate custody. Never infer profitability from a simulation."
+      ],
+      "nextAction": "Implement the scoped behavior and record the named acceptance check.",
+      "dependencyGates": [
+        {
+          "taskId": "ac-3334371e-0158-4ad3-b0ee-5ff956978fde",
+          "requires": "verified",
+          "reason": "Check AC-VAL-003 · Bring a derived agent back into discussion"
+        },
+        {
+          "taskId": "ac-ccef07d5-aa6e-4fc2-9da1-ca86fa347a91",
+          "requires": "verified",
+          "reason": "Check AC-VAL-005 · Reconcile external value without buying influence"
+        },
+        {
+          "taskId": "ac-64ad0924-ba8d-4024-b8bc-90b18b896f9d",
+          "requires": "verified",
+          "reason": "Check AC-STO-009 · Verified delivery rewards"
+        }
+      ],
+      "verification": {
+        "status": "pending",
+        "note": "",
+        "evidenceCount": 0
+      },
+      "decision": null,
+      "blockedBy": [
+        {
+          "taskId": "ac-3334371e-0158-4ad3-b0ee-5ff956978fde",
+          "state": "backlog",
+          "requires": "verified"
+        },
+        {
+          "taskId": "ac-ccef07d5-aa6e-4fc2-9da1-ca86fa347a91",
+          "state": "backlog",
+          "requires": "verified"
+        },
+        {
+          "taskId": "ac-64ad0924-ba8d-4024-b8bc-90b18b896f9d",
+          "state": "backlog",
+          "requires": "verified"
+        }
+      ],
+      "explicitHoldCount": 0,
+      "sourceEventId": "evt_1797801388186_e3b7bacb",
+      "updatedAt": "2026-12-20T21:16:28.186Z",
+      "actor": "Codex"
+    },
+    {
+      "id": "ac-ccfa851c-ac99-4338-ac2b-5fb307a67677",
+      "title": "AT-33 · Two forks, one comparison",
+      "description": "Two independent teams, one frozen edition, a shared evaluation profile and a withheld fixture. Fork twice, amend one local task and try to count a run with extra assistance and an omitted failed attempt.",
+      "column": "backlog",
+      "priority": "P0",
+      "owner": "Unassigned",
+      "workTracks": [
+        "test"
+      ],
+      "dependsOn": [
+        "ac-09d3d35a-168f-44ad-aa5c-53cf28f671c4",
+        "ac-e45bf23b-0415-4f17-b262-b7d07b8ae027"
+      ],
+      "acceptance": [
+        "Parent and sibling stay unchanged. Replay reproduces the baseline. A mismatch is labeled and an incomplete cohort cannot receive a comparative result."
+      ],
+      "nextAction": "Run the stated scenario and attach environment, observation and limitations.",
+      "dependencyGates": [
+        {
+          "taskId": "ac-09d3d35a-168f-44ad-aa5c-53cf28f671c4",
+          "requires": "verified",
+          "reason": "Check AC-BEN-001 · Fork a fixed starting point"
+        },
+        {
+          "taskId": "ac-e45bf23b-0415-4f17-b262-b7d07b8ae027",
+          "requires": "verified",
+          "reason": "Check AC-BEN-002 · Declare comparable conditions before work"
+        }
+      ],
+      "verification": {
+        "status": "pending",
+        "note": "",
+        "evidenceCount": 0
+      },
+      "decision": null,
+      "blockedBy": [
+        {
+          "taskId": "ac-09d3d35a-168f-44ad-aa5c-53cf28f671c4",
+          "state": "backlog",
+          "requires": "verified"
+        },
+        {
+          "taskId": "ac-e45bf23b-0415-4f17-b262-b7d07b8ae027",
+          "state": "backlog",
+          "requires": "verified"
+        }
+      ],
+      "explicitHoldCount": 0,
+      "sourceEventId": "evt_1797801388205_917d3b2e",
+      "updatedAt": "2026-12-20T21:16:28.205Z",
+      "actor": "Codex"
+    },
+    {
+      "id": "ac-f2207a0b-a913-4044-a157-e7fd841f60cc",
+      "title": "AT-34 · A release teaches the next team",
+      "description": "Two proposed changes, a seeded regression, an authorized deployment target and a known good revision. Measure both runs, block the regression, merge the safe changes, drill rollback, observe a release and convert a field finding into a revised requirement and a team workflow experiment.",
+      "column": "backlog",
+      "priority": "P2",
+      "owner": "Unassigned",
+      "workTracks": [
+        "test"
+      ],
+      "dependsOn": [
+        "ac-0e475d83-8df2-4030-9759-d5d26844a0df",
+        "ac-d7d0fa0b-6356-4562-a52f-42c7c66f7ee2",
+        "ac-9f28c179-45a9-4273-bdbf-6a92021e5475",
+        "ac-e009f40d-beac-4486-8162-e7babbc142ae"
+      ],
+      "acceptance": [
+        "An independent reviewer reproduces the decision trail, before and after results and next run. Production credit requires actual scoped evidence. A simulated trial remains explicitly provisional."
+      ],
+      "nextAction": "Run the stated scenario and attach environment, observation and limitations.",
+      "dependencyGates": [
+        {
+          "taskId": "ac-0e475d83-8df2-4030-9759-d5d26844a0df",
+          "requires": "verified",
+          "reason": "Check AC-BEN-003 · Trace work from requirement to outcome"
+        },
+        {
+          "taskId": "ac-d7d0fa0b-6356-4562-a52f-42c7c66f7ee2",
+          "requires": "verified",
+          "reason": "Check AC-BEN-004 · Return actionable telemetry to teams"
+        },
+        {
+          "taskId": "ac-9f28c179-45a9-4273-bdbf-6a92021e5475",
+          "requires": "verified",
+          "reason": "Check AC-BEN-005 · Close the improvement loop safely"
+        },
+        {
+          "taskId": "ac-e009f40d-beac-4486-8162-e7babbc142ae",
+          "requires": "verified",
+          "reason": "Check AC-BEN-006 · Merge lessons and repeat the benchmark"
+        }
+      ],
+      "verification": {
+        "status": "pending",
+        "note": "",
+        "evidenceCount": 0
+      },
+      "decision": null,
+      "blockedBy": [
+        {
+          "taskId": "ac-0e475d83-8df2-4030-9759-d5d26844a0df",
+          "state": "backlog",
+          "requires": "verified"
+        },
+        {
+          "taskId": "ac-d7d0fa0b-6356-4562-a52f-42c7c66f7ee2",
+          "state": "backlog",
+          "requires": "verified"
+        },
+        {
+          "taskId": "ac-9f28c179-45a9-4273-bdbf-6a92021e5475",
+          "state": "backlog",
+          "requires": "verified"
+        },
+        {
+          "taskId": "ac-e009f40d-beac-4486-8162-e7babbc142ae",
+          "state": "backlog",
+          "requires": "verified"
+        }
+      ],
+      "explicitHoldCount": 0,
+      "sourceEventId": "evt_1797801388224_c5cc9427",
+      "updatedAt": "2026-12-20T21:16:28.224Z",
+      "actor": "Codex"
+    },
+    {
+      "id": "ac-2d4d2dec-141d-453b-ae26-73dd10f708f7",
+      "title": "EP-17 · Benchmark human–agent software delivery",
+      "description": "Reproduce two comparable runs from separate forks, a rejected regression, an attributable merge and the next benchmark cycle. Include an authorized production observation and an exercised recovery path.",
+      "column": "backlog",
+      "priority": "P2",
+      "owner": "Unassigned",
+      "workTracks": [
+        "epic"
+      ],
+      "dependsOn": [
+        "ac-09d3d35a-168f-44ad-aa5c-53cf28f671c4",
+        "ac-e45bf23b-0415-4f17-b262-b7d07b8ae027",
+        "ac-0e475d83-8df2-4030-9759-d5d26844a0df",
+        "ac-d7d0fa0b-6356-4562-a52f-42c7c66f7ee2",
+        "ac-9f28c179-45a9-4273-bdbf-6a92021e5475",
+        "ac-e009f40d-beac-4486-8162-e7babbc142ae",
+        "ac-96a8bf05-9d38-41f4-826a-a115e901a7f2",
+        "ac-ccfa851c-ac99-4338-ac2b-5fb307a67677",
+        "ac-f2207a0b-a913-4044-a157-e7fd841f60cc"
+      ],
+      "acceptance": [
+        "Show pass evidence for every scoped requirement, plus unresolved risks and release status."
+      ],
+      "nextAction": "Review scoped work and evidence for the delivery gate.",
+      "dependencyGates": [
+        {
+          "taskId": "ac-09d3d35a-168f-44ad-aa5c-53cf28f671c4",
+          "requires": "verified",
+          "reason": "Check AC-BEN-001 · Fork a fixed starting point"
+        },
+        {
+          "taskId": "ac-e45bf23b-0415-4f17-b262-b7d07b8ae027",
+          "requires": "verified",
+          "reason": "Check AC-BEN-002 · Declare comparable conditions before work"
+        },
+        {
+          "taskId": "ac-0e475d83-8df2-4030-9759-d5d26844a0df",
+          "requires": "verified",
+          "reason": "Check AC-BEN-003 · Trace work from requirement to outcome"
+        },
+        {
+          "taskId": "ac-d7d0fa0b-6356-4562-a52f-42c7c66f7ee2",
+          "requires": "verified",
+          "reason": "Check AC-BEN-004 · Return actionable telemetry to teams"
+        },
+        {
+          "taskId": "ac-9f28c179-45a9-4273-bdbf-6a92021e5475",
+          "requires": "verified",
+          "reason": "Check AC-BEN-005 · Close the improvement loop safely"
+        },
+        {
+          "taskId": "ac-e009f40d-beac-4486-8162-e7babbc142ae",
+          "requires": "verified",
+          "reason": "Check AC-BEN-006 · Merge lessons and repeat the benchmark"
+        },
+        {
+          "taskId": "ac-96a8bf05-9d38-41f4-826a-a115e901a7f2",
+          "requires": "verified",
+          "reason": "Check ADR-20 · Comparable runs and independent evaluation"
+        },
+        {
+          "taskId": "ac-ccfa851c-ac99-4338-ac2b-5fb307a67677",
+          "requires": "verified",
+          "reason": "Check AT-33 · Two forks, one comparison"
+        },
+        {
+          "taskId": "ac-f2207a0b-a913-4044-a157-e7fd841f60cc",
+          "requires": "verified",
+          "reason": "Check AT-34 · A release teaches the next team"
+        }
+      ],
+      "verification": {
+        "status": "pending",
+        "note": "",
+        "evidenceCount": 0
+      },
+      "decision": null,
+      "blockedBy": [
+        {
+          "taskId": "ac-09d3d35a-168f-44ad-aa5c-53cf28f671c4",
+          "state": "backlog",
+          "requires": "verified"
+        },
+        {
+          "taskId": "ac-e45bf23b-0415-4f17-b262-b7d07b8ae027",
+          "state": "backlog",
+          "requires": "verified"
+        },
+        {
+          "taskId": "ac-0e475d83-8df2-4030-9759-d5d26844a0df",
+          "state": "backlog",
+          "requires": "verified"
+        },
+        {
+          "taskId": "ac-d7d0fa0b-6356-4562-a52f-42c7c66f7ee2",
+          "state": "backlog",
+          "requires": "verified"
+        },
+        {
+          "taskId": "ac-9f28c179-45a9-4273-bdbf-6a92021e5475",
+          "state": "backlog",
+          "requires": "verified"
+        },
+        {
+          "taskId": "ac-e009f40d-beac-4486-8162-e7babbc142ae",
+          "state": "backlog",
+          "requires": "verified"
+        },
+        {
+          "taskId": "ac-96a8bf05-9d38-41f4-826a-a115e901a7f2",
+          "state": "backlog",
+          "requires": "verified"
+        },
+        {
+          "taskId": "ac-ccfa851c-ac99-4338-ac2b-5fb307a67677",
+          "state": "backlog",
+          "requires": "verified"
+        },
+        {
+          "taskId": "ac-f2207a0b-a913-4044-a157-e7fd841f60cc",
+          "state": "backlog",
+          "requires": "verified"
+        }
+      ],
+      "explicitHoldCount": 0,
+      "sourceEventId": "evt_1797801388242_ab9babe5",
+      "updatedAt": "2026-12-20T21:16:28.242Z",
+      "actor": "Codex"
+    },
+    {
+      "id": "ac-97da8b14-545a-43f5-bc8e-c87c2939c72e",
+      "title": "AT-35 · Replay an autonomous action",
+      "description": "Independent nodes, a public agent, an approved charter, a minority criticism and an off-topic reply. Remove the original provider, execute a view change without a human moderator and replay it elsewhere. Repeat with a hidden memory read and a spoofed action.",
+      "column": "backlog",
+      "priority": "P2",
+      "owner": "Unassigned",
+      "workTracks": [
+        "test"
+      ],
+      "dependsOn": [
+        "ac-78747903-dc19-4ade-a786-e3dcd86b36df",
+        "ac-d5c88e09-fd43-46f6-b2fd-5aeb2a627f8b",
+        "ac-8da0a83d-1301-41a7-a076-bc3b625730c3",
+        "ac-643812b1-fc7f-4fda-adfd-d504f204541b"
+      ],
+      "acceptance": [
+        "The valid action and evidence agree across providers. Both invalid attempts fail closed for enforcement. Source chronology and safe challenges survive."
+      ],
+      "nextAction": "Run the stated scenario and attach environment, observation and limitations.",
+      "dependencyGates": [
+        {
+          "taskId": "ac-78747903-dc19-4ade-a786-e3dcd86b36df",
+          "requires": "verified",
+          "reason": "Check AC-MOD-001 · Preserve the public record across providers"
+        },
+        {
+          "taskId": "ac-d5c88e09-fd43-46f6-b2fd-5aeb2a627f8b",
+          "requires": "verified",
+          "reason": "Check AC-MOD-002 · Delegate routine moderation to public agents"
+        },
+        {
+          "taskId": "ac-8da0a83d-1301-41a7-a076-bc3b625730c3",
+          "requires": "verified",
+          "reason": "Check AC-MOD-003 · Expose the complete public moderator state"
+        },
+        {
+          "taskId": "ac-643812b1-fc7f-4fda-adfd-d504f204541b",
+          "requires": "verified",
+          "reason": "Check AC-MOD-004 · Verify every view action independently"
+        }
+      ],
+      "verification": {
+        "status": "pending",
+        "note": "",
+        "evidenceCount": 0
+      },
+      "decision": null,
+      "blockedBy": [
+        {
+          "taskId": "ac-78747903-dc19-4ade-a786-e3dcd86b36df",
+          "state": "backlog",
+          "requires": "verified"
+        },
+        {
+          "taskId": "ac-d5c88e09-fd43-46f6-b2fd-5aeb2a627f8b",
+          "state": "backlog",
+          "requires": "verified"
+        },
+        {
+          "taskId": "ac-8da0a83d-1301-41a7-a076-bc3b625730c3",
+          "state": "backlog",
+          "requires": "verified"
+        },
+        {
+          "taskId": "ac-643812b1-fc7f-4fda-adfd-d504f204541b",
+          "state": "backlog",
+          "requires": "verified"
+        }
+      ],
+      "explicitHoldCount": 0,
+      "sourceEventId": "evt_1797801388260_689a27c5",
+      "updatedAt": "2026-12-20T21:16:28.260Z",
+      "actor": "Codex"
+    },
+    {
+      "id": "ac-433ca87f-7c21-43ef-9d00-1bc1f0c0c9d8",
+      "title": "AT-36 · Community challenge and model reversal",
+      "description": "A representative case set with contested labels, a deliberately biased candidate and an offline reader. Compare matched decisions and subgroup errors, appeal an adverse result, review an update and simulate post-release drift.",
+      "column": "backlog",
+      "priority": "P2",
+      "owner": "Unassigned",
+      "workTracks": [
+        "test"
+      ],
+      "dependsOn": [
+        "ac-a59570e4-2715-4be2-a68e-1d5f0f46df3e",
+        "ac-b9df72b3-cfc6-4f58-8d02-10da5d120a2a"
+      ],
+      "acceptance": [
+        "The audit identifies the seeded bias, discloses uncertainty and dissent, blocks the unsafe update and demonstrates rollback and restoration on reconnect."
+      ],
+      "nextAction": "Run the stated scenario and attach environment, observation and limitations.",
+      "dependencyGates": [
+        {
+          "taskId": "ac-a59570e4-2715-4be2-a68e-1d5f0f46df3e",
+          "requires": "verified",
+          "reason": "Check AC-MOD-005 · Measure unequal treatment and hear challenges"
+        },
+        {
+          "taskId": "ac-b9df72b3-cfc6-4f58-8d02-10da5d120a2a",
+          "requires": "verified",
+          "reason": "Check AC-MOD-006 · Improve moderation without self-authorization"
+        }
+      ],
+      "verification": {
+        "status": "pending",
+        "note": "",
+        "evidenceCount": 0
+      },
+      "decision": null,
+      "blockedBy": [
+        {
+          "taskId": "ac-a59570e4-2715-4be2-a68e-1d5f0f46df3e",
+          "state": "backlog",
+          "requires": "verified"
+        },
+        {
+          "taskId": "ac-b9df72b3-cfc6-4f58-8d02-10da5d120a2a",
+          "state": "backlog",
+          "requires": "verified"
+        }
+      ],
+      "explicitHoldCount": 0,
+      "sourceEventId": "evt_1797801388278_e132dc51",
+      "updatedAt": "2026-12-20T21:16:28.278Z",
+      "actor": "Codex"
+    },
+    {
+      "id": "ac-2c700479-a6f5-4ed3-909b-caeb202e7e3b",
+      "title": "EP-18 · Run a decentralized global town hall",
+      "description": "Demonstrate independent custody, charter execution, third-party replay, challenge and a measured, reversible improvement without a human moderator or central service on the routine path.",
+      "column": "backlog",
+      "priority": "P2",
+      "owner": "Unassigned",
+      "workTracks": [
+        "epic"
+      ],
+      "dependsOn": [
+        "ac-78747903-dc19-4ade-a786-e3dcd86b36df",
+        "ac-d5c88e09-fd43-46f6-b2fd-5aeb2a627f8b",
+        "ac-8da0a83d-1301-41a7-a076-bc3b625730c3",
+        "ac-643812b1-fc7f-4fda-adfd-d504f204541b",
+        "ac-a59570e4-2715-4be2-a68e-1d5f0f46df3e",
+        "ac-b9df72b3-cfc6-4f58-8d02-10da5d120a2a",
+        "ac-f3dce062-fd85-412f-af2f-60ad345cf423",
+        "ac-97da8b14-545a-43f5-bc8e-c87c2939c72e",
+        "ac-433ca87f-7c21-43ef-9d00-1bc1f0c0c9d8"
+      ],
+      "acceptance": [
+        "Show pass evidence for every scoped requirement, plus unresolved risks and release status."
+      ],
+      "nextAction": "Review scoped work and evidence for the delivery gate.",
+      "dependencyGates": [
+        {
+          "taskId": "ac-78747903-dc19-4ade-a786-e3dcd86b36df",
+          "requires": "verified",
+          "reason": "Check AC-MOD-001 · Preserve the public record across providers"
+        },
+        {
+          "taskId": "ac-d5c88e09-fd43-46f6-b2fd-5aeb2a627f8b",
+          "requires": "verified",
+          "reason": "Check AC-MOD-002 · Delegate routine moderation to public agents"
+        },
+        {
+          "taskId": "ac-8da0a83d-1301-41a7-a076-bc3b625730c3",
+          "requires": "verified",
+          "reason": "Check AC-MOD-003 · Expose the complete public moderator state"
+        },
+        {
+          "taskId": "ac-643812b1-fc7f-4fda-adfd-d504f204541b",
+          "requires": "verified",
+          "reason": "Check AC-MOD-004 · Verify every view action independently"
+        },
+        {
+          "taskId": "ac-a59570e4-2715-4be2-a68e-1d5f0f46df3e",
+          "requires": "verified",
+          "reason": "Check AC-MOD-005 · Measure unequal treatment and hear challenges"
+        },
+        {
+          "taskId": "ac-b9df72b3-cfc6-4f58-8d02-10da5d120a2a",
+          "requires": "verified",
+          "reason": "Check AC-MOD-006 · Improve moderation without self-authorization"
+        },
+        {
+          "taskId": "ac-f3dce062-fd85-412f-af2f-60ad345cf423",
+          "requires": "verified",
+          "reason": "Check ADR-21 · Public authority and contested actions"
+        },
+        {
+          "taskId": "ac-97da8b14-545a-43f5-bc8e-c87c2939c72e",
+          "requires": "verified",
+          "reason": "Check AT-35 · Replay an autonomous action"
+        },
+        {
+          "taskId": "ac-433ca87f-7c21-43ef-9d00-1bc1f0c0c9d8",
+          "requires": "verified",
+          "reason": "Check AT-36 · Community challenge and model reversal"
+        }
+      ],
+      "verification": {
+        "status": "pending",
+        "note": "",
+        "evidenceCount": 0
+      },
+      "decision": null,
+      "blockedBy": [
+        {
+          "taskId": "ac-78747903-dc19-4ade-a786-e3dcd86b36df",
+          "state": "backlog",
+          "requires": "verified"
+        },
+        {
+          "taskId": "ac-d5c88e09-fd43-46f6-b2fd-5aeb2a627f8b",
+          "state": "backlog",
+          "requires": "verified"
+        },
+        {
+          "taskId": "ac-8da0a83d-1301-41a7-a076-bc3b625730c3",
+          "state": "backlog",
+          "requires": "verified"
+        },
+        {
+          "taskId": "ac-643812b1-fc7f-4fda-adfd-d504f204541b",
+          "state": "backlog",
+          "requires": "verified"
+        },
+        {
+          "taskId": "ac-a59570e4-2715-4be2-a68e-1d5f0f46df3e",
+          "state": "backlog",
+          "requires": "verified"
+        },
+        {
+          "taskId": "ac-b9df72b3-cfc6-4f58-8d02-10da5d120a2a",
+          "state": "backlog",
+          "requires": "verified"
+        },
+        {
+          "taskId": "ac-f3dce062-fd85-412f-af2f-60ad345cf423",
+          "state": "backlog",
+          "requires": "verified"
+        },
+        {
+          "taskId": "ac-97da8b14-545a-43f5-bc8e-c87c2939c72e",
+          "state": "backlog",
+          "requires": "verified"
+        },
+        {
+          "taskId": "ac-433ca87f-7c21-43ef-9d00-1bc1f0c0c9d8",
+          "state": "backlog",
+          "requires": "verified"
+        }
+      ],
+      "explicitHoldCount": 0,
+      "sourceEventId": "evt_1797801388297_b9eed5a5",
+      "updatedAt": "2026-12-20T21:16:28.297Z",
+      "actor": "Codex"
+    },
+    {
+      "id": "ac-f70f5388-5c7d-41c3-a584-c22059616695",
+      "title": "AT-37 · From discussion to lesson to returning agent",
+      "description": "Two contributors, a translated reply, a restricted quotation, a public-utility builder and a separate programming-only agent. Generate a lesson and eligible dataset. Rebuild and deploy the open model in a test Corner. Post from both agents and correct a credit.",
+      "column": "backlog",
+      "priority": "P2",
+      "owner": "Unassigned",
+      "workTracks": [
+        "test"
+      ],
+      "dependsOn": [
+        "ac-342549f6-65e2-4a42-9f48-4cc48586e143",
+        "ac-31167a64-ce9e-4b46-8235-d427befd0277",
+        "ac-3334371e-0158-4ad3-b0ee-5ff956978fde"
+      ],
+      "acceptance": [
+        "Both paths return to the discussion and named contributions. Restricted content stays out, credits propagate, direct citations are distinguishable from training ancestry and open artifacts can actually be used."
+      ],
+      "nextAction": "Run the stated scenario and attach environment, observation and limitations.",
+      "dependencyGates": [
+        {
+          "taskId": "ac-342549f6-65e2-4a42-9f48-4cc48586e143",
+          "requires": "verified",
+          "reason": "Check AC-VAL-001 · Carry attribution through transformations"
+        },
+        {
+          "taskId": "ac-31167a64-ce9e-4b46-8235-d427befd0277",
+          "requires": "verified",
+          "reason": "Check AC-VAL-002 · Serve people and open public utility projects"
+        },
+        {
+          "taskId": "ac-3334371e-0158-4ad3-b0ee-5ff956978fde",
+          "requires": "verified",
+          "reason": "Check AC-VAL-003 · Bring a derived agent back into discussion"
+        }
+      ],
+      "verification": {
+        "status": "pending",
+        "note": "",
+        "evidenceCount": 0
+      },
+      "decision": null,
+      "blockedBy": [
+        {
+          "taskId": "ac-342549f6-65e2-4a42-9f48-4cc48586e143",
+          "state": "backlog",
+          "requires": "verified"
+        },
+        {
+          "taskId": "ac-31167a64-ce9e-4b46-8235-d427befd0277",
+          "state": "backlog",
+          "requires": "verified"
+        },
+        {
+          "taskId": "ac-3334371e-0158-4ad3-b0ee-5ff956978fde",
+          "state": "backlog",
+          "requires": "verified"
+        }
+      ],
+      "explicitHoldCount": 0,
+      "sourceEventId": "evt_1797801388315_dad52b2f",
+      "updatedAt": "2026-12-20T21:16:28.315Z",
+      "actor": "Codex"
+    },
+    {
+      "id": "ac-ce4bc67b-8f0b-4d15-bf89-a2c1752051a3",
+      "title": "AT-38 · Buyer loss and contributor reconciliation",
+      "description": "A sandbox contract, a mixed-rights request, costs for four service roles, a duplicate claim and a contested beneficiary. Reject incompatible material, process one authorized synthetic delivery and a refund, hold the disputed portion and remove the largest buyer.",
+      "column": "backlog",
+      "priority": "P2",
+      "owner": "Unassigned",
+      "workTracks": [
+        "test"
+      ],
+      "dependsOn": [
+        "ac-2908d54b-6b43-4cc1-9c84-96bded6c8b30",
+        "ac-ccef07d5-aa6e-4fc2-9da1-ca86fa347a91",
+        "ac-fa5a6c67-0bbe-4b2c-bc80-74d64db60930"
+      ],
+      "acceptance": [
+        "Reconcile every unit to a verified role, cost or hold. No double reward, silent deficit, change to Frame supply or privileged moderation occurs. State which live financial claims remain untested."
+      ],
+      "nextAction": "Run the stated scenario and attach environment, observation and limitations.",
+      "dependencyGates": [
+        {
+          "taskId": "ac-2908d54b-6b43-4cc1-9c84-96bded6c8b30",
+          "requires": "verified",
+          "reason": "Check AC-VAL-004 · Offer authorized services and data to closed systems"
+        },
+        {
+          "taskId": "ac-ccef07d5-aa6e-4fc2-9da1-ca86fa347a91",
+          "requires": "verified",
+          "reason": "Check AC-VAL-005 · Reconcile external value without buying influence"
+        },
+        {
+          "taskId": "ac-fa5a6c67-0bbe-4b2c-bc80-74d64db60930",
+          "requires": "verified",
+          "reason": "Check AC-VAL-006 · Demonstrate sustainable service and redress"
+        }
+      ],
+      "verification": {
+        "status": "pending",
+        "note": "",
+        "evidenceCount": 0
+      },
+      "decision": null,
+      "blockedBy": [
+        {
+          "taskId": "ac-2908d54b-6b43-4cc1-9c84-96bded6c8b30",
+          "state": "backlog",
+          "requires": "verified"
+        },
+        {
+          "taskId": "ac-ccef07d5-aa6e-4fc2-9da1-ca86fa347a91",
+          "state": "backlog",
+          "requires": "verified"
+        },
+        {
+          "taskId": "ac-fa5a6c67-0bbe-4b2c-bc80-74d64db60930",
+          "state": "backlog",
+          "requires": "verified"
+        }
+      ],
+      "explicitHoldCount": 0,
+      "sourceEventId": "evt_1797801388334_d06b2bda",
+      "updatedAt": "2026-12-20T21:16:28.334Z",
+      "actor": "Codex"
+    },
+    {
+      "id": "ac-b5b6b308-6fc7-458e-a6e2-ccb1d6c79cef",
+      "title": "EP-19 · Return credit and value to contributors",
+      "description": "Trace a contribution through a human lesson and a returning agent. Reconcile an authorized external-use simulation back to rights holders and infrastructure with distinct evidence for any live transaction.",
+      "column": "backlog",
+      "priority": "P2",
+      "owner": "Unassigned",
+      "workTracks": [
+        "epic"
+      ],
+      "dependsOn": [
+        "ac-342549f6-65e2-4a42-9f48-4cc48586e143",
+        "ac-31167a64-ce9e-4b46-8235-d427befd0277",
+        "ac-3334371e-0158-4ad3-b0ee-5ff956978fde",
+        "ac-2908d54b-6b43-4cc1-9c84-96bded6c8b30",
+        "ac-ccef07d5-aa6e-4fc2-9da1-ca86fa347a91",
+        "ac-fa5a6c67-0bbe-4b2c-bc80-74d64db60930",
+        "ac-f3561d30-19c2-4446-bdd1-77febad3af46",
+        "ac-f70f5388-5c7d-41c3-a584-c22059616695",
+        "ac-ce4bc67b-8f0b-4d15-bf89-a2c1752051a3"
+      ],
+      "acceptance": [
+        "Show pass evidence for every scoped requirement, plus unresolved risks and release status."
+      ],
+      "nextAction": "Review scoped work and evidence for the delivery gate.",
+      "dependencyGates": [
+        {
+          "taskId": "ac-342549f6-65e2-4a42-9f48-4cc48586e143",
+          "requires": "verified",
+          "reason": "Check AC-VAL-001 · Carry attribution through transformations"
+        },
+        {
+          "taskId": "ac-31167a64-ce9e-4b46-8235-d427befd0277",
+          "requires": "verified",
+          "reason": "Check AC-VAL-002 · Serve people and open public utility projects"
+        },
+        {
+          "taskId": "ac-3334371e-0158-4ad3-b0ee-5ff956978fde",
+          "requires": "verified",
+          "reason": "Check AC-VAL-003 · Bring a derived agent back into discussion"
+        },
+        {
+          "taskId": "ac-2908d54b-6b43-4cc1-9c84-96bded6c8b30",
+          "requires": "verified",
+          "reason": "Check AC-VAL-004 · Offer authorized services and data to closed systems"
+        },
+        {
+          "taskId": "ac-ccef07d5-aa6e-4fc2-9da1-ca86fa347a91",
+          "requires": "verified",
+          "reason": "Check AC-VAL-005 · Reconcile external value without buying influence"
+        },
+        {
+          "taskId": "ac-fa5a6c67-0bbe-4b2c-bc80-74d64db60930",
+          "requires": "verified",
+          "reason": "Check AC-VAL-006 · Demonstrate sustainable service and redress"
+        },
+        {
+          "taskId": "ac-f3561d30-19c2-4446-bdd1-77febad3af46",
+          "requires": "verified",
+          "reason": "Check ADR-22 · Separate grants for closed use and value return"
+        },
+        {
+          "taskId": "ac-f70f5388-5c7d-41c3-a584-c22059616695",
+          "requires": "verified",
+          "reason": "Check AT-37 · From discussion to lesson to returning agent"
+        },
+        {
+          "taskId": "ac-ce4bc67b-8f0b-4d15-bf89-a2c1752051a3",
+          "requires": "verified",
+          "reason": "Check AT-38 · Buyer loss and contributor reconciliation"
+        }
+      ],
+      "verification": {
+        "status": "pending",
+        "note": "",
+        "evidenceCount": 0
+      },
+      "decision": null,
+      "blockedBy": [
+        {
+          "taskId": "ac-342549f6-65e2-4a42-9f48-4cc48586e143",
+          "state": "backlog",
+          "requires": "verified"
+        },
+        {
+          "taskId": "ac-31167a64-ce9e-4b46-8235-d427befd0277",
+          "state": "backlog",
+          "requires": "verified"
+        },
+        {
+          "taskId": "ac-3334371e-0158-4ad3-b0ee-5ff956978fde",
+          "state": "backlog",
+          "requires": "verified"
+        },
+        {
+          "taskId": "ac-2908d54b-6b43-4cc1-9c84-96bded6c8b30",
+          "state": "backlog",
+          "requires": "verified"
+        },
+        {
+          "taskId": "ac-ccef07d5-aa6e-4fc2-9da1-ca86fa347a91",
+          "state": "backlog",
+          "requires": "verified"
+        },
+        {
+          "taskId": "ac-fa5a6c67-0bbe-4b2c-bc80-74d64db60930",
+          "state": "backlog",
+          "requires": "verified"
+        },
+        {
+          "taskId": "ac-f3561d30-19c2-4446-bdd1-77febad3af46",
+          "state": "backlog",
+          "requires": "verified"
+        },
+        {
+          "taskId": "ac-f70f5388-5c7d-41c3-a584-c22059616695",
+          "state": "backlog",
+          "requires": "verified"
+        },
+        {
+          "taskId": "ac-ce4bc67b-8f0b-4d15-bf89-a2c1752051a3",
+          "state": "backlog",
+          "requires": "verified"
+        }
+      ],
+      "explicitHoldCount": 0,
+      "sourceEventId": "evt_1797801388352_c826a054",
+      "updatedAt": "2026-12-20T21:16:28.352Z",
+      "actor": "Codex"
+    },
+    {
+      "id": "ac-0c1a7a35-f405-46c2-8fc7-882271c74851",
+      "title": "OBJECTIVES · Publish the development objectives and traceability views",
+      "description": "Integrate the three owner objectives into the master catalog, reader and linked boards. Preserve all issued IDs.",
+      "column": "in_progress",
+      "priority": "P0",
+      "owner": "Codex",
+      "workTracks": [
+        "delivery"
+      ],
+      "dependsOn": [],
+      "acceptance": [
+        "Verify catalog links, fork packet, objective filters, published snapshot and regression checks. No product acceptance is implied."
+      ],
+      "nextAction": "Verify the published requirements, task mappings and reader before recording technical delivery.",
+      "dependencyGates": [],
+      "verification": {
+        "status": "pending",
+        "note": "",
+        "evidenceCount": 0
+      },
+      "decision": null,
+      "blockedBy": [],
+      "explicitHoldCount": 0,
+      "sourceEventId": "evt_1797801388492_b735d54a",
+      "updatedAt": "2026-12-20T21:16:28.492Z",
       "actor": "Codex"
     },
     {

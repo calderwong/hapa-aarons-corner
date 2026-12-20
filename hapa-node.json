@@ -14,7 +14,9 @@
     "board",
     "task",
     "io",
-    "docs"
+    "docs",
+    "objectives",
+    "benchmark-template"
   ],
   "board": {
     "project_id": "hapa-app-hapa-aarons-corner",
@@ -30,7 +32,8 @@
     "AGENTS.md",
     "docs/HAPA_NODE.md",
     "docs/OPERATIONS.md",
-    "docs/UPSTREAM_PROVENANCE.md"
+    "docs/UPSTREAM_PROVENANCE.md",
+    "docs/BENCHMARK.md"
   ],
   "pages": "https://calderwong.github.io/hapa-aarons-corner/",
   "publicBoard": "https://calderwong.github.io/hapa-aarons-corner/board/"

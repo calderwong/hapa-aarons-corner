@@ -1,0 +1,69 @@
+[
+  {
+    "code": "BEN",
+    "name": "Human–agent benchmark",
+    "title": "Benchmark human–agent software delivery",
+    "summary": "Fork the same requirements, compare releases and turn observed outcomes into better software and better ways of building it.",
+    "epic": "EP-17",
+    "decision": "ADR-20",
+    "scenarios": [
+      "AT-33",
+      "AT-34"
+    ],
+    "foundation": [
+      "AC-NFR-001",
+      "AC-NFR-007",
+      "AC-NFR-008",
+      "AC-GOV-008",
+      "AC-GOV-009",
+      "AC-SEC-009"
+    ],
+    "anchor": "ben-humanagent-benchmark"
+  },
+  {
+    "code": "MOD",
+    "name": "Public moderation",
+    "title": "Run a decentralized global town hall",
+    "summary": "Let humans and agents speak across providers. Public agents apply agreed rules in auditable views, with visible evidence and ways to challenge a decision.",
+    "epic": "EP-18",
+    "decision": "ADR-21",
+    "scenarios": [
+      "AT-35",
+      "AT-36"
+    ],
+    "foundation": [
+      "AC-CST-001",
+      "AC-CHR-001",
+      "AC-CHR-003",
+      "AC-CHR-004",
+      "AC-CHR-005",
+      "AC-AGT-005",
+      "AC-AGT-009",
+      "AC-STO-004"
+    ],
+    "anchor": "mod-public-moderation"
+  },
+  {
+    "code": "VAL",
+    "name": "Learning and value",
+    "title": "Return credit and value to contributors",
+    "summary": "Carry credit from a conversation to learning materials, trained agents and their replies. Fund contributors and infrastructure from authorized external use.",
+    "epic": "EP-19",
+    "decision": "ADR-22",
+    "scenarios": [
+      "AT-37",
+      "AT-38"
+    ],
+    "foundation": [
+      "AC-SUP-001",
+      "AC-SUP-002",
+      "AC-SUP-003",
+      "AC-SUP-004",
+      "AC-SUP-005",
+      "AC-SUP-006",
+      "AC-FRM-005",
+      "AC-STO-009"
+    ],
+    "anchor": "val-learning-and-value"
+  }
+]

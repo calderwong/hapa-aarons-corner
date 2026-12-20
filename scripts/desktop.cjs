@@ -6,6 +6,7 @@ if(smoke){
 }
 let server,win
 app.whenReady().then(async()=>{
+ const {ordered}=await import('./model.mjs')
  const {makeServer}=await import('./server.mjs')
  server=makeServer()
  server.listen(0,'127.0.0.1',()=>{
@@ -20,8 +21,8 @@ app.whenReady().then(async()=>{
    win.loadURL(origin).then(async()=>{
      if(!smoke)return
      for(let i=0;i<80;i++){
-       const ready=await win.webContents.executeJavaScript("!!document.querySelector('.cover') && document.getElementById('count').textContent==='369'")
-       if(ready){console.log('Desktop reader loaded 369 items');app.quit();return}
+       const ready=await win.webContents.executeJavaScript("!!document.querySelector('.cover') && document.getElementById('count').textContent==='"+ordered.length+"'")
+       if(ready){console.log('Desktop reader loaded '+ordered.length+' items');app.quit();return}
        await new Promise(r=>setTimeout(r,160))
      }
      throw Error('No reader')

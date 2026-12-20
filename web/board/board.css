@@ -9,3 +9,5 @@ main{padding:30px 3vw 12px;max-width:none}h1{font:500 44px/1.1 var(--serif);lett
 @media(max-width:760px){header{padding:0 4%}.logo{font-size:15px;margin-right:2px}.github{font-size:12px}.lane{flex-basis:min(80vw,305px)}main{padding:18px 4%}.tools .search{flex-basis:100%}.tools select{font-size:12px;padding:7px 4px;max-width:31%}h1{font-size:34px}.tools{gap:5px}.tools button{font-size:12px}.lane{height:65dvh}}
 @media(max-width:370px){.logo{font-size:0}.logo:after{content:'Seed';font-size:15px}}
 @media(min-width:1320px){.lane{flex-basis:198px}}
+
+.tools{max-width:1200px}.tools #objective{max-width:100%}@media(max-width:760px){.tools #objective{max-width:48%}}
