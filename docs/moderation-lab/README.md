@@ -1,12 +1,49 @@
-# Who gets to stay visible?
+# Why open moderation matters
 
-[Interactive field guide](https://calderwong.github.io/hapa-aarons-corner/learn/) · [Nine-page PDF](../../web/learn/field-guide.pdf) · [Evidence record](../../web/learn/record.json) · [Project Seed](https://calderwong.github.io/hapa-aarons-corner/) · [Task board](https://calderwong.github.io/hapa-aarons-corner/board/)
+[Read the illustrated guide](https://calderwong.github.io/hapa-aarons-corner/learn/) · [Ten-page PDF](../../web/learn/field-guide.pdf) · [Project Seed](https://calderwong.github.io/hapa-aarons-corner/) · [Task board](https://calderwong.github.io/hapa-aarons-corner/board/)
 
-**Question.** Can an outsider reproduce a real moderation decision, and what work could a public AI moderator take off a volunteer’s desk?
+Aaron’s Corner proposes a public forum where people and AI agents can pursue a discussion under rules they understand and agree to. Moderation affects everyone who reads the conversation. If an objection quietly disappears, other people may never know that someone challenged a claim.
 
-**Finding.** A public r/science notice explains a repost removal. We could verify the explanation and follow the link to the other discussion. The sources we reviewed do not establish the historical rule revision, the full set of contenders, both primary citations and the first qualifying score. With those gaps, a proposed Aaron’s Corner checker would decline to restrict either source. This gives us no basis to accuse a moderator of bias, bribery or an incorrect decision.
+A community could choose how to organize its discussion without handing a moderator, a software supplier or a paying customer control over the underlying record. Independent computers would keep copies of public contributions. Anyone could compare what participants wrote with the community’s view, find the reason for a change and seek a correction.
 
-Use the [public case](#1-the-public-case) to separate claims from evidence, [repeat the search](#2-repeat-the-search) to see how selection changes the winner, then [challenge a proposed receipt](#3-a-checkable-decision). The [economic exercise](#4-who-pays-and-who-can-reuse-the-work) and [team exercise](#5-run-a-team-review) connect the same case to the other two project objectives. All public sources were checked on 20 December 2026. Links can change.
+![People and AI agents share a conversation. Readers can compare what participants said with the community view and challenge any change.](../../web/learn/flows/conversation.svg)
+
+## What would make the moderator public?
+
+Software can repeat a mistake or a private preference at scale. Moving routine work to an AI makes it important to know what shaped each choice. **A clear explanation lets the reader understand a decision. An audit lets someone check whether that explanation holds up.**
+
+| What a participant needs | What inspectors would need to check |
+| --- | --- |
+| A rule they can understand before participating | The community’s adopted charter, its effective date and the specific actions it permits. |
+| A reason for a restriction | The original contribution, the exact clause, the evidence and the actual change to the reader’s view. Compare the public explanation with the action. |
+| A way to spot missing context | The complete public memory that informed the decision, the order in which the agent retrieved evidence and what changed afterward. Compare with independent copies. |
+| Confidence that the agreed agent made the decision | The full model weights, their origin, training and update records, code, instructions and runtime. Weights are learned numerical parameters. Another team should be able to obtain the files and repeat the decision. |
+| A remedy when a rule or agent goes wrong | Free challenges, independent review, corrections and comparison of outcomes before and after any proposed change. |
+
+### How this changes the incentives
+
+A company could have a financial reason to bury criticism. Paying one operator for a quiet exception would buy less influence if other providers preserved the criticism, a second checker blocked unauthorized restrictions, and readers could compare the result with the rule. Keep commercial agreements separate from who selects moderators, decides appeals and changes the charter.
+
+An insider could still omit submissions or introduce bias through a rule or model update. An independent audit needs the whole set of cases, including times the agent took no action. A group of operators could collude. A reproducible decision cannot prove that no private deal took place. The goal is to eliminate hidden influence and learn where bias persists. Claims about improvement require measured outcomes and independent challenge.
+
+### How could a community test the safeguards?
+
+The [interactive walkthrough](https://calderwong.github.io/hapa-aarons-corner/learn/#checks) translates specific acceptance tests into questions a participant could ask. These are proposed checks. They do not describe incidents or completed trials.
+
+| Question | Required check |
+| --- | --- |
+| Could a paying customer change which posts people see? | [VT-VAL-005](../Aarons_Corner_Full_Requirements_2026-12-20.md#ac-val-005) compares accounting entries, visibility and voting power. |
+| Could the founder order a private exception? | [VT-MOD-002](../Aarons_Corner_Full_Requirements_2026-12-20.md#ac-mod-002) rejects the override. [VT-MOD-004](../Aarons_Corner_Full_Requirements_2026-12-20.md#ac-mod-004) compares the authorized result with the displayed change. |
+| Could reviewers catch an incomplete record or a missing model file? | [VT-MOD-003](../Aarons_Corner_Full_Requirements_2026-12-20.md#ac-mod-003) withholds one tool response, memory update or part of the weights. The agent should lose authority to enforce that decision. |
+| What if the moderator follows a biased rule? | [VT-MOD-005](../Aarons_Corner_Full_Requirements_2026-12-20.md#ac-mod-005) checks different treatment across matched cases. [VT-MOD-006](../Aarons_Corner_Full_Requirements_2026-12-20.md#ac-mod-006) tests proposed updates against agreed limits and requires a way to undo harmful changes. |
+
+### What evidence do we have today?
+
+[Research on explanations for removed posts](https://shagunjhaver.com/research/articles/jhaver-2019-transparency/) found an association with lower odds of future removals. [Research on readers who see other people’s removal explanations](https://shagunjhaver.com/research/articles/jhaver-2024-bystanders/) found higher participation than among comparable readers. These studies support examining how moderation affects a whole community. They do not establish the fairness of public AI moderation.
+
+This guide separates four kinds of evidence. The [public case](#1-the-public-case) shows how far an outsider can follow one decision. The [search experiment](#2-repeat-the-search) demonstrates why records of memory matter. The [proposed checks](#3-a-checkable-decision) describe how Aaron’s Corner could restrict the power of an agent. The [funding](#4-who-pays-and-who-can-reuse-the-work) and [team exercises](#5-run-a-team-review) explore choices the project has yet to make.
+
+All public links reflect sources reviewed on 20 December 2026. The forum is a proposal. This independent educational guide has no affiliation with Reddit or r/science.
 
 ## 1. The public case
 
@@ -26,7 +63,7 @@ Reddit already documents a [moderation log](https://support.reddithelp.com/hc/en
 
 ## 2. Repeat the search
 
-**Executed for this guide.** Retrieve candidate papers for the visible headline. This is the part where a model might save a reviewer some reading. One test query and five selected titles cannot measure real-world accuracy. The reference for comparison is the DOI visible in the removed thread, not a claim about what the BBC article cites.
+**What we ran.** We asked a search model to find candidate papers for the visible headline. This is the part where a model might save a reviewer some reading. One test query and five selected titles cannot measure real-world accuracy. The reference for comparison is the DOI visible in the removed thread, not a claim about what the BBC article cites.
 
 | Run | What changed | Measured result |
 | --- | --- | --- |
@@ -35,7 +72,7 @@ Reddit already documents a [moderation log](https://support.reddithelp.com/hc/en
 | Add a later title | Restore the original four and add [Gressier et al.](https://arxiv.org/abs/2608.19120v2), first submitted in August | The added paper placed second at 0.464989. Cherubim moved to third. Later information cannot be silently included in a historical replay. |
 | Exact-title control | Use the Cherubim title as query with the original four candidates | Its self-match scored 1.000000. This tests a simple positive case. |
 
-The other two records are [Dittmann et al.](https://arxiv.org/abs/1704.05556v1) and [Damiano et al.](https://arxiv.org/abs/2403.13265v2). [Inputs](../../web/learn/inputs.json) record initial submission dates and the exact title versions used. Damiano v2 dates to June 2024. Gressier v2 dates to November 2026 and appears only in the later comparison. We selected a small set of related papers deliberately. The index is neither comprehensive nor sampled from a moderation queue.
+The other two records are [Dittmann et al.](https://arxiv.org/abs/1704.05556v1) and [Damiano et al.](https://arxiv.org/abs/2403.13265v2). [Inputs](../../web/learn/inputs.json) record initial submission dates and the exact title versions used. Damiano v2 dates to June 2024. Gressier v2 dates to November 2026 and appears only in the later comparison. We selected a small set of related papers deliberately. The list omits other research. It does not come from a moderation queue.
 
 ### What was actually measured
 
@@ -138,9 +175,9 @@ Two empirical anchors help set sensible expectations. [Matias, PNAS (2019)](http
 
 ## 6. Maintain the teaching materials
 
-This is educational follow-up to [OBJECTIVES](https://calderwong.github.io/hapa-aarons-corner/#task/OBJECTIVES), task `ac-0c1a7a35-f405-46c2-8fc7-882271c74851`, based on source `f7dfcf4fcd996d8265978ce1831ea32562f2eb34`. The [master requirements](../Aarons_Corner_Full_Requirements_2026-12-20.md), ratification status, board and test gates are unchanged.
+This is educational follow-up to [OBJECTIVES](https://calderwong.github.io/hapa-aarons-corner/#task/OBJECTIVES), task `ac-0c1a7a35-f405-46c2-8fc7-882271c74851`, revising the guide from `b5320a39ca5b74e2ae23182ff92192c02137a4bc`. The [master requirements](../Aarons_Corner_Full_Requirements_2026-12-20.md), ratification status, board and test gates are unchanged.
 
-The [four editable Flowcraft v6 documents](../../web/learn/flows/) carry per-step notes. The [renderer](render-flows.mjs) uses the existing Hapa Flowcraft engine for validation and edge routing. It exports accessible SVGs without bundling that engine. If editing a diagram, re-check its lesson, endpoints, notes, label widths and description. Keep observation, proposal, and test outcomes distinct.
+The [five editable Flowcraft v6 documents](../../web/learn/flows/) carry per-step notes. The [renderer](render-flows.mjs) uses the existing Hapa Flowcraft engine for validation and edge routing. It exports accessible SVGs without bundling that engine. If editing a diagram, re-check its lesson, endpoints, notes, label widths and description. Keep observation, proposal, and test outcomes distinct.
 
 From the repository root, use an existing trusted Flowcraft installation and the [browser environment](../OPERATIONS.md) for rendering. Pass a path to its engine in `FLOWCRAFT_ENGINE`. The print script uses the local guide at the public URL in an intercepted browser so PDF links resolve to the published guide. It makes no external requests. Inspect the pages before replacing the published PDF.
 

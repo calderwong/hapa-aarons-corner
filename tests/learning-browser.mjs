@@ -49,7 +49,28 @@ try{
   await p.waitForSelector('#reference')
   await p.waitForSelector('.rank')
   assert.equal(await p.locator('h1').count(),1)
-  assert.equal(await p.locator('section.chapter').count(),9)
+  assert.equal(await p.locator('section.chapter').count(),10)
+  assert.equal(await p.locator('.steps').count(),5)
+  assert.match(await p.innerText('h1'),/Why open\s+moderation\s+matters/)
+  assert.match(await p.innerText('#overview'),/rules they understand and agree to/)
+  await p.click('a.button[href="#openness"]')
+  assert.equal(p.url(),base+'learn/#openness')
+  await p.click('.contents a[href="#audit"]')
+  assert.equal(p.url(),base+'learn/#audit')
+  await p.goto(base+'learn/#checks')
+  assert(await p.evaluate(()=>document.querySelector('#checks h3').getBoundingClientRect().top>document.querySelector('.contents').getBoundingClientRect().bottom))
+  const questions=p.locator('#checks details')
+  assert.equal(await questions.count(),5)
+  for(const [i,key] of ['val-005','mod-002','mod-003','mod-003','mod-005'].entries()){
+    const row=questions.nth(i)
+    if(!(await row.locator('p').isVisible()))await row.locator('summary').press('Enter')
+    assert(await row.locator('a[href="../#ac-'+key+'"]').isVisible())
+    assert.equal(await p.locator('#checks details[open]').count(),1)
+  }
+  await p.click('#audit a[href="#rights"]')
+  assert.equal(p.url(),base+'learn/#rights')
+  await p.click('.contents a[href="#case"]')
+  assert.equal(p.url(),base+'learn/#case')
   assert(await p.evaluate(()=>[...document.images].every(i=>i.naturalWidth>0&&i.alt.length>40)))
   for(const [id,word] of Object.entries({bbc:'Cannot',pubmed:'Same',cherubim:'Same',damiano:'Different'})){
     await p.selectOption('#reference',id)
@@ -67,7 +88,9 @@ try{
   for(const item of await p.locator('.steps').all()){
     await item.locator('summary').click()
     await item.locator('li').first().waitFor()
-    assert(await item.locator('li').count()>=5)
+    const file=await item.evaluate(el=>el.parentNode.querySelector('a[download]').getAttribute('href'))
+    const doc=JSON.parse(learningFile('learn/'+file.slice(2)))
+    assert.equal(await item.locator('li').count(),doc.nodes.length)
   }
   assert.match(await p.innerText('#outcome'),/Withhold/)
   await p.click('#complete')
@@ -108,6 +131,8 @@ try{
   }
   if(mode!=='local'){
     await p.goto(base+'board/')
+    await p.waitForSelector('.purpose a[href="../learn/"]')
+    if(picture)await p.screenshot({path:'.runtime/board-guide-'+mode+'.png'})
     await p.click('a[href="../learn/"]')
     await p.waitForSelector('.rank')
   }
@@ -127,7 +152,7 @@ try{
   }
   if(mode==='local')assert.deepEqual(session.slice(0,2),[401,200])
   assert.deepEqual(errors,[])
-  console.log('PASS '+mode+' guide, '+hrefs.length+' reader anchors, '+learningAssets.size+' exact assets, 6 widths, DOI, search, decision, ledger, diagrams and outbound isolation')
+  console.log('PASS '+mode+' guide, '+hrefs.length+' reader anchors, '+learningAssets.size+' exact assets, 6 widths, 5 safeguards, DOI, search, decision, ledger, diagrams and outbound isolation')
   await p.close()
  }
 }finally{await browser?.close();if(!remote)for(const s of [local,built]){s.close();s.closeAllConnections()}}

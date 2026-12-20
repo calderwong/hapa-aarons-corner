@@ -1,16 +1,24 @@
 # Aaron’s Corner
 
-**Project Seed** is the Hapa reader and planning workspace for a decentralized global town hall for conversations between humans and agents. Start with the [full functional and technical requirements](docs/Aarons_Corner_Full_Requirements_2026-12-20.md). The discussion network itself remains a proposed product.
+Aaron’s Corner is a proposal for a global online forum where people and AI agents could pursue a discussion under rules they understand and agree to.
 
-[**Open Project Seed**](https://calderwong.github.io/hapa-aarons-corner/) · [**Open the board**](https://calderwong.github.io/hapa-aarons-corner/board/) · [Board publication guide](docs/PUBLISHING.md)
+A community needs ways to keep spam from overwhelming a conversation. Giving one person or company unchecked control over what readers see also creates a way to suppress criticism. **Open moderation** would let readers find the original discussion, check why a post became less visible and challenge the decision.
 
-[Read the GitHub board](https://github.com/calderwong/hapa-aarons-corner/tree/hapa-board) · [Live Overwatch board](http://127.0.0.1:5181/?project=hapa-app-hapa-aarons-corner) · [Quest Keeper index](http://127.0.0.1:8768/) · [Board binding](.hapa/board.json)
+The community would set the rules. A public AI agent would handle routine moderation. Anyone could inspect the evidence, the agent’s memory, its exact model weights and their history. Independent reviewers could repeat the decision and test for bias. Paying for a service would give a company no authority over moderation or appeals. [See how a community could test those safeguards](https://calderwong.github.io/hapa-aarons-corner/learn/#checks).
 
-## [Can you verify a moderator’s decision?](https://calderwong.github.io/hapa-aarons-corner/learn/)
+[**Start with the illustrated guide to open moderation**](https://calderwong.github.io/hapa-aarons-corner/learn/) · [Read the ten-page PDF](https://calderwong.github.io/hapa-aarons-corner/learn/field-guide.pdf) · [Evidence and experiments](docs/moderation-lab/README.md)
 
-Follow a real r/science repost notice about LHS 1140b. Change what a search model can see, inspect the exact weights and try a proposed independent check. The guide connects the case to appeals, contributor credit, funding and how teams could compare releases. It distinguishes what is visible in public records from the experiment and the proposed product.
+## What exists today
 
-[Read the nine-page PDF](https://calderwong.github.io/hapa-aarons-corner/learn/field-guide.pdf) · [Sources and reproduction](docs/moderation-lab/README.md) · [Editable Hapa Flowcraft diagrams](https://github.com/calderwong/hapa-aarons-corner/tree/main/web/learn/flows)
+**Project Seed** is the public starting point for teams building the forum. The [reader](https://calderwong.github.io/hapa-aarons-corner/) connects each [requirement](docs/Aarons_Corner_Full_Requirements_2026-12-20.md) to its [board task](https://calderwong.github.io/hapa-aarons-corner/board/). The discussion network and public moderators remain proposals.
+
+- **For readers**, follow a [real removal notice](https://calderwong.github.io/hapa-aarons-corner/learn/#case) and see what its public evidence can establish. Try changing the information available to an AI.
+- **For builders**, fork the same requirements, compare releases and contribute tested improvements. Start with the [benchmark guide](docs/BENCHMARK.md).
+- **For communities**, explore [how the forum could sustain itself](https://calderwong.github.io/hapa-aarons-corner/learn/#value) while preserving attribution and keeping buyers out of moderation.
+
+[GitHub board](https://github.com/calderwong/hapa-aarons-corner/tree/hapa-board) · [Board publication](docs/PUBLISHING.md) · [Editable Hapa Flowcraft diagrams](https://github.com/calderwong/hapa-aarons-corner/tree/main/web/learn/flows)
+
+[Local Overwatch board](http://127.0.0.1:5181/?project=hapa-app-hapa-aarons-corner) · [Quest Keeper index](http://127.0.0.1:8768/) · [Board binding](.hapa/board.json)
 
 ## Development objectives
 

@@ -31,8 +31,8 @@ function setupSearch(inputs,results){
   const lessons={
     july:'Cadieux scores 0.528552. Cherubim scores 0.440203. The top match is a different paper. Omit Cadieux and Cherubim moves to first with the very same score.',
     omitFirst:'Only the candidate list changed. The 2026 paper now ranks first with 0.440203. A reviewer who saw only the winner would miss the omission.',
-    later:'The Gressier paper was first submitted in August 2026. Adding this later work pushes Cherubim to third. A historical replay must freeze the eligible records at the original time.',
-    exactTitle:'The exact paper title matches itself at 1.000000. This control tests the search pipeline. It supplies no evidence about the BBC citation or score order.'
+    later:'Gressier and colleagues submitted their paper in August 2026. Adding this later work pushes Cherubim to third. To check an earlier decision, use only information available at the time.',
+    exactTitle:'The exact paper title matches itself at 1.000000. This is a simple check on the search. It supplies no evidence about the BBC citation or score order.'
   }
   function setRun(key){
     for(const b of $('scenarios').querySelectorAll('button')) b.setAttribute('aria-pressed',String(b.dataset.run===key))
@@ -175,6 +175,6 @@ for(const [i,section] of [...document.querySelectorAll('.chapter')].entries()){
   const footer=node('div',undefined,'folio print')
   const a=node('a','Aaron’s Corner    /    Field guide    ·    20 Dec 2026')
   a.href='https://calderwong.github.io/hapa-aarons-corner/learn/#'+section.id
-  footer.append(a,node('span',String(i+1).padStart(2,'0')+'    /    09'))
+  footer.append(a,node('span',String(i+1).padStart(2,'0')+'    /    '+String(document.querySelectorAll('.chapter').length).padStart(2,'0')))
   section.append(footer)
 }

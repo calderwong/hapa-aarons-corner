@@ -33,7 +33,7 @@ try{
       clear:el.querySelector('.folio').getBoundingClientRect().top-el.querySelector('.wrap').getBoundingClientRect().bottom
     }))
   })
-  assert.equal(layout.length,9)
+  assert.equal(layout.length,10)
   assert(layout.every(ch=>ch.clear>8&&ch.height<=1124),JSON.stringify(layout))
   assert.deepEqual(errors,[])
   fs.mkdirSync('.runtime',{recursive:true})

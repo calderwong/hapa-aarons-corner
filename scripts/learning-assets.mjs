@@ -9,7 +9,7 @@ export const learningAssets=new Map([
   ['learn/checker.js','text/javascript'],
   ['learn/field-guide.pdf','application/pdf'],
   ...['inputs','results','record'].map(name=>['learn/'+name+'.json','application/json']),
-  ...['evidence','authority','rights','benchmark'].flatMap(name=>[
+  ...['conversation','evidence','authority','rights','benchmark'].flatMap(name=>[
     ['learn/flows/'+name+'.svg','image/svg+xml'],
     ['learn/flows/'+name+'.flowcraft.json','application/json']
   ])

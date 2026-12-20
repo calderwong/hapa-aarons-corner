@@ -7,7 +7,7 @@ import path from 'node:path'
 if(!process.argv[2]) throw new Error('Pass a trusted path to Flowcraft src/app/engine.js')
 await import(pathToFileURL(path.resolve(process.argv[2])))
 const {normalize,route}=globalThis.FlowEngine
-const charts=['evidence','authority','rights','benchmark']
+const charts=['conversation','evidence','authority','rights','benchmark']
 const escape=s=>s.replaceAll('&','&amp;').replaceAll('<','&lt;').replaceAll('>','&gt;')
 const palette={
   teal:  ['#d3ecda','#164e43'],
@@ -18,7 +18,7 @@ const palette={
 for(const [index,key] of charts.entries()){
   const base=new URL('../../web/learn/flows/'+key,import.meta.url)
   const doc=normalize(JSON.parse(fs.readFileSync(new URL(base+'.flowcraft.json'),'utf8')))
-  const dark=key==='evidence'
+  const dark=key==='evidence'||key==='conversation'
   const [width,height]=dark?[690,574]:[1064,496]
   const paper=dark?'#103d35':'#f6f4ea', ink=dark?'#d3e8d1':'#244c44'
   const arrow=dark?'#b7d4bc':'#33685e', gap=dark?'#f8bf83':'#ae5019'
@@ -32,7 +32,7 @@ ${[arrow,gap].map((fill,i)=>`<marker id="arrow${i}" viewBox="0 0 10 10" markerWi
 <rect width="100%" height="100%" rx="18" fill="${paper}"/>
 <rect width="100%" height="100%" rx="18" fill="url(#grid)"/>
 <g font-family="Arial, sans-serif" fill="${ink}">
-<text x="28" y="42" font-size="17" font-weight="bold" letter-spacing="1.6">${dark?'R/SCIENCE   /   PUBLIC RECORD':escape(doc.title).toUpperCase()}</text>
+<text x="28" y="42" font-size="17" font-weight="bold" letter-spacing="1.6">${key==='conversation'?'AARON’S CORNER   /   PROPOSAL':dark?'R/SCIENCE   /   PUBLIC RECORD':escape(doc.title).toUpperCase()}</text>
 <text x="${width-28}" y="42" text-anchor="end" font-family="monospace" font-size="16">FIG. 0${index+1}</text>\n`
   for(const edge of doc.edges){
     const {d,label:{x,y}}=route(edge,doc.nodes)
@@ -53,7 +53,7 @@ ${[arrow,gap].map((fill,i)=>`<marker id="arrow${i}" viewBox="0 0 10 10" markerWi
 <rect x="${type==='data'?9:0}" y="0" width="${w-(type==='data'?18:0)}" height="${h}" rx="13" fill="${fill}" stroke="${dark?'none':color}" stroke-width="1.4"/>
 <g transform="translate(${w-34} 26)" fill="none" stroke="${color}" stroke-width="1.8" stroke-linejoin="round">${icon}</g>
 <text x="25" y="31" font-size="14" font-weight="700" letter-spacing="1.1">${a}</text>
-<text x="25" y="${dark?65:72}" font-size="${(dark&&n.id!=='unknown')?25:27}" font-family="Georgia, serif" font-weight="bold">${b}</text>
+<text x="25" y="${dark?65:72}" font-size="${n.id==='reader'?25:(dark&&n.id!=='unknown')?25:27}" font-family="Georgia, serif" font-weight="bold">${b}</text>
 <text x="25" y="${dark?94:105}" font-size="${dark?18:19}">${c}</text></g>\n`
   }
   fs.writeFileSync(new URL(base+'.svg'),svg+'</g>\n</svg>\n')

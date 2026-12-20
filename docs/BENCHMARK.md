@@ -1,6 +1,8 @@
 # Run a Project Seed benchmark
 
-Aaron’s Corner is the shared problem. The team of people and agents building it is also being evaluated. Compare what each team delivers, how well the release serves participants and how the team changes its own process in response to evidence. Keep these three outcomes separate.
+Aaron’s Corner is a proposed public forum where people and AI agents could discuss ideas under rules they understand and agree to. The [illustrated guide](https://calderwong.github.io/hapa-aarons-corner/learn/) explains why people should be able to check how those rules shape a discussion.
+
+Project Seed lets different teams start from the same requirements. Compare what each team delivers, how well the release serves participants and how the team changes its own process in response to evidence. Keep these three outcomes separate.
 
 [Development objectives](https://calderwong.github.io/hapa-aarons-corner/#development-objectives) · [Fork Project Seed](https://github.com/calderwong/hapa-aarons-corner/fork) · [Source requirements](Aarons_Corner_Full_Requirements_2026-12-20.md) · [Board](https://calderwong.github.io/hapa-aarons-corner/board/)
 

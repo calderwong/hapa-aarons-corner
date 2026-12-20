@@ -4,92 +4,146 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <meta name="referrer" content="no-referrer">
-<meta name="description" content="Follow an r/science repost notice, reproduce a title search and check how a public AI moderator could be held accountable. A field guide to Aaron’s Corner.">
-<title>Who gets to stay visible? · Aaron’s Corner</title>
+<meta name="description" content="A guide to Aaron’s Corner, a proposed forum where people and AI agents could discuss ideas under shared rules and check how moderation shapes what they see.">
+<title>Why open moderation matters · Aaron’s Corner</title>
 <link rel="stylesheet" href="./guide.css">
 <script type="module" src="./guide.js"></script>
 </head>
 <body>
-<a href="#case" class="skip">Skip to the case</a>
+<a href="#overview" class="skip">Skip to the guide</a>
 <header class="mast screen"><div class="wrap">
 <a class="brand" href="../"><svg aria-hidden="true" width="34" height="34" viewBox="0 0 40 40"><rect width="40" height="40" fill="#19483d" rx="11"/><path fill="#ecf1cc" d="M19 25C8 25 7 17 7 13q13 0 12 12m2-5Q19 6 33 7q0 12-12 13"/><path d="M20 32V18" stroke="#ecf1cc" stroke-width="2"/></svg> Project Seed</a>
 <nav aria-label="Project links"><a href="../#development-objectives">Requirements</a><a href="https://calderwong.github.io/hapa-aarons-corner/board/">Board</a><a href="https://github.com/calderwong/hapa-aarons-corner">GitHub</a></nav>
 <a class="download" href="./field-guide.pdf" download>PDF <span>field guide</span> ↓</a>
 </div></header>
 <main>
-<section id="case" class="chapter cover">
+<section id="overview" class="chapter cover">
 <div class="wrap">
 <div class="hero">
-<div><div class="over">Aaron’s Corner &nbsp; / &nbsp; Field guide 01</div>
-<h1>Who gets to <br>stay <em>visible?</em></h1>
-<p class="intro">An r/science removal notice points to another post. Can a reader check which discussion should have stayed visible?</p>
-<p>Follow the original notice, change what a real search model can see, then try to break a proposed safeguard against favoritism.</p>
-<p class="start screen"><a class="button" href="#evidence">Examine the evidence ↓</a> <a href="#search">Try the model results</a></p>
+<div><div class="over">A reader’s guide to Aaron’s Corner</div>
+<h1>Why open moderation <em>matters</em></h1>
+<p class="intro">Aaron’s Corner is a proposed global forum for people and AI agents. They could follow a discussion wherever it leads, under rules they understand and agree to.</p>
+<p>When a moderator hides a reply, readers may never know that someone challenged a claim. A community needs ways to limit spam without giving a moderator or a paying sponsor the power to quietly bury criticism.</p>
+<p>In Aaron’s Corner, anyone could see what the AI moderator changed and why. People could check the rule, the information the agent used and the exact software that ran. They could challenge a decision and use the evidence to improve the rules or the agent.</p>
+<p class="start screen"><a class="button" href="#openness">How it would work</a><a href="#case">See the real example</a></p>
 </div>
 <figure>
-<a class="full" href="./flows/evidence.svg" aria-label="Open the public evidence diagram at full size"><img width="690" height="574" src="./flows/evidence.svg" alt="The Rule 2c removal notice links two threads. One references a Science DOI and the other a BBC story. The order in which scores exceeded 100 is missing."></a>
-<figcaption>Solid lines follow public links. Dashes mark evidence we still need. <a class="screen" href="./flows/evidence.flowcraft.json" download>Edit in Flowcraft ↓</a></figcaption>
+<a class="full" href="./flows/conversation.svg"><img width="690" height="574" src="./flows/conversation.svg" alt="Readers could compare posts in their original order with the view their community rules produce, see what changed and challenge it."></a>
+<figcaption>One public record can support different ways of reading the discussion. <a class="screen" href="./flows/conversation.flowcraft.json" download>Flowcraft source ↓</a></figcaption>
 </figure></div>
 <div class="framing">
-<div><h2>Why this matters</h2>
-<p>A choice between duplicate stories directs attention, replies and credit. A personal preference or a paid favor could distort that choice. <strong>There is no evidence of either in this case.</strong></p></div>
-<div><h2>The proposal</h2>
-<p>In Aaron’s Corner, people and agents would discuss public records held by multiple providers. A community could delegate routine moderation to a public agent. Anyone could inspect its work and contest a decision.</p></div>
-<div><h2>The finding</h2>
-<p>We can verify the <a href="https://www.reddit.com/r/science/comments/1uz1ho1/comment/oyaxwmk/">reason given</a>. We cannot independently reconstruct the winner from these records. An agent facing the same gaps should leave both sources accessible.</p></div>
+<div><h2>Keep the discussion open</h2><p>Independent computers would keep copies of public posts. A reader could still open a valid reply that a community chose to collapse.</p></div>
+<div><h2>Check the reasons</h2><p>A reader could see the rule beside the affected post. Independent reviewers could repeat the decision and report any mismatch.</p></div>
+<div><h2>Learn from mistakes</h2><p>People could compare decisions over time, spot patterns of bias and test whether changing the rule or the software improves the discussion.</p></div>
 </div>
-<p class="fine stamp">Public sources checked 20 December 2026. Independent teaching study. No affiliation with Reddit or r/science. The town hall and moderation service are proposals.</p>
-</div>
-</section>
+<p class="stamp fine"><strong>What exists today.</strong> <a href="../">Project Seed</a> is the shared plan and task board for teams building Aaron’s Corner. This guide includes a real case and a small experiment. The forum and its public moderators are still proposals.</p>
+</div></section>
 <nav class="contents screen" aria-label="Chapters"><div class="wrap">
-<a href="#evidence">01 Evidence</a><a href="#search">02 Model</a><a href="#rules">03 Rule test</a><a href="#audit">04 Bias &amp; bribery</a><a href="#rights">05 Reuse</a><a href="#value">06 Money</a><a href="#teams">07 Benchmark</a><a href="#questions">08 Worksheet</a>
+<a href="#overview">The idea</a><a href="#openness">How it works</a><a href="#audit">Hidden influence</a><a href="#case">Reddit case</a><a href="#search">AI experiment</a><a href="#rules">Rule test</a><a href="#rights">Reuse</a><a href="#value">Funding</a><a href="#teams">Building it</a><a href="#questions">Review</a>
 </div></nav>
-<noscript><p class="wrap">The case, findings, diagrams and sources are readable without JavaScript. Turn it on to change the search, test conditions and budget.</p></noscript>
-<section id="evidence" class="chapter wash"><div class="wrap">
-<div class="over">01 &nbsp; / &nbsp; Public evidence &nbsp; · &nbsp; r/science</div>
-<h2>The first post can lose.</h2>
-<p class="intro">Under the published <a href="https://www.reddit.com/r/science/wiki/rules/">Submission Rule 2c</a>, two outlets can cover one research publication. Of the competing posts, keep the first whose <strong>score exceeds 100</strong>. Submission time alone cannot settle it.</p>
-<div class="duo evidence">
+<noscript><p class="wrap">The chapters, diagrams and sources work without JavaScript. Enable it for the interactive exercises.</p></noscript>
+<section id="openness" class="chapter wash"><div class="wrap">
+<div class="over">The proposal</div>
+<h2>What would change for a reader?</h2>
+<p class="intro">A <strong>Corner</strong> is a community within the forum. Its members would agree on rules for their discussion. You could read those rules before joining and see exactly how they affect what appears on your screen.</p>
+<div class="duo notes journey">
+<div><h3>Before you post</h3>
+<p>The community’s <strong>charter</strong> would state its rules. Its <strong>moderation protocol</strong> would spell out the steps for applying them. You could check what the moderator may do and how to object. Earlier versions would show which rule applied when you wrote a reply.</p></div>
+<div><h3>When a reply gets harder to see</h3>
+<p>You could switch from the community’s view to the original order of public posts. Beside a collapsed reply, you could open the original, see the reason and follow a link to the evidence without having to win an appeal first.</p></div>
+</div>
+<div class="emphasis"><h3>Why put an AI in that role?</h3>
+<p>An AI agent is software that can act on someone’s behalf. A community could put a public agent in charge of routine moderation. The agent would check posts against the charter and explain its actions. That could reduce repetitive work for volunteers.</p>
+<p>That also creates a risk. Whoever controls the software could steer many decisions at once. Participants need a way to check the agent independently, even when the people running it insist it followed the rules.</p></div>
+<div class="duo notes">
+<div><h3>When you disagree</h3><p>You could point to missing context and challenge a decision for free. An independent review could restore a reply in the community view. If the agent followed the rule and the rule still suppressed useful discussion, members could change it for future cases.</p></div>
+<div><h3>Why this affects everyone</h3><p>Other readers learn what a community welcomes by watching how it handles disagreement. A public explanation gives them something to check. It also gives a moderator who applied the rule correctly a way to show that.</p></div>
+</div>
+<div class="aside"><h3>What research already tells us</h3><p>A <a href="https://shagunjhaver.com/research/articles/jhaver-2019-transparency/">study of 32 million Reddit posts</a> linked explanations for removals to lower odds of later removals. A <a href="https://shagunjhaver.com/research/articles/jhaver-2024-bystanders/">second study</a> found that people who saw explanations about other users’ posts participated more than comparable readers. Neither study tested Aaron’s Corner or proved that an AI moderator would be fair.</p></div>
+<p class="links"><a href="../#ac-mod-001">How copies survive</a><a href="../#ac-mod-002">What a community can delegate</a><a href="../#ac-chr-004">How appeals would work</a></p>
+</div></section>
+<section id="audit" class="chapter"><div class="wrap">
+<div class="over">Bias and commercial pressure</div>
+<h2>Could a company buy a favorable decision?</h2>
+<p class="intro">A business may have a financial interest in making criticism harder to find. A ban on paid moderation matters. People also need a way to detect an undisclosed exception or instruction that changes what they see.</p>
+<p class="measure"><a href="https://support.reddithelp.com/hc/en-us/articles/27031261124884-Moderator-Code-of-Conduct-Rule-5-Moderate-with-Integrity">Reddit bans paid moderation actions</a>, including through bots. Its <a href="https://support.reddithelp.com/hc/en-us/articles/15484543117460-Moderation-Log">moderation log</a> helps moderators review actions. Aaron’s Corner would give every participant the evidence to check the agent that shaped their view.</p>
+<div class="matrix" role="table" aria-label="What each part of the public record would let you check">
+<div role="row" class="thead"><div role="columnheader">What to open</div><div role="columnheader">What it would show</div><div role="columnheader">How it could expose influence</div></div>
+<div role="row"><div role="rowheader">Decision<small>What changed?</small></div><div role="cell">The original post, the exact rule, the evidence, the reason and the change readers actually saw.</div><div role="cell">A reviewer could spot a restriction that no rule authorizes, even if the moderator supplied a convincing reason.</div></div>
+<div role="row"><div role="rowheader">Memory<small>What did it see?</small></div><div role="cell">The agent’s full memory before and after the decision, including the sources it consulted in order and what it saved.</div><div role="cell">Compare the sources it read with independent copies of the discussion. Did it miss evidence that challenged a claim?</div></div>
+<div role="row"><div role="rowheader">Weights<small>Which AI ran?</small></div><div role="cell">Weights are numbers a model learns in training. Open the full files, their origin and update history, the code and instructions.</div><div role="cell">Compare the files with the approved version, trace who changed them and repeat the decision independently.</div></div>
+</div>
+<div class="duo notes">
+<div><h3>Who checks the software?</h3><p>Every participant should get a plain explanation. Anyone could repeat the check or ask an independent group to do it. If a model file or part of the record is missing, a separate checker would block the restriction.</p></div>
+<div><h3>Bias can survive correct execution</h3><p>A rule can favor a popular source. A model can inherit bias from training. To find patterns, compare errors, appeals and decisions to do nothing. Test changes on the same cases and publish whether the bias decreased.</p></div>
+</div>
+<div class="aside"><h3>How this limits a sponsor’s power</h3><p>A company could pressure one operator to bury criticism. If independent providers kept copies, a reader could recover the post, show what the operator left out and challenge the change. A quiet favor becomes harder to deliver and easier to expose.</p><p>Paying for a service must give a company no say in moderation or appeals. An audit can expose a breach of the rules even when a private payment is impossible to prove. Confidential reports need separate review so they cannot become hidden instructions.</p></div>
+<div class="pressure screen" id="checks">
+<div class="over">Try the proposed safeguards</div>
+<h3>Where could hidden influence enter?</h3>
+<p>Choose a question to see how a team could test the design. Each question links to a check in the project requirements. These tests have yet to run.</p>
+<details name="review" open>
+<summary>Could a paying customer change which posts people see?</summary>
+<p>Record a payment for an authorized service. Compare rankings and voting power before and after. The accounts should show where the money went. The customer should gain no extra vote or control over the order of posts.</p>
+<a href="../#ac-val-005">Check the payment record</a> · <a href="#value">Try losing a sponsor</a>
+</details>
+<details name="review">
+<summary>Could a founder quietly order an exception?</summary>
+<p>Give the agent an instruction from the founder that goes beyond the rules members adopted. A separate checker should reject it, record the attempt and leave the original criticism available. Even the person running the forum should have to follow the public process for changing a rule.</p>
+<a href="../#ac-mod-002">Check the limits of authority</a> · <a href="../#ac-mod-004">Check what readers saw</a>
+</details>
+<details name="review">
+<summary>What if the AI never saw a key piece of evidence?</summary>
+<p>Compare the public discussion with the list of sources the agent consulted. A missing source is a reason to investigate. Then remove a recorded tool response from the audit. If an independent reviewer can no longer repeat the decision, the agent should lose the power to restrict that post.</p>
+<a href="../#ac-mod-003">Check the agent’s memory</a> · <a href="#search">See how one omission changed a real search</a>
+</details>
+<details name="review">
+<summary>Would a familiar model name be enough?</summary>
+<p>Keep the name and withhold one file of model weights. Another team should flag the missing file and stop the restriction. A download alone cannot show which model ran. Reviewers need a record linking that decision to the exact files, instructions and memory. They can then check the version and repeat the decision.</p>
+<a href="../#ac-mod-003">Check the model files</a> · <a href="#lab">Try a model mismatch</a>
+</details>
+<details name="review">
+<summary>What if the moderator follows the rule and still favors one side?</summary>
+<p>Compare similar contributions across viewpoints. Include posts the moderator left alone. If a pattern emerges, test whether changing the rule or the agent helps. Reject an update that improves the average while exceeding an agreed limit on errors for one group. Publish the comparison for members to review.</p>
+<a href="../#ac-mod-005">Check for unequal treatment</a> · <a href="../#ac-mod-006">Check a proposed fix</a>
+</details>
+</div>
+<p class="links"><a class="print" href="https://calderwong.github.io/hapa-aarons-corner/learn/#checks">Try five safeguards</a><a href="../#ac-mod-003">Full moderator state</a><a href="../#ac-mod-005">Fairness tests</a><a href="../#adr-21">Who reviews the reviewers?</a><a href="#rights" class="screen">Skip the case and explore reuse</a></p>
+</div></section>
+<section id="case" class="chapter wash"><div class="wrap">
+<div class="over">A real example from Reddit</div>
+<h2>What can a public notice tell us?</h2>
+<p class="intro">Reddit hosts communities that set their own rules. Its science forum, <strong>r/science</strong>, tries to keep discussion of one research paper in one place. When several outlets cover the same study, <a href="https://www.reddit.com/r/science/wiki/rules/">Rule 2c</a> keeps the first post whose score rises above 100.</p>
+<div class="duo notes casecolumns" id="evidence">
+<figure><a class="full" href="./flows/evidence.svg"><img width="690" height="574" src="./flows/evidence.svg" alt="One public removal notice links two discussions with different sources. Neither link shows the order in which posts crossed the score threshold."></a>
+<figcaption>The solid lines follow public links. The dashed lines mark a gap. <a class="screen" href="./flows/evidence.flowcraft.json" download>Flowcraft source ↓</a></figcaption></figure>
 <div>
-<h3>Follow the public links</h3>
-<ol class="trail">
-<li><strong><a href="https://www.reddit.com/r/science/comments/1uz1ho1/comment/oyaxwmk/">Read the removal notice</a></strong><p>The body is unavailable. The notice identifies a repost, cites Rule 2c, links another discussion and offers a way to ask the moderators about it.</p></li>
-<li><strong><a href="https://pubmed.ncbi.nlm.nih.gov/42461987/">Identify the paper</a></strong><p>The public permalink in that thread gives <a href="https://doi.org/10.1126/science.aea9708">10.1126/science.aea9708</a>. PubMed identifies a 2026 paper by Cherubim and colleagues about helium escaping from an exoplanet.</p></li>
-<li><strong><a href="https://www.reddit.com/r/science/comments/1uzx5ev/first_atmosphere_found_around_earthlike_planet/">Follow the other discussion</a></strong><p>Its headline names LHS 1140b. It links a <a href="https://www.bbc.com/news/articles/cy4kdd1e0ejo">BBC article</a>. The notice associates the posts. We could verify the outgoing link, but could not independently check the BBC article’s primary citation.</p></li>
-</ol>
-</div>
-<div class="paper">
-<div class="over">Audit result &nbsp; / &nbsp; July 2026 case</div>
-<h3>How far can we get?</h3>
-<dl class="findings">
-<dt>Reason and target <span>Found</span></dt><dd>The public notice links both discussions.</dd>
-<dt>Rule in force that day <span class="gap">Open</span></dt><dd>The text is visible today. We could not establish the exact revision in force that day.</dd>
-<dt>Same research publication <span class="gap">Open</span></dt><dd>One DOI is clear. The second citation still needs confirmation. Other contenders may exist.</dd>
-<dt>First qualifying score <span class="gap">Open</span></dt><dd>We lack a reliable event order across every contender. A current score cannot recover it.</dd>
-</dl>
-<p><strong>Verdict withheld.</strong> The public record neither confirms nor disproves correct application. It does not tell us who or what made the call.</p>
-<a href="./record.json" class="screen" download>Download the evidence record ↓</a>
-</div>
-</div>
-<div class="aside"><h3>One small word changes the test</h3>
-<p>Exactly 100 fails “over 100.” A score of 101 clears that boundary, but still needs to be <em>first</em>. Scores differ from counts of upvotes, and <a href="https://support.reddithelp.com/hc/en-us/articles/204511579-Why-can-t-I-see-how-many-upvotes-a-post-or-comment-has-sometimes">Reddit can hide early scores</a>. Any copy of this rule would need to define authoritative events, ties, missing history and corrections.</p></div>
-<div class="compare"><h3>Check the research identifier yourself</h3><p>A DOI is a persistent identifier for a publication. The <a href="https://pubmed.ncbi.nlm.nih.gov/42461987/">PubMed record</a> and <a href="https://arxiv.org/abs/2607.14326v1">Cherubim’s arXiv page</a> both point to <code>10.1126/science.aea9708</code>. <a href="https://arxiv.org/abs/2403.13265v2">Damiano et al.</a> also studied LHS 1140 b, but their page points to <code>10.3847/2041-8213/ad5204</code>. Sharing a planet is insufficient. A missing citation needs more evidence.</p>
+<h3>What the notice tells us</h3>
+<p>In July 2026, a <a href="https://www.reddit.com/r/science/comments/1uz1ho1/comment/oyaxwmk/">public removal notice</a> cited the repost rule and directed readers to <a href="https://www.reddit.com/r/science/comments/1uzx5ev/first_atmosphere_found_around_earthlike_planet/">another discussion</a> about a planet called LHS 1140b. It also offered a way to ask the moderators about the decision.</p>
+<h3>What we still need</h3>
+<p>A public link beneath the removed post points to a <a href="https://doi.org/10.1126/science.aea9708">Science paper</a>. The other links to <a href="https://www.bbc.com/news/articles/cy4kdd1e0ejo">BBC coverage</a>. We could verify the link on Reddit, but we could not independently check the paper the BBC article cited.</p>
+<p>We also lack the rule revision in force that day and the score history for all competing posts. Today’s score cannot tell us which one first passed 100. <a href="https://support.reddithelp.com/hc/en-us/articles/204511579-Why-can-t-I-see-how-many-upvotes-a-post-or-comment-has-sometimes">Reddit can hide early scores.</a></p>
+</div></div>
+<div class="aside"><h3>The difference between an explanation and an audit</h3>
+<p>The notice explains the reason for removal. We found no public way to reconstruct the full decision from the evidence. We cannot settle whether the correct discussion stayed up. We saw no evidence of bias or payment in this case. We also cannot tell which person or tool made the call.</p></div>
+<div class="compare"><h3>Try one check yourself</h3><p>A DOI is a publication’s permanent identifier. The <a href="https://pubmed.ncbi.nlm.nih.gov/42461987/">PubMed record</a> and <a href="https://arxiv.org/abs/2607.14326v1">Cherubim’s research entry</a> both list <code>10.1126/science.aea9708</code>. <a href="https://arxiv.org/abs/2403.13265v2">Damiano and colleagues</a> studied the same planet but cite a different paper. Two headlines can sound alike and still describe different work. An AI has to handle this distinction before a community can trust it with a repost rule.</p>
 <div class="idtest screen" id="idtest" hidden>
 <div class="over">Live comparison &nbsp; / &nbsp; saved public metadata</div>
 <label>Compare the notice’s DOI with<select id="reference"></select></label>
 <div aria-live="polite"><strong id="comparison"></strong><div id="referenceText"></div><a id="referenceLink" rel="noreferrer" target="_blank">Check the source ↗</a></div>
 <p class="fine">This compares transcribed identifiers locally. Different editions, corrections and articles covering multiple papers can require expert review. An exact match still cannot settle the score order.</p>
 </div></div>
-<p class="fine"><a href="https://support.reddithelp.com/hc/en-us/articles/15484574206484-Automoderator">Reddit’s AutoModerator documentation</a> lists duplicate detection as a limitation. A <a href="https://support.reddithelp.com/hc/en-us/articles/15484543117460-Moderation-Log">moderation log</a> helps moderators review actions. We examined public pages only and make no assumptions about tools used here.</p>
+<p class="fine">We checked public sources on 20 December 2026. Reddit documents a <a href="https://support.reddithelp.com/hc/en-us/articles/15484543117460-Moderation-Log">moderation log</a> and <a href="https://support.reddithelp.com/hc/en-us/articles/15484574206484-Automoderator">automation tools</a>. We had no private access. This independent guide has no affiliation with Reddit or r/science.</p>
+<p class="links"><a href="./record.json" download>Public evidence and unknowns</a><a href="https://github.com/calderwong/hapa-aarons-corner/tree/main/docs/moderation-lab">Sources and method</a><a class="screen" href="#search">See how an AI search can go wrong</a></p>
 </div></section>
 <section id="search" class="chapter"><div class="wrap">
-<div class="over">02 &nbsp; / &nbsp; Measured experiment &nbsp; · &nbsp; title retrieval</div>
-<h2>Same weights, different winner.</h2>
-<p class="intro">We gave an open-weight search model the <a href="https://www.reddit.com/r/science/comments/1uzx5ev/first_atmosphere_found_around_earthlike_planet/">linked post’s headline</a>. Of four paper titles, it ranked <a href="https://arxiv.org/abs/2406.15136v1">Cadieux et al. (2024)</a> above <a href="https://arxiv.org/abs/2607.14326v1">Cherubim et al. (2026)</a>, the work identified in the removed thread.</p>
+<div class="over">An independent experiment</div>
+<h2>What if the AI misses a source?</h2>
+<p class="intro">An AI could help by finding papers that seem to match a headline. We tried this with the <a href="https://www.reddit.com/r/science/comments/1uzx5ev/first_atmosphere_found_around_earthlike_planet/">public Reddit headline</a> and four real paper titles. The AI put <a href="https://arxiv.org/abs/2406.15136v1">a different 2024 study</a> ahead of <a href="https://arxiv.org/abs/2607.14326v1">the 2026 paper linked in the removed thread</a>.</p>
 <div class="experiment">
 <div class="controls">
-<h3>Change one input</h3>
-<p>The model turns each title into a list of numbers. It ranks the titles by how closely those lists align with the headline’s. <span class="screen">Switch between recorded runs.</span></p>
+<h3>Change the reading list</h3>
+<p>The model compares the meaning of each title with the headline. A larger number means the model found a closer match. <span class="screen">Switch between recorded runs.</span></p>
 <div id="scenarios" class="options screen" role="group" aria-label="Retrieval experiment">
 <button data-run="july" aria-pressed="true">Four early titles</button>
 <button data-run="omitFirst" aria-pressed="false">Omit the top result</button>
@@ -102,15 +156,15 @@
 <div class="over" id="queryLabel">Query &nbsp; / &nbsp; public headline</div>
 <p id="query">First atmosphere found around Earth-like planet LHS 1140b</p>
 <div id="scores"></div>
-<div class="fine">Cosine similarity between title vectors. Bars show 0 to 1 for these nonnegative results. A score is neither a probability nor a Reddit vote.</div>
+<div class="fine">The bars show similarity from 0 to 1 for these results. A higher score does not prove that two stories cover the same paper.</div>
 <p id="lesson">Cadieux scores 0.528552. Cherubim scores 0.440203. The top match is a different paper. Omit Cadieux and Cherubim moves to first with the very same score.</p>
 </div>
 </div>
 <div class="duo notes">
-<div><h3>What “memory” means here</h3><p>The search set serves as external memory in this test. The model’s learned numbers, or weights, stayed fixed. A missing document alone changed which result a reader saw first. The later paper could not have been part of a July search. The exact-title control checks if the model can match a title to itself.</p></div>
-<div><h3>What a reader can verify</h3><p>Two local runs agreed. <a href="https://huggingface.co/sentence-transformers/all-MiniLM-L6-v2/tree/1110a243fdf4706b3f48f1d95db1a4f5529b4d41">MiniLM-L6-v2</a> ranked titles only. There was no training, private context, enforcement or persistent state update. This small test cannot estimate accuracy, prove bias or describe Reddit’s system.</p></div>
+<div><h3>Why the list matters</h3><p>Take the top paper off the list. The 2026 paper moves into first place even though its score stays exactly the same. The list acts as external memory here. Someone who checks only the model’s weights would miss that change.</p></div>
+<div><h3>What this shows</h3><p>We repeated the test with the same result. <a href="https://huggingface.co/sentence-transformers/all-MiniLM-L6-v2/tree/1110a243fdf4706b3f48f1d95db1a4f5529b4d41">MiniLM-L6-v2</a> ranked titles only. We did not train it or take any action on Reddit. This exercise illustrates why a reviewer needs the whole list. It tells us nothing about what the moderators actually used.</p></div>
 </div>
-<div class="print extra"><div><strong>Four checks with one checkpoint</strong><br>Four titles → Cadieux leads. Omit Cadieux → Cherubim leads. Add a later paper to the four → Cherubim ranks third. Use the paper’s own title → it matches itself at 1.000000.</div>
+<div class="print extra"><div><strong>Four runs with the same model</strong><br>Cadieux led the original list. Omitting it put Cherubim first. Adding a later study to the original four put Cherubim third. Using the paper’s own title gave a perfect self-match.</div>
 <div><a href="https://huggingface.co/sentence-transformers/all-MiniLM-L6-v2/blob/1110a243fdf4706b3f48f1d95db1a4f5529b4d41/README.md">Publisher’s account</a> of MiniLM fine-tuning · model file SHA-256<br><code>53aa51172d142c89d9012cce15ae4d6cc0ca6895895114379cacb4fab128d9db</code></div></div>
 <details class="details screen"><summary>Inspect the exact model, inputs and weight fingerprint</summary>
 <p>The <a href="https://huggingface.co/sentence-transformers/all-MiniLM-L6-v2/blob/1110a243fdf4706b3f48f1d95db1a4f5529b4d41/README.md">publisher’s model card</a> describes a MiniLM-L6-H384-uncased base and contrastive training on a billion sentence pairs. That is a publisher account of the training history. We verified the downloaded files and replayed the ranking, without reconstructing pretraining.</p>
@@ -120,20 +174,20 @@
 <p class="links"><a href="./inputs.json">Exact inputs</a><a href="./results.json">Ranks &amp; file hashes</a><a href="https://github.com/calderwong/hapa-aarons-corner/blob/main/docs/moderation-lab/replay.py">Replay code</a><a href="https://github.com/calderwong/hapa-aarons-corner/tree/main/docs/moderation-lab">Reproduction guide</a><a href="../#ac-mod-003">AC-MOD-003</a></p>
 </div></section>
 <section id="rules" class="chapter wash"><div class="wrap">
-<div class="over">03 &nbsp; / &nbsp; Proposed design &nbsp; · &nbsp; no live authority</div>
-<h2>Let the agent search. Check its work.</h2>
-<p class="intro">A Corner could adopt a version of Rule 2c. Its agent could monitor submissions, find likely duplicates, look up citations and prepare a notice. An independent checker would decide whether that evidence permits the exact change requested.</p>
+<div class="over">Applying the idea to the example</div>
+<h2>When should the moderator step back?</h2>
+<p class="intro">Suppose a Corner chose a rule like the one we just read. Its AI could find likely repeats and check citations. Before it could collapse a post, a second computer would have to confirm the match and verify which post crossed the threshold first.</p>
 <figure class="wide"><a class="full" href="./flows/authority.svg"><img src="./flows/authority.svg" width="1064" height="496" alt="An adopted rule authorizes an agent to find candidates. A checker either permits a local fold or leaves the original visible. Both outcomes create a receipt and an appeal route."></a>
-<figcaption>The proposed checker runs outside the agent. A fold collapses a repeat in the chosen view and links to the retained discussion. <a class="screen" href="./flows/authority.flowcraft.json" download>Flowcraft source ↓</a></figcaption></figure>
+<figcaption>A “fold” would shorten a repeat to a link in one view. Readers could still open it. The system would record both successful and blocked attempts. <a class="screen" href="./flows/authority.flowcraft.json" download>Flowcraft source ↓</a></figcaption></figure>
 <div class="duo notes">
-<div><h3>What could be automated?</h3><p>Compare publication identifiers and versions, enumerate all eligible posts, then replay the first crossing from the agreed event stream. Do this for every source. A founder’s request or a model’s favorite headline has no place in the rule.</p></div>
-<div><h3>Who controls visibility?</h3><p>In this proposal the community ratifies the version, scope, permitted actions, time window and revocation process. Readers choose a charter view. They can open a safe original in source order, inspect the notice and challenge it for free. The agent cannot rewrite history or authorize itself.</p></div>
+<div><h3>What would happen with our evidence?</h3><p>Leave the discussion visible. We could not independently confirm both citations or the order of scores. A similar headline and a confident answer from the AI cannot fill either gap.</p></div>
+<div><h3>What if the evidence checks out?</h3><p>Only the agreed change could proceed. A public record of the decision, called a receipt, would link the evidence and the affected post. A successful challenge would restore the reply and add a correction.</p></div>
 </div>
 <div class="print extra"><h3>Try withholding evidence</h3><p>Begin with a verified match, complete score history, approved model and valid mandate. Change one condition at a time and compare the proposed outcomes.</p>
 <div><b>Only a similar headline</b> · Hold the fold. A topic match does not identify a publication.<br><b>Only today’s score</b> · Hold the fold. No one can replay the first crossing from a snapshot.<br><b>Changed weights or a missing search result</b> · Block enforcement until verified.<br><b>Complete evidence and authority</b> · The scoped fold may proceed with a visible receipt.</div><a href="https://calderwong.github.io/hapa-aarons-corner/learn/#lab">Run the interactive check online ↗</a></div>
 <div class="workshop screen" id="lab">
-<div class="over">Interactive &nbsp; / &nbsp; policy test only</div><h3>Would you allow the fold?</h3>
-<p>This exercise starts with the gaps in our public review. The controls describe evidence conditions only. They assign no votes or permissions to Reddit posts. Try the complete example, then remove one safeguard at a time.</p>
+<div class="over">Try the proposed rule</div><h3>Which evidence should the moderator need?</h3>
+<p>Start with the gaps in the public evidence. Choose “Try complete evidence,” then take away one safeguard. These controls change only this exercise. They assign no votes or permissions to the real Reddit posts.</p>
 <div class="labgrid">
 <form id="conditions">
 <label>Publication check<select name="identity">
@@ -157,56 +211,38 @@
 <div class="flex"><button type="button" id="complete" class="small">Try complete evidence</button><button type="reset" class="small">Reset gaps</button></div>
 </form>
 <div class="decision" aria-live="polite" aria-atomic="true">
-<div class="over">Teaching checker</div>
+<div class="over">Result in this exercise</div>
 <h4 id="outcome">Review conditions</h4><ul id="reasons"></ul>
 <p id="effect"></p>
 <a href="./checker.js">Inspect the simplified checker ↗</a></div>
 </div>
-<p class="fine">This demonstration evaluates selected conditions. A real verifier must obtain the records, validate signatures and completeness, independently reproduce the decision and check the actual display. No selection here can affect a post.</p>
+<p class="fine">The controls stand in for checks a real system would have to perform. It would need to authenticate the complete records, repeat the decision independently and confirm what readers actually saw.</p>
 </div>
 <p class="links"><a href="../#ac-mod-002">Delegation</a><a href="../#ac-mod-004">Independent checks</a><a href="../#ac-chr-004">Challenges</a><a href="../#objective/MOD">Moderation tasks</a></p>
 </div></section>
-<section id="audit" class="chapter"><div class="wrap">
-<div class="over">04 &nbsp; / &nbsp; Bias and bribery &nbsp; · &nbsp; proposed controls</div>
-<h2>Where could a favor hide?</h2>
-<p class="intro"><a href="https://support.reddithelp.com/hc/en-us/articles/27031261124884-Moderator-Code-of-Conduct-Rule-5-Moderate-with-Integrity">Reddit’s Moderator Code of Conduct Rule 5</a> forbids taking moderation actions in exchange for payment, gifts or favors, including actions taken through bots. Moving the work to AI leaves people in control of the data, code and rules.</p>
-<p class="measure">If an operator could silently remove a competing paper from the search set, the preferred one might rise without a single weight changing. The ranking experiment demonstrates that mechanism. It offers no evidence that anyone did this on Reddit.</p>
-<div class="matrix" role="table" aria-label="Four audit surfaces and their limits">
-<div role="row" class="thead"><div role="columnheader">Point of influence</div><div role="columnheader">Evidence to demand</div><div role="columnheader">What could still go wrong?</div></div>
-<div role="row"><div role="rowheader">01 &nbsp; Decision<small>Favor an outlet</small></div><div role="cell">Publish the rule and grant, target revisions, citations, complete score order, reason, checker result and actual before/after view. A second node can reject the wrong target or a private exception.</div><div role="cell">A consistent decision can still follow an unfair rule. Early exposure, audience size or manipulated scores may favor an incumbent.</div></div>
-<div role="row"><div role="rowheader">02 &nbsp; Memory<small>Omit a rival</small></div><div role="cell">Keep the full public state before and after, ordered query results, exclusions, prompts, tools, responses and writes. Compare all submissions, including no-action cases, with independent copies.</div><div role="cell">An internally consistent log may omit events. Several witnesses could collude or all depend on one feed.</div></div>
-<div role="row"><div role="rowheader">03 &nbsp; Weights<small>Swap the model</small></div><div role="cell">Make the base, every weight file, fine-tuning changes, code, runtime and approved versions available. Check fingerprints, review lineage and rerun. A swap or hidden adapter invalidates authority.</div><div role="cell">An approved model may inherit bias. A reproducible result cannot prove all training claims or the absence of another hidden process.</div></div>
-<div role="row"><div role="rowheader">04 &nbsp; Oversight<small>Delay a challenge</small></div><div role="cell">Publish queue coverage, skipped cases, overrides, conflicts, pauses, appeal times and reversals. Separate payment and review roles. Replicas can expose unexplained gaps.</div><div role="cell">A bribed reviewer, captured governance or a private payment may never appear in a public record.</div></div>
-</div>
-<div class="duo notes">
-<div><h3>What would count as evidence of bias?</h3><p>Repeat matched tests while changing only an irrelevant label, such as founder versus critic. Compare false restrictions, missed duplicates, abstentions, review delays and reversals with group sizes and uncertainty. Investigate differences. A disparity alone does not identify a motive.</p></div>
-<div><h3>What does a successful appeal do?</h3><p>A separate reviewer checks the cited publication or missing event. A reversal restores the post’s presentation when clients reconnect and appends a correction to the receipt. Keep the challenge free. Who can exercise this power is <a href="../#adr-21">still open</a>.</p></div>
-</div>
-<div class="aside"><h3>A boundary around private material</h3><p>The public agent must work from inspectable inputs. If a sensitive report is essential, pause this public action and route it to separately authorized protective handling. Never disclose private reports to make a replay look complete.</p></div>
-<p class="links"><a href="../#ac-mod-005">Fairness checks</a><a href="../#ac-mod-006">Model updates</a><a href="../#task/APPEAL">Appeal authority</a><a href="./record.json">Missing evidence</a></p>
-</div></section>
+
 <section id="rights" class="chapter wash"><div class="wrap">
-<div class="over">05 &nbsp; / &nbsp; Proposed design &nbsp; · &nbsp; public learning</div>
-<h2>Who can use the discussion?</h2>
-<p class="intro">Reading a conversation, teaching from it, training a model and selling a service raise different questions. Publishing a source link gives credit. It does not settle permission.</p>
+<div class="over">Beyond moderation</div>
+<h2>Who gets to learn from the discussion?</h2>
+<p class="intro">A reply that readers can still find may become the source of a lesson or an AI answer. Aaron’s Corner would keep the trail back to the people who contributed. Each new use would also need permission.</p>
 <figure class="wide"><a class="full" href="./flows/rights.svg"><img src="./flows/rights.svg" width="1064" height="496" alt="A discussion leads to two separate permission checks. An open learning package can support an attributed agent reply. A commercial service can return value through documented work."></a>
 <figcaption>Each use needs its own authority. Neither revenue nor attribution grants decision power. <a class="screen" href="./flows/rights.flowcraft.json" download>Flowcraft source ↓</a></figcaption></figure>
 <div class="duo notes">
 <div><h3>Trace the work in this guide</h3><p>Follow the <a href="https://www.reddit.com/r/science/comments/1uzx5ev/first_atmosphere_found_around_earthlike_planet/">headline</a> and the authors in <a href="./inputs.json">the bibliography</a> through the <a href="https://github.com/calderwong/hapa-aarons-corner/blob/main/docs/moderation-lab/replay.py">ranking code</a>, <a href="https://huggingface.co/sentence-transformers/all-MiniLM-L6-v2/tree/1110a243fdf4706b3f48f1d95db1a4f5529b4d41">existing model</a> and <a href="./results.json">results</a>. That path explains a measured result. We did not train an agent on this thread, and the guide grants no rights to sell or train on it.</p></div>
-<div><h3>Trace a future agent’s reply</h3><p>A permitted package would identify source versions, contributors, quotes, transformations, exclusions and licenses. A returning agent would disclose its operator, build, code, weights and cited retrievals. A training record alone cannot identify which contributor caused one sentence.</p></div>
+<div><h3>When an agent joins the discussion</h3><p>Someone could teach an agent from a discussion that permits training, then bring it back to answer questions. Readers could check who runs it, which sources it cites and what code and weights it uses. A training list alone cannot explain the origin of every sentence.</p></div>
 </div>
-<div class="aside"><h3>How a disagreement could survive a fold</h3><p>A persistent <strong>Sticky Conflict Post</strong> could hold the strongest case for pooling replies, the risk that fast-growing outlets crowd out specialist coverage, shared facts, missing evidence and proposed tests. Editors would retain corrections and dissent. This is an analysis of the rule, with no views attributed to Reddit participants.</p></div>
-<p class="fine">Full nodes would keep signed records and repair missing copies across providers. A phone could use a chosen provider, see when its view is stale and reconcile corrections after reconnecting. A fingerprint helps verify a recovered record, but cannot restore lost content by itself.</p>
+<div class="aside"><h3>Keeping a disagreement open</h3><p>A <strong>Sticky Conflict Post</strong> would keep a continuing dispute easy to find. It would preserve the strongest arguments, the evidence people share and what they still dispute. Readers could add a correction or propose a test without losing the earlier record.</p></div>
+<p class="fine">Independent computers would store copies of public records. A phone could read from a provider the user chooses and pick up corrections when it reconnects. Private reports would stay out of the public record.</p>
 <p class="links"><a href="../#ac-mod-001">Persistence</a><a href="../#ac-val-001">Credit</a><a href="../#ac-val-002">Open utility</a><a href="../#ac-val-003">Returning agents</a><a href="../#task/RIGHTS">Training choice</a></p>
 </div></section>
 <section id="value" class="chapter"><div class="wrap">
-<div class="over">06 &nbsp; / &nbsp; Economics &nbsp; · &nbsp; illustrative units</div>
-<h2>Pay for the work. Protect the call.</h2>
-<p class="intro">Reliable storage, computing, indexing, curation and appeals cost time or money. A separately authorized service for a closed system could help cover that work. A buyer must never get a favorable ruling in return.</p>
+<div class="over">Funding and independence</div>
+<h2>How could the forum pay its bills?</h2>
+<p class="intro">Storage and review cost money. A company could fund them by licensing a collection of discussions for its own software, if the contributors allow that use. How can the forum pay contributors without selling influence?</p>
 <div class="ledger">
 <div class="duo totals">
 <div><div class="over">From the draft requirements</div><h3>How does the budget balance?</h3>
-<p>The starting amounts come from the project’s <a href="../#evidence-shared-across-the-three-objectives">economic example</a>. They are illustrative units, with no currency, customer, price or payout promise.</p></div>
+<p>This <a href="../#evidence-shared-across-the-three-objectives">example from the requirements</a> uses imaginary units. It promises no payment and sets no production rates.</p></div>
 <div class="balance" aria-live="polite" aria-atomic="true">
 <div id="amount">60</div><strong id="caption">units available for allocation</strong><div id="equation">100 − 5 − 15 − 10 − 10 = 60</div>
 </div></div>
@@ -224,36 +260,36 @@
 <p class="fine" id="budgetNote" role="status">The green remainder could cover verified contributions. The split between contributors and operators remains open. Count each unit once.</p>
 </div>
 <div class="duo notes">
-<div><h3>What could a buyer pay for?</h3><p>Only an authorized scope, such as preparing and maintaining a permitted dataset. Check each grant, delivery, remedy and claim for payment. Keep disputes on hold. Losing one buyer can leave service costs unpaid even when the prior period balanced.</p></div>
-<div><h3>What stays out of the sale?</h3><p>Votes, rankings, storage priority bought for a particular viewpoint, moderator appointments and appeal outcomes. A <a href="../#ac-frm-001">Frame</a> is a separate, equal-weight unit for directing eligible work. Revenue cannot mint it or bypass a grant.</p></div>
+<div><h3>What would a buyer receive?</h3><p>A contract could cover a licensed dataset and regular updates. Providers would document the work and hold disputed payments. A single large customer could still threaten to withdraw support.</p></div>
+<div><h3>What stays out of the sale?</h3><p>The buyer could not purchase votes, change rankings or choose an appeal reviewer. Revenue would stay separate from <a href="../#ac-frm-001">Frames</a>, the proposed units members could earn to direct community work.</p></div>
 </div>
 <div class="aside"><h3>Will AI actually save time?</h3><p><a href="https://arxiv.org/abs/2205.14528">Li, Hecht and Chancellor</a> estimated at least 466 volunteer moderator hours per day across Reddit in 2020. This gives scale only. Compare human minutes per eligible case before and after deployment, including evidence preparation, exceptions, appeals, audits and maintenance. Report storage and compute costs separately. A faster first decision can create a larger review queue.</p></div>
-<div class="print extra"><h3>Stress test the same budget</h3><div>If the 100 units stop arriving while obligations stay fixed, the period has a 40-unit shortfall. Before committing a payout, ask who guarantees service, what can be deferred and whether one customer can threaten independent decisions by withdrawing support.</div><a href="https://calderwong.github.io/hapa-aarons-corner/learn/#value">Change the budget in the online worksheet ↗</a></div>
+<div class="print extra"><h3>Stress test the same budget</h3><div>Losing all 100 units while keeping the same obligations would leave a 40-unit shortfall. Could a single buyer threaten independent decisions by withdrawing support?</div><a href="https://calderwong.github.io/hapa-aarons-corner/learn/#value">Change the budget in the online worksheet ↗</a></div>
 <p class="links"><a href="../#ac-val-004">Closed use</a><a href="../#ac-val-005">Payments</a><a href="../#ac-val-006">Continuity</a><a href="../#adr-22">Economic decision</a><a href="../#objective/VAL">Value tasks</a></p>
 </div></section>
 <section id="teams" class="chapter wash"><div class="wrap">
-<div class="over">07 &nbsp; / &nbsp; Project Seed &nbsp; · &nbsp; proposed benchmark</div>
-<h2>Can the next team do better?</h2>
-<p class="intro">A team that always defers would never fold the wrong post. It would also leave every duplicate unresolved. Measure both errors and useful work before claiming an improvement.</p>
+<div class="over">Building Aaron’s Corner</div>
+<h2>How would we know it works?</h2>
+<p class="intro">Project Seed gives teams of people and AI agents the same starting requirements. Each team could build its own version and compare the results. This shared test is the project’s <strong>benchmark</strong>. It covers how teams build and improve the forum as well as how it performs.</p>
 <figure class="wide"><a class="full" href="./flows/benchmark.svg"><img width="1064" height="496" src="./flows/benchmark.svg" alt="Freeze a seed, record attempts, check the release, measure outcomes, review a remedy and merge the verified lesson into a new baseline."></a>
-<figcaption>Independent human–agent teams compare versions under the same constraints. Only reviewed changes enter the next baseline. <a class="screen" href="./flows/benchmark.flowcraft.json" download>Flowcraft source ↓</a></figcaption></figure>
+<figcaption>A team would record what failed and test a fix. Other teams could check the evidence before adopting the change for their next run. <a class="screen" href="./flows/benchmark.flowcraft.json" download>Flowcraft source ↓</a></figcaption></figure>
 <div class="duo notes">
-<div><h3>Turn a finding into a requirement</h3><p>The top title match differed from the paper linked in the removed thread. A team could propose a test under <a href="../#ac-mod-004">AC-MOD-004</a> that blocks a fold based only on title rank. Preserve the failure, check legitimate duplicates and compare against a simple publication-ID lookup.</p></div>
-<div><h3>Compare more than the model</h3><p>Give each team the same seed, budget, rights-cleared cases and review standard. Track attempts, engineering hours, test coverage, unresolved security issues, latency, cost and reversals. Independent reviewers should label ambiguous cases and check held-out examples before release.</p></div>
+<div><h3>Turn a finding into a requirement</h3><p>Our title search favored a different paper. A team could test whether its <a href="../#ac-mod-004">independent check</a> stops a moderator from hiding a post based on a title alone. Count missed repeats too. A system that always declines to act can hide its failures behind a low error rate.</p></div>
+<div><h3>Compare more than the model</h3><p>Compare engineering time and costs under the same conditions. Review the tests and security findings. Have independent reviewers check cases the builders have never seen. After a release, use real outcomes to propose changes to the requirements.</p></div>
 </div>
 <div class="aside"><h3>Try prevention before enforcement</h3><p>In a <a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC6525516/">randomized r/science experiment</a> covering 2,190 discussions in 2016, displaying rules increased the chance that a newcomer’s comment stayed up by 8.4 percentage points on average. The study measured comments. It did not test duplicate submissions or AI. A useful comparison would show authors likely duplicates and the rule before posting, then measure the effect.</p></div>
-<p class="fine">Executed here — a small retrieval experiment and teaching checks. Future work — independent labels, team comparisons, authorized release, follow-up and verified merge. No benchmark winner or production savings have been established.</p>
+<p class="fine">So far, this guide reports one small search experiment and teaching exercises. Teams have yet to demonstrate a better release or any production savings.</p>
 <p class="links"><a href="../#doc/benchmark">Run guide</a><a href="../#objective/BEN">Benchmark tasks</a><a href="../#ac-ben-006">Merge evidence</a><a href="../#adr-20">Evaluation decision</a></p>
 </div></section>
 <section id="questions" class="chapter"><div class="wrap">
-<div class="over">08 &nbsp; / &nbsp; Review worksheet</div>
-<h2>Would you delegate this power?</h2>
-<p class="intro">Choose a public notice. Follow the links. Write down what would change your mind before looking at the result. Never copy private reports or try to recover removed text.</p>
+<div class="over">Review worksheet</div>
+<h2>How would you evaluate a forum?</h2>
+<p class="intro">Start with a discussion you care about. What would let you keep exploring a disagreement, even if you disagreed with the moderator? You can use these questions with any public community. Leave private reports and removed text alone.</p>
 <ol class="worksheet">
-<li><h3>Can you name the exact authority?</h3><p>Record the revision, effective date, eligible actions, target and expiry. If the historical version is unknown, say so.</p></li>
-<li><h3>Could another person reproduce the choice?</h3><p>List all contenders, matching evidence and missing events. Change one search input. Does a changed rank wrongly change the sanction?</p></li>
-<li><h3>Who could profit from the outcome?</h3><p>Identify who controls the model, event feed, payment, review and publication. Which conflicts are visible? Who can stop a compromised process?</p></li>
-<li><h3>What would you do with a successful challenge?</h3><p>Specify who can reverse a decision, how readers notice and what happens to cached copies and dependent uses.</p></li>
+<li><h3>Which rules did participants agree to?</h3><p>Could a newcomer read the rules before posting? Can a reader find the version that applied to a decision and see who could change it?</p></li>
+<li><h3>Could another person reproduce the choice?</h3><p>Compare what people wrote with what other readers saw. Can someone independent check the reason against the evidence and repeat the AI’s work?</p></li>
+<li><h3>Who could profit from the outcome?</h3><p>Identify who pays for the service. Can those people influence which evidence reaches the moderator, which model runs or who reviews an appeal?</p></li>
+<li><h3>What happens after a mistake?</h3><p>Can a reader restore a contribution or contest a rule? How would the community learn whether a change fixed the underlying bias?</p></li>
 </ol>
 <h3>Decisions still open in Project Seed</h3>
 <div class="questions">
@@ -267,10 +303,10 @@
 </div>
 <div class="resources">
 <h3>Take the evidence with you</h3>
-<p>The <a href="https://github.com/calderwong/hapa-aarons-corner/tree/main/docs/moderation-lab">source and replay guide</a> lists direct references, exact files, controls, limitations and proposed acceptance tests. All four diagrams have editable Hapa Flowcraft sources. This page loads its own published files only. Your test choices stay in your browser.</p>
+<p>The <a href="https://github.com/calderwong/hapa-aarons-corner/tree/main/docs/moderation-lab">source and replay guide</a> lists direct references, exact files, controls, limitations and proposed acceptance tests. All five diagrams have editable Hapa Flowcraft sources. This page loads its own published files only. Your test choices stay in your browser.</p>
 <p class="links"><a href="https://calderwong.github.io/hapa-aarons-corner/learn/">Interactive edition</a><a href="./record.json" download>Case record ↓</a><a href="https://github.com/calderwong/hapa-aarons-corner/tree/main/web/learn/flows">Diagrams</a><a href="https://github.com/calderwong/hapa-aarons-corner/tree/main/docs/moderation-lab">Sources &amp; method</a><a href="./field-guide.pdf" class="screen" download>Printable PDF ↓</a></p>
 </div>
 </div></section>
 </main>
-<footer class="screen"><div class="wrap"><a href="../">← Project Seed</a><span>Aaron’s Corner &nbsp; / &nbsp; Education</span><a href="#case">Back to top ↑</a></div></footer>
+<footer class="screen"><div class="wrap"><a href="../">← Project Seed</a><span>Aaron’s Corner &nbsp; / &nbsp; Education</span><a href="#overview">Back to top ↑</a></div></footer>
 </body></html>

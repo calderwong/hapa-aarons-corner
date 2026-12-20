@@ -51,6 +51,14 @@ for(let gross=0;gross<=250;gross++){
   const {items,net}=budget({...start,gross})
   assert.equal(items.reduce((a,b)=>a+b,0)+Math.min(0,net),gross)
 }
+const chapters=[...guide.matchAll(/<section id="([^"]+)" class="chapter/g)].map(m=>m[1])
+assert.deepEqual(chapters,['overview','openness','audit','case','search','rules','rights','value','teams','questions'])
+const overview=guide.slice(guide.indexOf('<main>'),guide.indexOf('</section>'))
+assert.match(overview,/Aaron’s Corner is a proposed global forum/)
+assert.doesNotMatch(overview,/r\/science|Rule 2c|LHS 1140b/)
+assert.equal(guide.match(/<details name="review"/g).length,5)
+assert(guide.indexOf('id="checks"')<guide.indexOf('id="case"'))
+assert.equal([...learningAssets.keys()].filter(p=>p.endsWith('.flowcraft.json')).length,5)
 const ids=[...guide.matchAll(/ id="([^"]+)"/g)].map(m=>m[1])
 assert.equal(ids.length,new Set(ids).size)
 for(const [,href] of guide.matchAll(/href="([^"]+)"/g)){
@@ -75,4 +83,4 @@ for(const [file] of learningAssets){
 }
 assert.throws(()=>learningFile('learn/../../.git/config'))
 assert.equal(get('field-guide.pdf').subarray(0,5).toString(),'%PDF-')
-console.log('PASS guide references, 4 DOI comparisons, retrieval provenance, 240 policy combinations, budget conservation and 4 Flowcraft sources')
+console.log('PASS guide references, 4 DOI comparisons, retrieval provenance, 240 policy combinations, budget conservation and 5 Flowcraft sources')

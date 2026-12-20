@@ -1,0 +1,151 @@
+{
+  "format": "flowcraft",
+  "version": 6,
+  "id": "conversation",
+  "title": "What readers could see",
+  "description": "The proposed forum would keep a public record of the discussion and let readers choose how a community presents it. Readers could compare the two and challenge changes.",
+  "nodes": [
+    {
+      "id": "conversation",
+      "type": "data",
+      "label": "PEOPLE AND AI AGENTS\nA public discussion\nQuestions, replies and corrections",
+      "notes": "A Corner is a community where people and AI agents can discuss a subject under rules participants agree to.",
+      "x": 119,
+      "y": 66,
+      "w": 452,
+      "h": 116,
+      "color": "teal",
+      "status": "none"
+    },
+    {
+      "id": "record",
+      "type": "database",
+      "label": "THE RECORD\nWhat people said\nPosts in their original order",
+      "notes": "Independent computers keep copies of public records. Readers can retrieve a valid original even when their chosen view collapses it.",
+      "x": 24,
+      "y": 239,
+      "w": 304,
+      "h": 118,
+      "color": "blue",
+      "status": "none"
+    },
+    {
+      "id": "view",
+      "type": "process",
+      "label": "THE COMMUNITY VIEW\nWhat readers see\nThe agreed rules apply",
+      "notes": "An authorized AI applies the rules of the reader’s chosen community view. A separate check must approve any restriction.",
+      "x": 362,
+      "y": 239,
+      "w": 304,
+      "h": 118,
+      "color": "teal",
+      "status": "none"
+    },
+    {
+      "id": "reader",
+      "type": "terminal",
+      "label": "THE READER\nSee what changed and why\nInspect the evidence or challenge it",
+      "notes": "Anyone can compare the two versions and check the rule, the agent and the information it used. A correction preserves the earlier decision.",
+      "x": 122,
+      "y": 423,
+      "w": 446,
+      "h": 122,
+      "color": "amber",
+      "status": "none"
+    }
+  ],
+  "edges": [
+    {
+      "id": "conversation-record",
+      "from": "conversation",
+      "to": "record",
+      "fromPort": "left",
+      "toPort": "top",
+      "label": "",
+      "color": "teal",
+      "dashed": false
+    },
+    {
+      "id": "conversation-view",
+      "from": "conversation",
+      "to": "view",
+      "fromPort": "right",
+      "toPort": "top",
+      "label": "",
+      "color": "teal",
+      "dashed": false
+    },
+    {
+      "id": "record-reader",
+      "from": "record",
+      "to": "reader",
+      "fromPort": "bottom",
+      "toPort": "left",
+      "label": "",
+      "color": "teal",
+      "dashed": false
+    },
+    {
+      "id": "view-reader",
+      "from": "view",
+      "to": "reader",
+      "fromPort": "bottom",
+      "toPort": "right",
+      "label": "",
+      "color": "teal",
+      "dashed": false
+    }
+  ],
+  "assets": [],
+  "lighting": {
+    "nodes": {
+      "mode": "solid",
+      "colorMode": "palette",
+      "color": "#35e5ff",
+      "color2": "#b77cff",
+      "intensity": 60,
+      "spread": 10,
+      "width": 1.6,
+      "min": 35,
+      "max": 100,
+      "speed": 0.6,
+      "duty": 50,
+      "phase": 0
+    },
+    "edges": {
+      "mode": "pulse",
+      "colorMode": "custom",
+      "color": "#35e5ff",
+      "color2": "#b77cff",
+      "intensity": 65,
+      "spread": 9,
+      "width": 1.8,
+      "min": 35,
+      "max": 100,
+      "speed": 0.6,
+      "duty": 50,
+      "phase": 0
+    }
+  },
+  "voice": {
+    "playback": "click"
+  },
+  "space": {
+    "mode": "2d",
+    "yaw": -28,
+    "pitch": 32,
+    "zoom": 1,
+    "panX": 0,
+    "panY": 0,
+    "focusX": 0,
+    "focusY": 0,
+    "focusZ": 0,
+    "depth": 24,
+    "grid": true
+  },
+  "view": {
+    "x": 0,
+    "y": 0,
+    "k": 1
+  }
+}
