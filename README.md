@@ -4,10 +4,10 @@ Repository-linked Kanban and development strategies. **Read-only published proje
 
 [Source repository](https://github.com/calderwong/hapa-aarons-corner) · [Structured board](board.json) · [Portable viewer](board.html)
 
-Source last updated: **2026-12-20T20:19:29.710Z**. Published by the existing Overwatch owner after changes; GitHub refresh is required. Offline/paused owners cannot publish newer events.
+Source last updated: **2026-12-20T20:32:03.693Z**. Published by the existing Overwatch owner after changes; GitHub refresh is required. Offline/paused owners cannot publish newer events.
 
-Owner: `hapa-overwatch-kanban` · 369 events · last event `evt_1797797969710_f01240c3`.
-Source SHA-256: `f323b8d3581dc897faeb800dc1abef7c70e0366a7a2943100bc778eec05c7f4f`. Private log/history and local evidence are intentionally omitted. Git commits retain publication history; these hashes are commitments, not public evidence of private content.
+Owner: `hapa-overwatch-kanban` · 371 events · last event `evt_1797798723693_aaece6af`.
+Source SHA-256: `e94173898655695e0b72738147d24b2a3886917b6b0d1a3c17c32a6a876ca71f`. Private log/history and local evidence are intentionally omitted. Git commits retain publication history; these hashes are commitments, not public evidence of private content.
 
 ## Kanban
 
@@ -390,11 +390,11 @@ Source SHA-256: `f323b8d3581dc897faeb800dc1abef7c70e0366a7a2943100bc778eec05c7f4
 | --- | --- | --- |
 
 
-### In progress (1)
+### In progress (0)
 
 | Task | Tracks | Prerequisites still open |
 | --- | --- | --- |
-| [ac-c92ac189-3cb3-4693-9db4-ade31047e869](#ac-c92ac189-3cb3-4693-9db4-ade31047e869) Project Seed · ship the linked requirements reader | delivery | — |
+
 
 ### Blocked (0)
 
@@ -408,11 +408,11 @@ Source SHA-256: `f323b8d3581dc897faeb800dc1abef7c70e0366a7a2943100bc778eec05c7f4
 | --- | --- | --- |
 
 
-### Done (0)
+### Done (1)
 
 | Task | Tracks | Prerequisites still open |
 | --- | --- | --- |
-
+| [ac-c92ac189-3cb3-4693-9db4-ade31047e869](#ac-c92ac189-3cb3-4693-9db4-ade31047e869) Project Seed · ship the linked requirements reader | delivery | — |
 
 ## Proposed development strategies
 
@@ -6656,17 +6656,17 @@ Last task event: `evt_1797797969710_f01240c3` · Codex · 2026-12-20T20:19:29.71
 
 ### ac-c92ac189-3cb3-4693-9db4-ade31047e869
 
-**Project Seed · ship the linked requirements reader** · in_progress · Codex
+**Project Seed · ship the linked requirements reader** · done · Codex
 
 Owner repository calderwong/hapa-aarons-corner #1504790625. Branch codex/project-seed from 8ec32c700228fb2771bcc8481765da09a306633b. Hapa standards and original requirements checked. Bind a single main board and prove status readback.
 
-Next: Register the document tasks, implement reader and verify live and offline states.
+Next: Recheck the mappings and reader on each approved source revision.
 
 - Verify all AC and proposal mappings, browser reader and state changes, board audit and private remote.
 
 
 
-Verification: not recorded · 0 private evidence references. 
+Verification: passed · 5 private evidence references. Reader delivery only. Verified 369 task mappings, Markdown source digest, all chapter badges, live and fallback state, session and navigation, private board publication and Quest Keeper coverage. No forum feature or user decision accepted.
 
-Last task event: `evt_1797797890322_b7e7eb2e` · Codex · 2026-12-20T20:18:10.321Z.
+Last task event: `evt_1797798723693_aaece6af` · Codex · 2026-12-20T20:32:03.693Z.
 
