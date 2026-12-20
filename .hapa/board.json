@@ -1,0 +1,13 @@
+{
+  "schema":"hapa.repository-board-policy/v1",
+  "node":"hapa-aarons-corner","project":"hapa-app-hapa-aarons-corner",
+  "owner":"hapa-overwatch-kanban","overview":"hapa-quest-keeper",
+  "repository":"calderwong/hapa-aarons-corner","repositoryId":1504790625,
+  "visibility":"private","branch":"hapa-board",
+  "projection":"hapa.repository-board/v1","workflow":"hapa.work-tracks/v1",
+  "url":"https://github.com/calderwong/hapa-aarons-corner/tree/hapa-board",
+  "live":"http://127.0.0.1:5181/?project=hapa-app-hapa-aarons-corner",
+  "updateMode":"Overwatch private publisher on changed source, read-only GitHub projection",
+  "document":"docs/Aarons_Corner_Full_Requirements_2026-12-20.md",
+  "digest":"b72d15404cb2e912c349623020f9f467f3eab7c7c40d1733cb21dbc89fe81744"
+}
