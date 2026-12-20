@@ -1,0 +1,9 @@
+{
+  "id":"hapa-aarons-corner","name":"Aaron’s Corner · Project Seed","stage":"working local prototype",
+  "repository":"calderwong/hapa-aarons-corner","repository_id":1504790625,"visibility":"private",
+  "default_host":"127.0.0.1","default_port":8787,
+  "capabilities":["health","capabilities","requirements","board","task","io","docs"],
+  "board":{"project_id":"hapa-app-hapa-aarons-corner","binding":".hapa/board.json","owner":"hapa-overwatch-kanban","overview":"hapa-quest-keeper"},
+  "standard":"hapa-standard.json","requirements":"docs/Aarons_Corner_Full_Requirements_2026-12-20.md","entry":"scripts/server.mjs",
+  "docs":["README.md","AGENTS.md","docs/HAPA_NODE.md","docs/OPERATIONS.md","docs/UPSTREAM_PROVENANCE.md"]
+}

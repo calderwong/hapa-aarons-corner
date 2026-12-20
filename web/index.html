@@ -1,0 +1,38 @@
+<!doctype html>
+<html lang="en"><head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Aaron’s Corner · Project Seed</title><link rel="stylesheet" href="/style.css">
+<script src="/vendor/marked.js" defer></script><script src="/vendor/purify.js" defer></script><script src="/app.js" defer></script>
+</head><body>
+<header>
+<button id="menu" aria-label="Open navigation">☰</button>
+<a class="brand" href="#aarons-corner"><svg width="36" height="36" viewBox="0 0 40 40" aria-hidden="true"><rect width="40" height="40" fill="#1d5044" rx="11"/><path fill="#ecf1cc" d="M19 25C8 25 7 17 7 13q13 0 12 12m2-5Q19 6 33 7q0 12-12 13"/><path d="M20 32V18" stroke="#ecf1cc" stroke-width="2"/></svg>Project Seed</a>
+<nav><a href="#aarons-corner" id="reader">Reader</a><a href="#board" id="work">Tasks <span id="count"></span></a><a href="#docs" id="docs">Docs</a></nav>
+<div class="right"><span id="mode" role="status">Connecting…</span><button id="refresh" aria-label="Refresh board" title="Refresh board">↻</button>
+<a class="repo" href="https://github.com/calderwong/hapa-aarons-corner" target="_blank" rel="noreferrer">GitHub ↗</a></div>
+</header>
+<div id="layout">
+<aside id="left"><label class="search"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><circle cx="10" cy="10" r="7"/><path d="m15 15 6 6"/></svg><input id="query" type="search" placeholder="Search or jump to ID" aria-label="Search requirements, tasks and text"><kbd>/</kbd></label><div id="nav"></div></aside>
+<main><div id="notice" role="status"></div><div id="page"><p>Opening the requirements…</p></div></main>
+<aside id="right"><div id="stats"></div><div id="insight"></div><details id="io"><summary>I/O activity</summary><div id="log"></div></details></aside>
+</div>
+<dialog id="detail"><form method="dialog"><button aria-label="Close" class="close">×</button></form><div id="record"></div></dialog>
+<template id="cover">
+<div class="cover"><div><div class="label">HAPA &nbsp; / &nbsp; PROJECT SEED</div><h1>Aaron’s<br>Corner</h1><div class="edition">Functional &amp; technical requirements</div><div class="date">20 DEC 2026 &nbsp; · &nbsp; PRIVATE DRAFT</div></div>
+<svg viewBox="0 0 260 255" aria-hidden="true"><defs>
+<pattern id="stipple" width="6" height="6" patternUnits="userSpaceOnUse"><circle cx="3" cy="3" r="1" fill="#174539" opacity=".35"/></pattern>
+<pattern id="hatch" width="7" height="7" patternUnits="userSpaceOnUse" patternTransform="rotate(22)"><path d="M0 0V7" stroke="#f9f1d5" stroke-width="2"/></pattern>
+</defs>
+<circle cx="160" cy="105" r="73" fill="#e58054"/><circle cx="160" cy="105" r="65" fill="url(#stipple)"/>
+<path d="M1 185Q71 118 160 160Q210 180 270 128V260H1" fill="#9eaf84"/>
+<path d="M2 185Q71 118 160 160Q210 180 270 128V260H2" fill="url(#hatch)"/>
+<path d="M0 217Q76 155 163 181Q236 195 270 153V260H0" fill="#245948"/>
+<path d="M55 260Q103 164 260 202V260" fill="#153e36"/>
+<g fill="none" stroke="#233f32" stroke-width="4"><path d="M123 220Q129 141 105 79M120 142Q123 110 161 88"/></g>
+<path d="M116 117Q57 118 49 53Q108 59 116 117" fill="#204936"/><path d="M122 134Q129 56 208 64Q197 128 122 134" fill="#163d34"/>
+<path d="M57 64L113 112M130 126L196 73" stroke="#d2d49b" stroke-width="2"/>
+<path d="M11 195Q82 200 125 224Q175 191 236 187L230 233Q168 229 126 248Q75 230 12 239Z" fill="#f7efd5" stroke="#133c34" stroke-width="3"/>
+<path d="M25 182Q81 183 125 220Q168 179 224 174L220 218Q169 216 125 240Q78 217 27 227Z" fill="#fff8df" stroke="#204836" stroke-width="2"/>
+<path fill="none" d="M125 221V240M28 191Q74 191 116 220M216 184Q175 184 134 218M36 207Q78 207 115 229M212 199Q169 201 136 228" stroke="#849972" stroke-width="1.5"/>
+</svg></div></template>
+</body></html>
