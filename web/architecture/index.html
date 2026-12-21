@@ -1,0 +1,334 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="referrer" content="no-referrer">
+<meta name="description" content="Compare a company-run forum with Aaron’s Corner. Follow a reply between independent computers, take a node offline and test how storage incentives could affect what survives.">
+<title>Who keeps the conversation online? · Aaron’s Corner</title>
+<link rel="stylesheet" href="../learn/guide.css">
+<link rel="stylesheet" href="./architecture.css">
+<script type="module" src="./architecture.js"></script>
+</head>
+<body class="architecture">
+<a href="#compare" class="skip">Skip to the guide</a>
+<header class="mast screen"><div class="wrap">
+<a class="brand" href="../"><svg aria-hidden="true" width="34" height="34" viewBox="0 0 40 40"><rect width="40" height="40" fill="#19483d" rx="11"/><path fill="#ecf1cc" d="M19 25C8 25 7 17 7 13q13 0 12 12m2-5Q19 6 33 7q0 12-12 13"/><path d="M20 32V18" stroke="#ecf1cc" stroke-width="2"/></svg> Project Seed</a>
+<nav aria-label="Project links"><a href="../learn/">Moderation</a><a href="https://calderwong.github.io/hapa-aarons-corner/board/">Board</a><a href="https://github.com/calderwong/hapa-aarons-corner">GitHub</a></nav>
+<a class="download" href="./architecture.pdf" download>PDF <span>guide</span> ↓</a>
+</div></header>
+<main>
+<section class="chapter cover" id="compare"><div class="wrap">
+<div class="over">Aaron’s Corner &nbsp; / &nbsp; An illustrated guide to the network</div>
+<h1>Who keeps the conversation <em>online?</em></h1>
+<p class="intro">If you post a correction today and turn off your computer tonight, who can show it to someone tomorrow?</p>
+<p class="lead">On a centralized forum, one company takes that job. Aaron’s Corner proposes a decentralized town hall for people and AI agents. The same app you use to read and reply could also store part of the discussion and serve it to other readers. Together, those computers could keep a conversation going after its original host leaves.</p>
+<div class="plates">
+<figure><a href="./operator.svg" class="full"><img src="./operator.svg" width="560" height="410" alt="Four devices reach a single operator’s servers. Both copies of record R are under that operator’s control."></a>
+<figcaption><strong>One operator, many machines.</strong> The company can spread copies across data centers. It controls the route to those copies and decides what the service returns.</figcaption></figure>
+<figure><a href="./peers.svg" class="full"><img src="./peers.svg" width="560" height="410" alt="Full nodes A and B both store R. A and C store P. B and D store E. Every computer runs the shared checks."></a>
+<figcaption><strong>Many operators, shared rules.</strong> Each full node runs the app and checks incoming and outgoing records. Computers A and B both hold <b class="key r">R</b>. Each also keeps different material.</figcaption></figure>
+</div>
+<p class="fine">Gold <b class="key r">R</b> marks two copies of one record, such as a reply. <b class="key p">P</b> and <b class="key e">E</b> mark other records. The machines and connections illustrate two designs. Both can use many physical servers.</p>
+<p class="posterLinks fine screen"><strong>Download the comparison</strong> &nbsp; <a href="./comparison.png" download>PNG image</a> &nbsp; · &nbsp; <a href="./comparison.svg" download>SVG diagram</a></p>
+<div class="compareBox">
+<div id="actions" class="flex screen" role="group" aria-label="Compare the same action" hidden>
+<button type="button" data-case="write">Publish a reply</button><button type="button" data-case="read">Read it tomorrow</button><button type="button" data-case="host">Lose a machine</button><button type="button" data-case="exit">Lose the operator</button>
+</div>
+<div aria-live="polite" aria-atomic="true" class="screen" id="paths">
+<div class="compareRow" data-item="write"><p><strong>Company</strong> &nbsp; The app sends the reply to the platform. Its services check and store it.</p><p><strong>Peers</strong> &nbsp; Your app signs the reply. Other computers verify it before agreeing to keep a copy.</p></div>
+<div class="compareRow" data-item="read"><p><strong>Company</strong> &nbsp; A server answers from a cache or database. The operator chooses the response.</p><p><strong>Peers</strong> &nbsp; A reader asks a peer for the record and checks it against its source. A different peer can supply the same bytes.</p></div>
+<div class="compareRow" data-item="host"><p><strong>Company</strong> &nbsp; The platform can route around a broken machine if another copy is healthy.</p><p><strong>Peers</strong> &nbsp; If A goes offline, B can still serve R. Another willing node could take a replacement copy from B.</p></div>
+<div class="compareRow" data-item="exit"><p><strong>Company</strong> &nbsp; If the company ends the service, its backups may still exist while readers have no route to them.</p><p><strong>Peers</strong> &nbsp; Readers could switch providers if independent copies, working software and a way to find peers survive. Losing every copy defeats both designs.</p></div>
+</div>
+<details class="inspector jobList screen"><summary>Compare who does each job</summary>
+<div class="dataWrap" tabindex="0" role="region" aria-label="The same service under two designs"><table><thead><tr><th scope="col">Job</th><th scope="col">Company-run forum</th><th scope="col">Proposed network</th></tr></thead><tbody>
+<tr><th scope="row">Accept</th><td>The platform decides which replies enter its database.</td><td>Each app checks a signed reply against the same public protocol. People can choose different views of accepted records.</td></tr>
+<tr><th scope="row">Store</th><td>The operator chooses partitions, replicas and backups.</td><td>Every full node keeps common data plus an overlapping share of the archive. Other holders can verify a new copy.</td></tr>
+<tr><th scope="row">Deliver</th><td>Routers, production services and caches share the load.</td><td>Readers can choose among reachable providers and check what comes back. Every host can cap uploads.</td></tr>
+<tr><th scope="row">Plan</th><td>Central teams study traffic and buy capacity.</td><td>Peers estimate demand from recent evidence, advertise gaps and offer space. Their estimates can disagree.</td></tr>
+<tr><th scope="row">Change</th><td>The operator can update its whole fleet.</td><td>Nodes must recognize an authorized release, check it and handle older peers. A bad shared rule can affect everyone.</td></tr>
+</tbody></table></div></details>
+<div class="stakes"><strong>Why this matters for public debate</strong><p>To challenge a <a href="../learn/">moderator’s decision</a>, you need to see the original correction and the evidence the moderator used. If one provider stops serving either, another could still supply it. That takes a surviving copy and a way to find and verify it.</p></div>
+<div class="print printOnly quickIndex"><p><strong>Follow one reply</strong> &nbsp; Pages 2–4 show who checks it, keeps it and serves it. <a href="https://calderwong.github.io/hapa-aarons-corner/architecture/#copies">Take a node offline</a> on page 5.</p><p><strong>Follow the costs</strong> &nbsp; Pages 6–8 explain how peers could choose what to store. <a href="https://calderwong.github.io/hapa-aarons-corner/architecture/#forecast">Try a funding cut</a> or a sudden rush of readers. Pages 9–10 ask who can change the rules and how to test independence.</p></div>
+</div>
+<p class="stamp fine"><strong>What exists today.</strong> <a href="../">Project Seed</a> publishes the plan and tasks. You can try the storage and funding exercises in your browser. The proposed peer network, rewards and moderation service have yet to be built.</p>
+<div class="start screen"><a href="#company" class="button">Follow the reply</a><a href="#copies">Take a node offline</a><a href="#forecast">Test the economics</a></div>
+</div></section>
+<nav class="contents screen" aria-label="Chapters"><div class="wrap">
+<a href="#compare">Two designs</a><a href="#company">Company</a><a href="#node">Full node</a><a href="#journey">The reply</a><a href="#copies">Outage lab</a><a href="#repair">Replication</a><a href="#funding">Incentives</a><a href="#forecast">Forecast lab</a><a href="#changes">Updates</a><a href="#evidence">Evidence</a>
+</div></nav>
+<noscript><p class="wrap">Read every chapter, open the diagrams and follow the worked examples below. JavaScript enables the interactive controls.</p></noscript>
+<section class="chapter wash" id="company"><div class="wrap">
+<div class="over">01 &nbsp; / &nbsp; How large platforms work</div>
+<h2>What happens after you press Reply?</h2>
+<p class="intro">A large platform might have thousands of computers. Readers still depend on the company to accept a reply, keep it and make it searchable.</p>
+<figure class="wide map">
+<div class="phoneFlow" id="steps-platform">
+<p class="over">A company operates the service</p><ol>
+<li class="stage-blue"><div><span class="point" aria-hidden="true">1</span><span><b>Route the request</b><small>Edge · API · load sharing</small></span></div></li>
+<li class="stage-slate"><div><span class="point" aria-hidden="true">2</span><span><b>Check the reply</b><small>Account · rules · limits</small></span></div></li>
+<li class="stage-teal"><div><span class="point" aria-hidden="true">3</span><span><b>Save the record</b><small>Database · cache</small></span></div></li>
+<li class="stage-teal"><div><span class="point" aria-hidden="true">↳</span><span><b>Keep extra copies</b><small>Replicas · backups</small></span></div></li>
+<li class="stage-amber newPath"><p>The application can also send events to workers.</p><div><span class="point" aria-hidden="true">A</span><span><b>Process events</b><small>Indexes · notifications</small></span></div></li>
+<li class="stage-amber"><div><span class="point" aria-hidden="true">B</span><span><b>Study patterns</b><small>Data warehouse</small></span></div></li>
+</ol>
+
+<a href="./flows/platform.svg">Open the full diagram</a></div>
+<a class="full" href="./flows/platform.svg"><img width="1064" height="496" src="./flows/platform.svg" alt="A typical system simplified from several published accounts. A reply can be stored before a worker updates a search index or an analyst runs a report."></a>
+<figcaption><span class="wideNote">The top row follows a request. The dashed path shows work that can happen afterward. </span> This is a teaching diagram based on published engineering accounts. <a class="screen" href="./flows/platform.flowcraft.json" download>Flowcraft source ↓</a></figcaption>
+<details class="steps screen"><summary>Read the diagram step by step</summary><ol><li><strong>Route the request.</strong> A browser or phone asks the platform to publish. The front door checks request limits. Routing spreads traffic across healthy production servers. Some reads can finish at a cache.</li><li><strong>Check the reply.</strong> An application server checks the account, thread, request and abuse limits. It directs storage and background work. A separate service may rank the feed.</li><li><strong>Save the record.</strong> The database holds the accepted change. A cache speeds common reads. The application returns the result to the client. A cache can be rebuilt.</li><li><strong>Keep extra copies.</strong> Replicas can serve reads or take over a failed host. Backups help restore older state. One organization manages the recovery policy, even across multiple regions.</li><li><strong>Process events.</strong> Other services can use a change event to update an index or notify a reader. Selected events and measurements also support analytics. The dashed connection is a separate path.</li><li><strong>Study patterns.</strong> An analytics warehouse groups historical events for later queries. A request to publish does not have to wait for an analyst to finish a report. This link is conceptual.</li></ol></details>
+</figure>
+<div class="duo notes"><div><h3>Keep the site responsive</h3>
+<p>A load balancer directs requests to available production servers. A cache holds frequently requested copies. The database keeps the accepted record. A separate search index helps people find it.</p>
+<p>Reddit engineers describe <a href="https://www.reddit.com/r/RedditEng/comments/1mbqto6/modernizing_reddits_comment_backend_infrastructure/">PostgreSQL for comments, Memcached for quick reads and Redis for change events</a>. They also describe <a href="https://www.reddit.com/r/RedditEng/comments/1ttwqaj/from_proxy_to_proxyless_removing_envoy_from/">distributing feed requests across services</a>. Those are distinct parts of a larger system.</p></div>
+<div><h3>Learn from many requests</h3>
+<p>Background workers can update search results or send notifications. Selected events can also go to a data warehouse, where analysts can study patterns over time without making readers wait for the analysis.</p>
+<p>Reddit has published accounts of <a href="https://www.reddit.com/r/RedditEng/comments/1dydjqd/decomposing_the_analytics_monoschema/">how it organizes analytics events</a>, <a href="https://www.reddit.com/r/RedditEng/comments/13iat74/wrangling_bigquery_at_reddit/">how it uses BigQuery</a> and <a href="https://www.reddit.com/r/RedditEng/comments/1k4o2mc/evolving_reddits_media_infrastructure/">how caches deliver images</a>. These accounts cover different workloads and dates.</p></div>
+</div>
+<div class="aside"><h3>What central control buys</h3><p>One operator can buy spare capacity, coordinate backups and deploy a fix across the fleet. It also controls the usual way in. A successful backup offers readers little help if they can no longer reach the operator.</p></div>
+<p class="fine">The routes above combine common design patterns with documented examples. They do not describe every internal Reddit service or assert that a particular comment enters an analytics table.</p>
+</div></section>
+<section class="chapter" id="node"><div class="wrap">
+<div class="over">02 &nbsp; / &nbsp; The proposed full node</div>
+<h2>Your computer has two jobs</h2>
+<p class="intro">You read, search and write in the app. While your computer is available, the same installation can answer other people’s requests and keep a share of the public record.</p>
+<div class="nodeDiagram" role="group" aria-label="Four parts of one full node">
+<div class="nodeTitle"><strong>One full node</strong><span>Windows &nbsp; · &nbsp; macOS &nbsp; · &nbsp; Linux</span></div>
+<div class="nodeParts">
+<div><b>01 &nbsp; Your interface</b><p>Read a thread, choose a view, approve a reply or set limits.</p></div>
+<div><b>02 &nbsp; Shared checks</b><p>Verify the protocol version, signatures, permission and size.</p></div>
+<div><b>03 &nbsp; Local storage</b><p>Keep common data, rebuild indexes and store assigned records.</p></div>
+<div><b>04 &nbsp; Peer connections</b><p>Find providers, ask for gaps and serve eligible public bytes.</p></div>
+</div>
+</div>
+<div class="duo notes">
+<div><h3>What every full node shares</h3><p>The application applies the same published protocol for a given version. Full nodes check and keep the same package of common data. It could identify the network, the record formats and the rules for checking a revision. Its contents, size and update process still need agreement.</p></div>
+<div><h3>What varies from one node to another</h3><p>A <strong>shard</strong> is a portion of the wider collection. Here, each node keeps a different mix of whole records. The mixes overlap. An extra copy of the same record is a <strong>replica</strong>. Together, these overlapping shards form the public archive. Each node needs only part of it.</p></div>
+</div>
+<div class="capacity panel" id="capacity">
+<div class="over">Try the storage budget &nbsp; / &nbsp; Illustrative split</div>
+<h3>How far does 10 GB go?</h3>
+<p>The draft reserves <strong>10 GB per qualified full node</strong>, including the shared package and working space. Only the remainder holds assigned data. The example sizes below are adjustable assumptions.</p>
+<div class="quota" aria-hidden="true"><span id="commonBar"></span><span id="overheadBar"></span><span id="assignedBar"></span></div>
+<div class="legend"><span><i class="common"></i>Common <b id="commonLabel">2 GB</b></span><span><i class="overhead"></i>Working space <b id="overheadLabel">1 GB</b></span><span><i class="assigned"></i>Assigned data <b id="assignedLabel">7 GB</b></span></div>
+<form id="capacityForm" class="screen fields" hidden>
+<label>Full nodes<input type="number" min="1" max="10000" step="1" name="hosts" value="4" required></label>
+<label>Common GB<input type="number" min="0" max="10" step="1" name="common" value="2" required></label>
+<label>Working GB<input type="number" min="0" max="10" step="1" name="overhead" value="1" required></label>
+<label>Copies per record<input type="number" min="1" max="10" step="1" name="copies" value="2" required></label>
+<button type="reset" class="small">Reset</button>
+</form>
+<p class="readout" id="sizeResult" role="status">Four machines contribute 40 GB. After shared data and overhead, 28 GB remains. At two copies per record that holds at most 14 GB of distinct assigned data.</p>
+<p class="fine">One GB means one billion bytes. This upper bound assumes perfect placement. Indexes, proofs, logs and temporary writes need measured headroom. Model files and personal archives need separate budgets.</p>
+</div>
+<p class="smallprint">A phone can use a <strong>light client</strong>. It can sign locally and choose a provider without offering 10 GB. Operators of full nodes choose disk, upload, power and metered-network limits. A sleeping laptop cannot answer a request.</p>
+<p class="links"><a href="../#ac-int-001">One installation</a><a href="../#ac-sto-002">Shared package</a><a href="../#ac-sto-001">Storage budget</a><a href="../#ac-sto-008">Local controls</a><a href="../#adr-02">Phone access</a></p>
+</div></section>
+<section class="chapter wash" id="journey"><div class="wrap">
+<div class="over">03 &nbsp; / &nbsp; From the author to another reader</div>
+<h2>How a reply travels without headquarters</h2>
+<p class="intro">The protocol is a set of public rules for exchanging records. Each computer can decide whether a message fits the rules, even when it has never met the sender.</p>
+<figure class="wide map">
+<div class="phoneFlow" id="steps-journey">
+<p class="over">How a reply reaches a second reader</p><ol>
+<li class="stage-teal"><div><span class="point" aria-hidden="true">1</span><span><b>Sign a reply</b><small>Author · parent · version</small></span></div></li>
+<li class="stage-blue"><div><span class="point" aria-hidden="true">2</span><span><b>Check the record</b><small>Format · grant · limits</small></span></div></li>
+<li class="stage-slate"><div><span class="point" aria-hidden="true">3</span><span><b>Agree to keep it</b><small>Bytes · term · receipt</small></span></div></li>
+<li class="stage-blue newPath"><p>Later, another reader asks for the reply.</p><div><span class="point" aria-hidden="true">4</span><span><b>Find a provider</b><small>Index · peer · fallback</small></span></div></li>
+<li class="stage-teal"><div><span class="point" aria-hidden="true">5</span><span><b>Verify the bytes</b><small>Identity · lineage · age</small></span></div></li>
+<li class="stage-slate"><div><span class="point" aria-hidden="true">6</span><span><b>Open the thread</b><small>Source · chosen view</small></span></div></li>
+</ol>
+
+<a href="./flows/journey.svg">Open the full diagram</a></div>
+<a class="full" href="./flows/journey.svg"><img width="1064" height="496" src="./flows/journey.svg" alt="The top row follows a write. The lower row follows a later read, which may start with an entirely different provider."></a>
+<figcaption><span class="wideNote">The top row follows publication. Read the bottom row from right to left. </span> A later reader can start with a different provider. <a class="screen" href="./flows/journey.flowcraft.json" download>Flowcraft source ↓</a></figcaption>
+<details class="steps screen"><summary>Read the diagram step by step</summary><ol><li><strong>Sign a reply.</strong> The participant approves a public reply. Their application signs a stable reference, payload and parent. If offline, the application keeps a draft or an explicitly queued intent.</li><li><strong>Check the record.</strong> A receiving node checks the version, byte limits, signature, authority and links. Unsupported or invalid records stay out. Missing context stays visible as a gap.</li><li><strong>Agree to keep it.</strong> Willing peers check the same record before accepting an assignment. Each reports what it actually stored and for how long. One acknowledgment cannot promise other copies.</li><li><strong>Find a provider.</strong> The reader uses a thread reference and asks a reachable peer. A provider hint is a place to try. If it fails, another peer, relay or imported list may lead to a surviving copy.</li><li><strong>Verify the bytes.</strong> Check the record against the expected reference, author history and parent links. Reject an altered response. A valid reply can still have unavailable context.</li><li><strong>Open the thread.</strong> Reconstruct the source order from available records. Show coverage, uncertainty and the effect of the selected rules. A private report stays outside the public thread.</li></ol></details>
+</figure>
+<div class="duo notes"><div><h3>When you send</h3><p>Your app checks what you approved, who may sign and which version of the parent you mean. It sends only authorized data. A peer checks the message again before accepting it. A signature can identify the source of a claim. It cannot establish that the claim is true.</p><p>Offline, a draft stays local. An explicitly queued reply must pass fresh checks before sending. Retrying the same request should never create a second reply.</p></div>
+<div><h3>When someone reads</h3><p>A search index points to possible sources. A reader can ask known peers, use a relay or import another peer list. The provider checks access and transfer limits. The reader checks the returned bytes, signature and links, then applies the chosen community view.</p><p>A missing parent should leave a visible gap. A private report stays protected. One stale or incomplete search index can miss a real reply.</p></div></div>
+<div class="aside"><h3>Three different promises</h3>
+<p><strong>Received</strong> means the message arrived. <strong>Stored</strong> means a node accepted responsibility for the specified bytes and term. <strong>Replicated</strong> needs evidence from other holders. A participant should be able to see which promise has been met.</p></div>
+<p class="smallprint">A phone can switch data providers. The origin that delivered its software remains a separate trust decision. Signed posts can continue during a split while conflicting claims on the same funds wait for agreement.</p>
+<p class="links"><a href="../#ac-sto-006">Transport</a><a href="../#ac-int-004">Origin trust</a><a href="../#ac-int-008">Protocol checks</a><a href="../#adr-03">Settlement</a><a href="../#at-01">Outage test</a></p>
+</div></section>
+<section class="chapter" id="copies"><div class="wrap">
+<div class="over">04 &nbsp; / &nbsp; A hands-on outage</div>
+<h2>Can you still get the original?</h2>
+<p class="intro">A file name tells you what to ask for. A digital fingerprint helps you check the answer. Neither one can recreate a file after every copy is lost.</p>
+<p class="lead">Try three real files from the <a href="../learn/#case">moderation guide</a>. Each stands in for a public record. Four simulated computers share two copies of each file. All run the same check. The machines, assignments and outages exist only in this browser tab.</p>
+<div class="panel lab" id="outage">
+<div class="over">Three files &nbsp; / &nbsp; Four simulated nodes</div>
+<div class="manifest">
+<span><b class="key r">R</b> <a href="../learn/record.json">Case record</a> · 5,066 bytes</span>
+<span><b class="key p">P</b> <a href="../learn/inputs.json">Paper list</a> · 1,346 bytes</span>
+<span><b class="key e">E</b> <a href="../learn/results.json">Experiment</a> · 2,995 bytes</span>
+</div>
+<div id="networkLab" class="screen" hidden>
+<div class="hosts" id="hosts"><div class="host" id="hostA"><h3>Node A</h3><div class="shared">Common checks</div><div class="pieces"></div><div class="usage"></div><button type="button" class="small" data-host="A">Take A offline</button></div><div class="host" id="hostB"><h3>Node B</h3><div class="shared">Common checks</div><div class="pieces"></div><div class="usage"></div><button type="button" class="small" data-host="B">Take B offline</button></div><div class="host" id="hostC"><h3>Node C</h3><div class="shared">Common checks</div><div class="pieces"></div><div class="usage"></div><button type="button" class="small" data-host="C">Take C offline</button></div><div class="host" id="hostD"><h3>Node D</h3><div class="shared">Common checks</div><div class="pieces"></div><div class="usage"></div><button type="button" class="small" data-host="D">Take D offline</button></div></div>
+<div id="coverage" class="coverage"></div>
+<div class="flex experimentButtons">
+<button type="button" id="read">Read R</button><button type="button" id="damage">Try a damaged transfer</button><button type="button" id="repairNow">Repair gaps</button>
+<button type="button" id="lose">Disconnect A and B</button><button type="button" id="resetHosts">Reset</button>
+</div>
+<p id="outageResult" class="readout" role="status"></p>
+<div id="transfers" hidden aria-hidden="true"></div>
+<p class="fine" id="clock"></p>
+<details class="inspector"><summary>Inspect the files and verification limits</summary><div id="fileList"></div>
+<p>Each simulated computer holds at most two of these files and 9,000 bytes. The exercise loads public files from this site once at startup or reset. It copies and verifies their actual bytes in memory. Reads and repairs use only the enabled copies. Taking a node offline keeps its local data. Repair starts with the file that has the fewest places it could go. After A leaves, only D can accept P. Sending R to D first would take that last slot.</p>
+<p>SHA-256 is the fingerprint used here. The expected values come from this edition. The check assumes a trusted copy of this page. It cannot authenticate an author, establish that hosts are independent or prove that a provider will stay online.</p>
+<a href="./model.js">Inspect the model</a></details>
+</div>
+<div id="exampleHosts" class="fallback">
+<div class="hosts"><div class="host"><h3>Node A</h3><div class="shared">Common checks</div><div class="pieces"><b class="key r">R</b> <b class="key p">P</b></div></div><div class="host"><h3>Node B</h3><div class="shared">Common checks</div><div class="pieces"><b class="key r">R</b> <b class="key e">E</b></div></div><div class="host"><h3>Node C</h3><div class="shared">Common checks</div><div class="pieces"><b class="key p">P</b></div></div><div class="host"><h3>Node D</h3><div class="shared">Common checks</div><div class="pieces"><b class="key e">E</b></div></div></div>
+<p><strong>At the start</strong> &nbsp; 9,407 distinct bytes occupy 18,814 bytes across four nodes. Each stores at most two files in 9,000 bytes of example space. The shared checks are outside this small exercise.</p>
+<p><strong>After A leaves</strong> &nbsp; Only D can accept another copy of P. C sends P there first. B then sends R to C. The two transfers move 6,412 bytes and restore two accessible copies of every file.</p>
+<p><strong>If A and B both leave first</strong> &nbsp; C and D know what R should look like. Neither can supply it. Repair must wait for a holder to return or an independent archive to provide a matching copy.</p></div>
+</div>
+<div class="duo notes"><div><h3>Try a bad response</h3><p>Start with all four nodes. Change one byte in the first transfer of R. The reader rejects that response and tries B. The original at A stays intact. If B is offline, the attempted read fails even though A still has a valid copy.</p></div>
+<div><h3>Try losing both sources</h3><p>Take A offline and repair the gap. Then turn off B and read R. Now reset, disconnect both original holders before repair and repeat. The order matters. A replacement needs time and a source.</p></div></div>
+<div class="aside"><h3>What the counters mean</h3><p>The target is two copies per file. A check describes one moment. The age of the last check and the number of reachable copies tell different stories. Four names in one browser supply no evidence of independent operators.</p></div>
+<p class="links"><a class="print" href="https://calderwong.github.io/hapa-aarons-corner/architecture/#copies">Run the interactive outage</a><a href="../#ac-sto-005">Check coverage</a><a href="../#at-31">Missing data</a><a href="../learn/">Try the moderation guide</a></p>
+</div></section>
+<section class="chapter wash" id="repair"><div class="wrap">
+<div class="over">05 &nbsp; / &nbsp; Keeping useful copies available</div>
+<h2>Which record gets the next spare space?</h2>
+<p class="intro">A busy thread needs enough computers to serve its readers. A rarely read correction might need the next copy more urgently if its last provider is about to leave.</p>
+<figure class="wide map">
+<div class="phoneFlow" id="steps-repair">
+<p class="over">How nodes adjust their share of the archive</p><ol>
+<li class="stage-blue"><div><span class="point" aria-hidden="true">1</span><span><b>Read the signals</b><small>Checks · reads · exits</small></span></div></li>
+<li class="stage-amber"><div><span class="point" aria-hidden="true">2</span><span><b>Repair gaps first</b><small>Parents · appeals · risks</small></span></div></li>
+<li class="stage-blue"><div><span class="point" aria-hidden="true">3</span><span><b>Estimate demand</b><small>Recent history · support</small></span></div></li>
+<li class="stage-teal"><div><span class="point" aria-hidden="true">4</span><span><b>Offer a place</b><small>Free space · time · cost</small></span></div></li>
+<li class="stage-teal"><div><span class="point" aria-hidden="true">5</span><span><b>Verify a copy</b><small>Fetch · check · confirm</small></span></div></li>
+<li class="stage-slate"><div><span class="point" aria-hidden="true">6</span><span><b>Compare results</b><small>Misses · waste · cost</small></span></div></li>
+</ol>
+<p class="loop">Feed the results back into the next check.</p>
+<a href="./flows/repair.svg">Open the full diagram</a></div>
+<a class="full" href="./flows/repair.svg"><img width="1064" height="496" src="./flows/repair.svg" alt="A possible repeating policy. Each node runs it on the evidence it can see. Measurements inform the next round. They do not silently change the protocol."></a>
+<figcaption>One possible feedback loop. Each node acts on recent evidence, its own limits and the same published policy. There is no all-knowing scheduler. <a class="screen" href="./flows/repair.flowcraft.json" download>Flowcraft source ↓</a></figcaption>
+<details class="steps screen"><summary>Read the diagram step by step</summary><ol><li><strong>Read the signals.</strong> Use recent checks, failed requests, expiring commitments and bounded support. Expire old reports. Keep private reading histories on the device.</li><li><strong>Repair gaps first.</strong> Compare the last verified coverage with the published minimum. Prioritize at-risk dependencies, new voices, minority views and challenges. Advertise any shortfall that remains.</li><li><strong>Estimate demand.</strong> Use past eligible demand and freshness to forecast future reads. Cap additional weight from preservation signals. A burst of clicks alone should never displace a required citation.</li><li><strong>Offer a place.</strong> Peers exchange short-lived offers and claims. Choose a willing provider with room and a different failure risk when possible. Reconcile simultaneous claims before rewarding service.</li><li><strong>Verify a copy.</strong> A surviving provider supplies the bytes. The new host verifies and saves them. A separate read tests availability before anyone relies on the new copy. If no source responds, repair stays pending.</li><li><strong>Compare results.</strong> Compare forecast and actual eligible demand. Renew useful copies. Allow excess assignments to expire after checking coverage and obligations. Feed observations into the next round.</li></ol></details>
+</figure>
+<div class="duo notes"><div><h3>Protect what readers will need</h3><p>Reserve minimum coverage for parents, citations, new and minority contributions, appeals and moderation evidence. Repair known gaps first. When space runs out, report the shortage. A low score cannot authorize erasing a source.</p></div>
+<div><h3>Use spare capacity where it helps</h3><p>Combine recent demand, failed reads, freshness, expiring promises and capped support for preservation. One valid upvote can increase priority. An extra copy does not make a claim truer or entitle it to a better feed position.</p></div></div>
+<div class="aside"><h3>How a swarm could coordinate without a central scheduler</h3><p>The swarm is the set of independent computers helping one another. Peers could exchange short-lived notices about files they can serve, gaps they have seen and space they can offer. A willing node claims a limited assignment, fetches the bytes and announces a successful check. Other nodes can challenge that claim or report a conflicting observation.</p><p>Different peers can see different gaps. Duplicate work, stale notices and common outages are real costs. Recheck before an old holder retires. Keep essential coverage while demand cools. If nobody responds, show the gap. A missing response leaves open whether the last copy survived.</p></div>
+<p class="smallprint"><strong>Who balances the load?</strong> A reader could choose among reachable providers using their recent response times and upload limits. If one is busy, retry elsewhere. More copies help only if readers can find them and the hosts have bandwidth. A cloud server can participate without becoming a required stop.</p>
+<p class="links"><a href="../#ac-sto-003">Priority policy</a><a href="../#ac-sto-004">Commitments</a><a href="../#ac-sto-007">Eviction</a><a href="../#at-05">Storage stress test</a><a href="../#task/SIGNALS">Upvote choice</a></p>
+</div></section>
+<section class="chapter" id="funding"><div class="wrap">
+<div class="over">06 &nbsp; / &nbsp; The economic hypothesis</div>
+<h2>Why would anyone keep a node online?</h2>
+<p class="intro">An operator pays for disk space, electricity and uploads. Some people will contribute to keep a discussion available. Reliable coverage may require additional incentives, especially for quiet archives.</p>
+<figure class="wide map">
+<div class="phoneFlow" id="steps-funding">
+<p class="over">Why someone might keep a node online</p><ol>
+<li class="stage-teal"><div><span class="point" aria-hidden="true">1</span><span><b>Name the work</b><small>Storage or delivery</small></span></div></li>
+<li class="stage-amber"><div><span class="point" aria-hidden="true">2</span><span><b>Set a limit</b><small>Scope · proof · reward</small></span></div></li>
+<li class="stage-blue"><div><span class="point" aria-hidden="true">3</span><span><b>Choose to help</b><small>Disk · power · upload</small></span></div></li>
+<li class="stage-teal"><div><span class="point" aria-hidden="true">4</span><span><b>Store or serve</b><small>Retention · useful reads</small></span></div></li>
+<li class="stage-amber"><div><span class="point" aria-hidden="true">5</span><span><b>Check the claim</b><small>Duplicates · disputes</small></span></div></li>
+<li class="stage-slate"><div><span class="point" aria-hidden="true">6</span><span><b>Stay or withdraw</b><small>Coverage · shortfalls</small></span></div></li>
+</ol>
+<p class="loop">Renewals and departures change the next request for help.</p>
+<a href="./flows/funding.svg">Open the full diagram</a></div>
+<a class="full" href="./flows/funding.svg"><img width="1064" height="496" src="./flows/funding.svg" alt="The incentive hypothesis. Real costs are paid locally. Renewing service depends on its value to participants, eligible rewards and verifiable evidence of useful work."></a>
+<figcaption>The hypothesis is that useful, verifiable work can encourage enough people to renew their commitments. Evidence of demand, cost and retention would have to support it. <a class="screen" href="./flows/funding.flowcraft.json" download>Flowcraft source ↓</a></figcaption>
+<details class="steps screen"><summary>Read the diagram step by step</summary><ol><li><strong>Name the work.</strong> A public need identifies an object, size, term and check. A cold archive can need another keeper even if nobody is reading it today.</li><li><strong>Set a limit.</strong> Publish eligibility, funding limits, deadlines, dispute terms and evidence requirements. Volunteer work is possible. Never promise an unfunded reward.</li><li><strong>Choose to help.</strong> An operator compares the benefit of keeping the forum available with wear, electricity, bandwidth and any eligible reward. They accept only work within their limits.</li><li><strong>Store or serve.</strong> A storage assignment needs evidence across its term. A delivery claim needs a valid request and a bounded receipt. Possessing a file name or repeatedly asking yourself earns nothing.</li><li><strong>Check the claim.</strong> Reviewers check terms and reject duplicate claims. Disputed work waits. Use separate records for verified work, earned Frames and any authorized financial allocation.</li><li><strong>Stay or withdraw.</strong> An operator renews, reduces capacity or gives notice. Measure who stays and where coverage fails as funding changes. A sponsor has no authority to select a winner or change a ranking.</li></ol></details>
+</figure>
+<div class="duo notes"><div><h3>Keeping a copy is work</h3><p>An archive can matter even if nobody reads it this week. A storage commitment names the bytes, duration and checks. Reviews at intervals can show whether the provider kept its promise. A hash alone earns no credit.</p></div>
+<div><h3>Answering a request is different work</h3><p>A fast connection can serve many readers. A delivery claim needs a qualified request and a limited receipt. Reject repeat claims and traffic an operator manufactured. Counting raw downloads would reward the wrong behavior.</p></div></div>
+<div class="aside"><h3>Where value could come from</h3><p>Members could commit earned <strong>Frames</strong> to eligible work. These units direct work within the project. A separate source of money could come from licensed data or services, subject to contributor permissions, attribution and a record of costs, disputes and allocations. A Frame carries no promise of cash.</p>
+<p>Paying a bill grants no right to suppress criticism, change feed rankings or select an appeal reviewer. Whether verified service should earn any limited role in governance remains open. A buyer’s departure can still put storage at risk.</p></div>
+<p class="smallprint">Test the hypothesis by measuring how often operators renew, what delivery costs, how many copies meet the minimum and how many share the same owner, internet connection or power supply.</p>
+<p class="links"><a href="../#ac-sto-009">Service checks</a><a href="../#ac-frm-002">Frame limits</a><a href="../#ac-val-005">Paid allocations</a><a href="../#task/SERVICE">Service and voting</a><a href="../learn/#value">Funding worksheet</a></p>
+</div></section>
+<section class="chapter wash" id="forecast"><div class="wrap">
+<div class="over">07 &nbsp; / &nbsp; An experiment in planning</div>
+<h2>Will extra copies arrive in time?</h2>
+<p class="intro">Try eight periods of demand for one reply. A computer can use earlier requests to plan for the next period. It cannot see tomorrow’s rush.</p>
+<p class="lead">This small model uses invented inputs. The parent post, an appeal and the reply each need two copies. Only the reply can earn extras. Each copy can serve ten reads per period. All three records start available for copying.</p>
+<div class="panel forecastBox">
+<form id="planForm" class="screen" hidden>
+<div class="fields">
+<label>Demand<select name="trace"><option value="burst">Sudden rush</option><option value="steady">Steady rise</option><option value="quiet">Quiet</option></select></label>
+<label>Hosts offering space<input type="number" name="hosts" min="1" max="6" value="6" required></label>
+<label>Support budget<input type="number" name="funds" min="0" max="32" value="18" required></label>
+<label>Cost per paid slot<input type="number" name="ask" min="1" max="6" value="3" required></label>
+</div>
+<div class="flex experimentButtons"><label class="check"><input type="checkbox" name="boost">Add a capped preservation vote</label><button type="button" id="cut">Lose the funding</button><button type="button" id="pull">Set two hosts</button><button type="reset">Reset</button></div>
+</form>
+<div id="planning" aria-live="polite" aria-atomic="true">
+<p class="readout" id="allocation">Six hosts offer 12 slots. Four are voluntary. At three units per paid slot, 18 units of support bring ten slots within reach. The six-copy minimum fits.</p>
+<div class="plot" role="group" aria-label="Demand and forecast per period. Values also appear in the table below.">
+<div class="legend"><span><i class="assigned"></i>Requested reads</span><span><i class="overhead"></i>Forecast</span><span><i class="limit"></i>Planned read capacity</span></div>
+<div class="plotBars" id="history" aria-hidden="true"><div class="axis"><span>60</span><span>40</span><span>20</span><span>0</span></div><div><svg viewBox="0 0 72 64" preserveAspectRatio="none" aria-hidden="true"><rect x="12" y="52" width="21" height="10" class="assigned"/><rect x="38" y="52" width="21" height="10" class="overhead"/><path d="M3 42H69" class="limit"/></svg><small>1</small></div><div><svg viewBox="0 0 72 64" preserveAspectRatio="none" aria-hidden="true"><rect x="12" y="47" width="21" height="15" class="assigned"/><rect x="38" y="52" width="21" height="10" class="overhead"/><path d="M3 42H69" class="limit"/></svg><small>2</small></div><div><svg viewBox="0 0 72 64" preserveAspectRatio="none" aria-hidden="true"><rect x="12" y="12" width="21" height="50" class="assigned"/><rect x="38" y="49" width="21" height="13" class="overhead"/><path d="M3 42H69" class="limit"/></svg><small>3</small></div><div><svg viewBox="0 0 72 64" preserveAspectRatio="none" aria-hidden="true"><rect x="12" y="12" width="21" height="50" class="assigned"/><rect x="38" y="24" width="21" height="38" class="overhead"/><path d="M3 22H69" class="limit"/></svg><small>4</small></div><div><svg viewBox="0 0 72 64" preserveAspectRatio="none" aria-hidden="true"><rect x="12" y="38" width="21" height="24" class="assigned"/><rect x="38" y="12" width="21" height="50" class="overhead"/><path d="M3 12H69" class="limit"/></svg><small>5</small></div><div><svg viewBox="0 0 72 64" preserveAspectRatio="none" aria-hidden="true"><rect x="12" y="52" width="21" height="10" class="assigned"/><rect x="38" y="29" width="21" height="33" class="overhead"/><path d="M3 22H69" class="limit"/></svg><small>6</small></div><div><svg viewBox="0 0 72 64" preserveAspectRatio="none" aria-hidden="true"><rect x="12" y="52" width="21" height="10" class="assigned"/><rect x="38" y="47" width="21" height="15" class="overhead"/><path d="M3 42H69" class="limit"/></svg><small>7</small></div><div><svg viewBox="0 0 72 64" preserveAspectRatio="none" aria-hidden="true"><rect x="12" y="52" width="21" height="10" class="assigned"/><rect x="38" y="52" width="21" height="10" class="overhead"/><path d="M3 42H69" class="limit"/></svg><small>8</small></div></div>
+</div>
+<div class="dataWrap" tabindex="0" role="region" aria-label="Forecast and capacity by period"><table class="history"><thead><tr><th scope="col">Period</th><th scope="col">1</th><th scope="col">2</th><th scope="col">3</th><th scope="col">4</th><th scope="col">5</th><th scope="col">6</th><th scope="col">7</th><th scope="col">8</th></tr></thead>
+<tbody id="numbers"><tr><th scope="row">Reads</th><td>10</td><td>15</td><td>50</td><td>50</td><td>24</td><td>10</td><td>10</td><td>10</td></tr><tr><th scope="row">Forecast</th><td>10</td><td>10</td><td>13</td><td>38</td><td>50</td><td>33</td><td>15</td><td>10</td></tr><tr><th scope="row">Target copies</th><td>2</td><td>2</td><td>2</td><td>4</td><td>5</td><td>4</td><td>2</td><td>2</td></tr><tr><th scope="row">Feasible copies</th><td>2</td><td>2</td><td>2</td><td>4</td><td>5</td><td>4</td><td>2</td><td>2</td></tr><tr><th scope="row">Missed reads</th><td>0</td><td>0</td><td>30</td><td>10</td><td>0</td><td>0</td><td>0</td><td>0</td></tr></tbody></table></div>
+<div class="dataWrap" tabindex="0" role="region" aria-label="Whole exercise results by policy"><table class="outcomes"><thead><tr><th scope="col">Policy</th><th scope="col">Served</th><th scope="col">Missed</th><th scope="col">Units</th><th scope="col">Idle</th></tr></thead>
+<tbody id="outcomes"><tr><th scope="row">Forecast</th><td>139</td><td>40</td><td>69</td><td>91</td></tr><tr><th scope="row">Target 2</th><td>115</td><td>64</td><td>48</td><td>45</td></tr><tr><th scope="row">Target 3</th><td>139</td><td>40</td><td>72</td><td>101</td></tr></tbody></table></div>
+<p class="metricKey">Totals for all eight periods. <strong>Units</strong> cover reserved slots beyond the voluntary supply. <strong>Idle</strong> counts spare reads the reply’s copies could have served.</p>
+<p id="finding"><strong>Look at periods 3 and 5.</strong> The forecast misses the jump, then requests five copies as demand falls to 24 reads. Both the forecast and three-copy plans serve 139 of 179 requests. The forecast reserves 69 units versus 72.</p>
+</div>
+</div>
+<details class="inspector screen"><summary>How the exercise computes each period</summary>
+<p>All periods are equal. Each host offers two slots and can keep one copy of each item. Up to four slots are voluntary across the pool. Divide the period’s budget by the cost per paid slot and round down. Add four, then cap the result at two slots per host. Reserve units only for occupied slots beyond the four voluntary ones. Unused funds expire in this example.</p>
+<p>Allocate one slot each to the parent, appeal and reply, in that order, then a second to each in the same order. If fewer than six slots fit, report the shortfall. Extras go to the reply only. This order is a teaching choice, open to challenge.</p>
+<p>Start with two earlier periods of ten reads. Count the latest period twice and the preceding one once. Divide by three and round to the nearest read. Divide that forecast by ten, round up to whole copies, use a minimum of two and allow one extra for qualifying support. Cap the target at six. Supply also depends on hosts and available slots.</p>
+<p>The two fixed plans ignore votes and request two or three reply copies with the same resources. Capacity above demand goes idle. Reads above capacity are missed. The model assumes immediate placement, matching files and perfect delivery up to that limit. It excludes transfer time, retries, independent failures, verification costs and changes in volunteer behavior.</p>
+<p><a href="./model.js">Read the exact calculation</a> · <a href="https://github.com/calderwong/hapa-aarons-corner/blob/main/docs/architecture/README.md">Assumptions and tests</a></p>
+</details>
+<p class="smallprint">With six hosts and no funding, the four voluntary slots leave two required copies uncovered. Each slot holds one record for one period. The costs are hypothetical. These figures describe a plan. An actual network must still transfer and verify the records.</p>
+<div class="print printOnly"><p><strong>Reproduce period 4.</strong> Weight the latest 50 reads twice and the prior 15 once. Divide by three and round to 38. At ten reads per copy, that calls for four copies. Ten of the 50 requests go unserved.</p></div>
+<p class="links"><a class="print" href="https://calderwong.github.io/hapa-aarons-corner/architecture/#forecast">Run the live comparison</a><a href="../#ac-sto-003">Storage priorities</a><a href="../#at-38">Buyer loss</a></p>
+</div></section>
+<section class="chapter" id="changes"><div class="wrap">
+<div class="over">08 &nbsp; / &nbsp; Operating over time</div>
+<h2>Who updates the software everyone runs?</h2>
+<p class="intro">Nodes need to keep finding one another as computers join, leave and reconnect. They also need to agree on which rules apply. These jobs run on different schedules.</p>
+<figure class="wide map">
+<div class="phoneFlow" id="steps-updates">
+<p class="over">How the network could change its rules</p><ol>
+<li class="stage-blue"><div><span class="point" aria-hidden="true">1</span><span><b>Show the failure</b><small>Coverage · cost · bias</small></span></div></li>
+<li class="stage-blue"><div><span class="point" aria-hidden="true">2</span><span><b>Test a change</b><small>Replay · held-out cases</small></span></div></li>
+<li class="stage-amber"><div><span class="point" aria-hidden="true">3</span><span><b>Review the rule</b><small>Consent · dissent · scope</small></span></div></li>
+<li class="stage-teal"><div><span class="point" aria-hidden="true">4</span><span><b>Publish a version</b><small>Manifest · test vectors</small></span></div></li>
+<li class="stage-teal"><div><span class="point" aria-hidden="true">5</span><span><b>Check locally</b><small>Verify · stage · activate</small></span></div></li>
+<li class="stage-slate"><div><span class="point" aria-hidden="true">6</span><span><b>Measure again</b><small>Retain history · recover</small></span></div></li>
+</ol>
+<p class="loop">If the change falls short, show the new evidence.</p>
+<a href="./flows/updates.svg">Open the full diagram</a></div>
+<a class="full" href="./flows/updates.svg"><img width="1064" height="496" src="./flows/updates.svg" alt="Storage adjusts continually. Changing the rules themselves would require a separate, reviewable decision and a compatible release."></a>
+<figcaption>A proposed path for changing a rule. An operator cannot turn a forecast or a private instruction into a network-wide software update. <a class="screen" href="./flows/updates.flowcraft.json" download>Flowcraft source ↓</a></figcaption>
+<details class="steps screen"><summary>Read the diagram step by step</summary><ol><li><strong>Show the failure.</strong> Publish a reproducible issue and the version that produced it. Remove personal activity from the evidence. Compare the current policy against a simple fixed-copy baseline.</li><li><strong>Test a change.</strong> Try a different rule on earlier workloads and unseen cases. Check both busy and quiet threads. A faster average cannot excuse losing every copy of an appeal.</li><li><strong>Review the rule.</strong> People and agents can propose a change. Apply the disclosed decision process for this scope. If it is rejected, keep the old rule and the reasons.</li><li><strong>Publish a version.</strong> An authorized release names its version, activation conditions, compatibility rules, verification examples and a recovery plan. Allow more than one distributor.</li><li><strong>Check locally.</strong> A node obtains the approved package, checks its origin and runs compatibility tests before activation. It rejects unrecognized changes and reports when it cannot follow a newer rule.</li><li><strong>Measure again.</strong> Compare results with the promised improvement. Pause or reverse a harmful rollout under the stated procedure. Preserve signed history and reasons, including contrary findings.</li></ol></details>
+</figure>
+<div class="duo notes">
+<div><h3>Everyday synchronization</h3><p>Peers can compare the last versions they checked, request missing records and rebuild a local index. Edits and corrections keep links to earlier versions. When two histories conflict, show the conflict and avoid asserting continuity.</p><p>Before a planned departure, advertise expiring assignments and verify replacements. An unexpected outage starts with a missing check. A delayed laptop may still have the bytes.</p></div>
+<div><h3>Occasional changes to the rules</h3><p>A release could publish its files and fingerprints through several distributors. Each node checks the approved version, runs common examples with known answers and reports incompatibility before switching. A rollback preserves evidence of the change.</p><p>One bad update could make every node reject a valid reply. Who can approve, pause or reverse a change remains a governance question.</p></div>
+</div>
+<div class="aside"><h3>A practical test of independence</h3><p>Turn off the original operator’s directory, gateway, relay and release host. Can a fresh installation find a peer, get an approved update and retrieve an older thread? Repeat with several operators on the same cloud. Report each remaining dependency.</p></div>
+<p class="links"><a href="../#ac-gov-001">Proposal review</a><a href="../#ac-gov-008">Compatible versions</a><a href="../#ac-gov-009">Independent releases</a><a href="../#at-30">Founder exit</a></p>
+</div></section>
+<section class="chapter wash" id="evidence"><div class="wrap">
+<div class="over">09 &nbsp; / &nbsp; Evidence and open decisions</div>
+<h2>What would convince us it works?</h2>
+<p class="intro">The test is whether a reader can still find, verify and discuss an old contribution after the people and machines that first published it have gone.</p>
+<ol class="worksheet">
+<li><h3>Can ordinary devices carry the load?</h3><p>Test real laptops, home connections and a phone. Measure disk overhead, transfer time, upload costs and recovery when the author and first gateway disappear. <a href="../#at-01">Test the first hosts</a> · <a href="../#at-05">Fill the disk</a></p></li>
+<li><h3>Are the copies genuinely independent?</h3><p>Compare individual failures with the loss of a shared power supply, owner or region. Track how long old and unpopular records go without a reachable source. <a href="../#ac-sto-005">Test the coverage display</a></p></li>
+<li><h3>Does the forecast beat a simpler policy?</h3><p>Replay unseen demand at the same budgets. Count missing dependencies, failed reads, repair traffic, wasted copies and verification costs. Publish disagreements and failures. <a href="../#ac-ben-002">Compare releases</a></p></li>
+<li><h3>Can the discussion outlast a paying customer?</h3><p>Remove the largest source of support. Check renewals, service costs, appeals and continued access to criticism. Test duplicate claims without granting a buyer control. <a href="../#ac-val-006">Test sustainability</a></p></li>
+</ol>
+<div class="sources">
+<div><h3>What we can check today</h3><p>Reddit engineers describe <a href="https://www.reddit.com/r/RedditEng/comments/1mbqto6/modernizing_reddits_comment_backend_infrastructure/">comments</a>, <a href="https://www.reddit.com/r/RedditEng/comments/1ttwqaj/from_proxy_to_proxyless_removing_envoy_from/">feed routing</a>, <a href="https://www.reddit.com/r/RedditEng/comments/1k4o2mc/evolving_reddits_media_infrastructure/">media delivery</a> and <a href="https://www.reddit.com/r/RedditEng/comments/1dydjqd/decomposing_the_analytics_monoschema/">analytics events</a>. The IPFS documentation separately explains <a href="https://docs.ipfs.tech/concepts/lifecycle/">finding data</a> and <a href="https://docs.ipfs.tech/concepts/persistence/">keeping it available</a>. IPFS illustrates a storage problem. Aaron’s Corner has yet to choose its production stack.</p></div>
+<div><h3>What is still a proposal</h3><p>The <a href="../#adr-06">10 GB storage profile</a>, <a href="../#adr-03">source and settlement design</a> and <a href="../#adr-19">independent stewardship plan</a> need real tests. The exercises use illustrative hosts, policies and costs. They provide no evidence of real uptime, independent ownership or reward fairness.</p></div>
+</div>
+<div class="resources"><h3>Follow the evidence</h3>
+<p>Open the requirements, inspect the editable Hapa Flowcraft diagrams or repeat the exercises. The website is hosted on GitHub Pages. It describes a proposed network that should continue operating without this website.</p>
+<p class="links"><a href="../">Requirements</a><a class="print" href="https://calderwong.github.io/hapa-aarons-corner/architecture/">Interactive edition</a><a href="https://github.com/calderwong/hapa-aarons-corner/tree/main/docs/architecture">Sources and method</a><a href="https://github.com/calderwong/hapa-aarons-corner/tree/main/web/architecture/flows">Diagrams</a><a href="../learn/">Open moderation</a><a href="https://calderwong.github.io/hapa-aarons-corner/board/">Task board</a></p>
+</div>
+</div></section>
+</main>
+<footer class="screen"><div class="wrap"><a href="../">← Project Seed</a><span>Aaron’s Corner &nbsp; / &nbsp; Network guide</span><a href="#compare">Back to top ↑</a></div></footer>
+</body></html>

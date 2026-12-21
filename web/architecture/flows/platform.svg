@@ -1,0 +1,55 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1064 496" width="1064" height="496" role="img" aria-labelledby="title desc">
+<title id="title">A company operates the service</title>
+<desc id="desc">A typical system simplified from several published accounts. A reply can be stored before a worker updates a search index or an analyst runs a report. A browser or phone asks the platform to publish. The front door checks request limits. Routing spreads traffic across healthy production servers. Some reads can finish at a cache. An application server checks the account, thread, request and abuse limits. It directs storage and background work. A separate service may rank the feed. The database holds the accepted change. A cache speeds common reads. The application returns the result to the client. A cache can be rebuilt. Replicas can serve reads or take over a failed host. Backups help restore older state. One organization manages the recovery policy, even across multiple regions. Other services can use a change event to update an index or notify a reader. Selected events and measurements also support analytics. The dashed connection is a separate path. An analytics warehouse groups historical events for later queries. A request to publish does not have to wait for an analyst to finish a report. This link is conceptual.</desc>
+<defs>
+<pattern id="grid" width="14" height="14" patternUnits="userSpaceOnUse"><circle cx="4" cy="4" r="1" fill="#244c44" opacity=".15"/></pattern>
+<marker id="arrow0" viewBox="0 0 10 10" markerWidth="5" markerHeight="5" refX="10" refY="5" orient="auto"><path d="M0 0L10 5L0 10Z" fill="#33685e"/></marker><marker id="arrow1" viewBox="0 0 10 10" markerWidth="5" markerHeight="5" refX="10" refY="5" orient="auto"><path d="M0 0L10 5L0 10Z" fill="#ae5019"/></marker>
+</defs>
+<rect width="100%" height="100%" rx="18" fill="#f6f4ea"/>
+<rect width="100%" height="100%" rx="18" fill="url(#grid)"/>
+<g font-family="Arial, sans-serif" fill="#244c44">
+<text x="28" y="42" font-size="17" font-weight="bold" letter-spacing="1.6">A COMPANY OPERATES THE SERVICE</text>
+<text x="1036" y="42" text-anchor="end" font-family="monospace" font-size="16">FIG. 02</text>
+<path d="M 320 143 L 386 143" stroke="#33685e" stroke-width="3.5" fill="none" stroke-linejoin="round" marker-end="url(#arrow0)"/>
+<path d="M 678 143 L 744 143" stroke="#33685e" stroke-width="3.5" fill="none" stroke-linejoin="round" marker-end="url(#arrow0)"/>
+<path d="M 890 208 L 890 308" stroke="#33685e" stroke-width="3.5" fill="none" stroke-linejoin="round" marker-end="url(#arrow0)"/>
+<path d="M 532 208 L 532 308" stroke="#ae5019" stroke-width="3.5" fill="none" stroke-linejoin="round" stroke-dasharray="7 6" marker-end="url(#arrow1)"/>
+<path d="M 386 373 L 320 373" stroke="#ae5019" stroke-width="3.5" fill="none" stroke-linejoin="round" stroke-dasharray="7 6" marker-end="url(#arrow1)"/>
+<g transform="translate(28 78)" fill="#254f6a">
+<rect x="0" y="0" width="292" height="130" rx="13" fill="#d5e6f0" stroke="#254f6a" stroke-width="1.4"/>
+<g transform="translate(258 26)" fill="none" stroke="#254f6a" stroke-width="1.8" stroke-linejoin="round"><path d="M-8 -6H7M-8 0H7M-8 6H7"/><circle cx="-3" cy="-6" r="2"/><circle cx="3" r="2"/><circle cx="-3" cy="6" r="2"/></g>
+<text x="25" y="31" font-size="13" font-weight="700" letter-spacing="1.1">01  /  FRONT DOOR</text>
+<text x="25" y="72" font-size="25" font-family="Georgia, serif" font-weight="bold">Route the request</text>
+<text x="25" y="105" font-size="18">Edge · API · load sharing</text></g>
+<g transform="translate(386 78)" fill="#f6f7db">
+<rect x="0" y="0" width="292" height="130" rx="13" fill="#18493f" stroke="#f6f7db" stroke-width="1.4"/>
+<g transform="translate(258 26)" fill="none" stroke="#f6f7db" stroke-width="1.8" stroke-linejoin="round"><path d="M-8 -6H7M-8 0H7M-8 6H7"/><circle cx="-3" cy="-6" r="2"/><circle cx="3" r="2"/><circle cx="-3" cy="6" r="2"/></g>
+<text x="25" y="31" font-size="13" font-weight="700" letter-spacing="1.1">02  /  LIVE SERVICE</text>
+<text x="25" y="72" font-size="25" font-family="Georgia, serif" font-weight="bold">Check the reply</text>
+<text x="25" y="105" font-size="18">Account · rules · limits</text></g>
+<g transform="translate(744 78)" fill="#164e43">
+<rect x="0" y="0" width="292" height="130" rx="13" fill="#d3ecda" stroke="#164e43" stroke-width="1.4"/>
+<g transform="translate(258 26)" fill="none" stroke="#164e43" stroke-width="1.8" stroke-linejoin="round"><ellipse cy="-6" rx="8" ry="3"/><path d="M-8 -6V6C-8 10 8 10 8 6V-6M-8 0C-8 5 8 5 8 0"/></g>
+<text x="25" y="31" font-size="13" font-weight="700" letter-spacing="1.1">03  /  STORAGE</text>
+<text x="25" y="72" font-size="25" font-family="Georgia, serif" font-weight="bold">Save the record</text>
+<text x="25" y="105" font-size="18">Database · cache</text></g>
+<g transform="translate(744 308)" fill="#164e43">
+<rect x="0" y="0" width="292" height="130" rx="13" fill="#d3ecda" stroke="#164e43" stroke-width="1.4"/>
+<g transform="translate(258 26)" fill="none" stroke="#164e43" stroke-width="1.8" stroke-linejoin="round"><ellipse cy="-6" rx="8" ry="3"/><path d="M-8 -6V6C-8 10 8 10 8 6V-6M-8 0C-8 5 8 5 8 0"/></g>
+<text x="25" y="31" font-size="13" font-weight="700" letter-spacing="1.1">RECOVERY</text>
+<text x="25" y="72" font-size="25" font-family="Georgia, serif" font-weight="bold">Keep extra copies</text>
+<text x="25" y="105" font-size="18">Replicas · backups</text></g>
+<g transform="translate(386 308)" fill="#823812">
+<rect x="0" y="0" width="292" height="130" rx="13" fill="#ffe0b5" stroke="#823812" stroke-width="1.4"/>
+<g transform="translate(258 26)" fill="none" stroke="#823812" stroke-width="1.8" stroke-linejoin="round"><path d="M-8 -6H7M-8 0H7M-8 6H7"/><circle cx="-3" cy="-6" r="2"/><circle cx="3" r="2"/><circle cx="-3" cy="6" r="2"/></g>
+<text x="25" y="31" font-size="13" font-weight="700" letter-spacing="1.1">BACKGROUND</text>
+<text x="25" y="72" font-size="25" font-family="Georgia, serif" font-weight="bold">Process events</text>
+<text x="25" y="105" font-size="18">Indexes · notifications</text></g>
+<g transform="translate(28 308)" fill="#823812">
+<rect x="0" y="0" width="292" height="130" rx="13" fill="#ffe0b5" stroke="#823812" stroke-width="1.4"/>
+<g transform="translate(258 26)" fill="none" stroke="#823812" stroke-width="1.8" stroke-linejoin="round"><ellipse cy="-6" rx="8" ry="3"/><path d="M-8 -6V6C-8 10 8 10 8 6V-6M-8 0C-8 5 8 5 8 0"/></g>
+<text x="25" y="31" font-size="13" font-weight="700" letter-spacing="1.1">ANALYSIS</text>
+<text x="25" y="72" font-size="25" font-family="Georgia, serif" font-weight="bold">Study patterns</text>
+<text x="25" y="105" font-size="18">Data warehouse</text></g>
+</g>
+</svg>

@@ -7,7 +7,8 @@ import path from 'node:path'
 if(!process.argv[2]) throw new Error('Pass a trusted path to Flowcraft src/app/engine.js')
 await import(pathToFileURL(path.resolve(process.argv[2])))
 const {normalize,route}=globalThis.FlowEngine
-const charts=['conversation','evidence','authority','rights','benchmark']
+const architecture=process.argv[3]==='--architecture'
+const charts=architecture?['platform','journey','repair','funding','updates']:['conversation','evidence','authority','rights','benchmark']
 const escape=s=>s.replaceAll('&','&amp;').replaceAll('<','&lt;').replaceAll('>','&gt;')
 const palette={
   teal:  ['#d3ecda','#164e43'],
@@ -16,7 +17,7 @@ const palette={
   slate: ['#18493f','#f6f7db']
 }
 for(const [index,key] of charts.entries()){
-  const base=new URL('../../web/learn/flows/'+key,import.meta.url)
+  const base=new URL('../../web/'+(architecture?'architecture':'learn')+'/flows/'+key,import.meta.url)
   const doc=normalize(JSON.parse(fs.readFileSync(new URL(base+'.flowcraft.json'),'utf8')))
   const dark=key==='evidence'||key==='conversation'
   const [width,height]=dark?[690,574]:[1064,496]
@@ -33,12 +34,12 @@ ${[arrow,gap].map((fill,i)=>`<marker id="arrow${i}" viewBox="0 0 10 10" markerWi
 <rect width="100%" height="100%" rx="18" fill="url(#grid)"/>
 <g font-family="Arial, sans-serif" fill="${ink}">
 <text x="28" y="42" font-size="17" font-weight="bold" letter-spacing="1.6">${key==='conversation'?'AARON’S CORNER   /   PROPOSAL':dark?'R/SCIENCE   /   PUBLIC RECORD':escape(doc.title).toUpperCase()}</text>
-<text x="${width-28}" y="42" text-anchor="end" font-family="monospace" font-size="16">FIG. 0${index+1}</text>\n`
+<text x="${width-28}" y="42" text-anchor="end" font-family="monospace" font-size="16">FIG. 0${index+(architecture?2:1)}</text>\n`
   for(const edge of doc.edges){
     const {d,label:{x,y}}=route(edge,doc.nodes)
     const stroke=edge.dashed?gap:arrow
     svg+=`<path d="${d}" stroke="${stroke}" stroke-width="3.5" fill="none" stroke-linejoin="round"${edge.dashed?' stroke-dasharray="7 6"':''} marker-end="url(#arrow${+edge.dashed})"/>\n`
-    if(edge.label)svg+=`<rect x="${x-27}" y="${y-15}" width="54" height="30" rx="7" fill="${paper}"/><text x="${x}" y="${y+6}" font-size="19" font-weight="bold" fill="${stroke}" text-anchor="middle">${edge.label}</text>\n`
+    if(edge.label)svg+=`<rect x="${x-(architecture?36:27)}" y="${y-15}" width="${architecture?72:54}" height="30" rx="7" fill="${paper}"/><text x="${x}" y="${y+6}" font-size="19" font-weight="bold" fill="${stroke}" text-anchor="middle">${edge.label}</text>\n`
   }
   for(const n of doc.nodes){
     const {x,y,w,h,type}=n, [fill,color]=palette[n.color]
@@ -52,9 +53,9 @@ ${[arrow,gap].map((fill,i)=>`<marker id="arrow${i}" viewBox="0 0 10 10" markerWi
     svg+=`<g transform="translate(${x} ${y})" fill="${color}">
 <rect x="${type==='data'?9:0}" y="0" width="${w-(type==='data'?18:0)}" height="${h}" rx="13" fill="${fill}" stroke="${dark?'none':color}" stroke-width="1.4"/>
 <g transform="translate(${w-34} 26)" fill="none" stroke="${color}" stroke-width="1.8" stroke-linejoin="round">${icon}</g>
-<text x="25" y="31" font-size="14" font-weight="700" letter-spacing="1.1">${a}</text>
-<text x="25" y="${dark?65:72}" font-size="${n.id==='reader'?25:(dark&&n.id!=='unknown')?25:27}" font-family="Georgia, serif" font-weight="bold">${b}</text>
-<text x="25" y="${dark?94:105}" font-size="${dark?18:19}">${c}</text></g>\n`
+<text x="25" y="31" font-size="${architecture?13:14}" font-weight="700" letter-spacing="1.1">${a}</text>
+<text x="25" y="${dark?65:72}" font-size="${architecture?25:n.id==='reader'?25:(dark&&n.id!=='unknown')?25:27}" font-family="Georgia, serif" font-weight="bold">${b}</text>
+<text x="25" y="${dark?94:105}" font-size="${dark||architecture?18:19}">${c}</text></g>\n`
   }
   fs.writeFileSync(new URL(base+'.svg'),svg+'</g>\n</svg>\n')
 }

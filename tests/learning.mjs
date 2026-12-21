@@ -58,7 +58,7 @@ assert.match(overview,/Aaron’s Corner is a proposed global forum/)
 assert.doesNotMatch(overview,/r\/science|Rule 2c|LHS 1140b/)
 assert.equal(guide.match(/<details name="review"/g).length,5)
 assert(guide.indexOf('id="checks"')<guide.indexOf('id="case"'))
-assert.equal([...learningAssets.keys()].filter(p=>p.endsWith('.flowcraft.json')).length,5)
+assert.equal([...learningAssets.keys()].filter(p=>p.startsWith('learn/')&&p.endsWith('.flowcraft.json')).length,5)
 const ids=[...guide.matchAll(/ id="([^"]+)"/g)].map(m=>m[1])
 assert.equal(ids.length,new Set(ids).size)
 for(const [,href] of guide.matchAll(/href="([^"]+)"/g)){

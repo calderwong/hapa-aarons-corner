@@ -3,6 +3,19 @@ import {readFileSync} from 'node:fs'
 // The guide is public and self-contained. Do not publish runtime directories,
 // model binaries, experiments in progress or additional files by wildcard.
 export const learningAssets=new Map([
+  ['architecture/index.html','text/html'],
+  ['architecture/architecture.css','text/css'],
+  ['architecture/architecture.js','text/javascript'],
+  ['architecture/model.js','text/javascript'],
+  ['architecture/operator.svg','image/svg+xml'],
+  ['architecture/peers.svg','image/svg+xml'],
+  ['architecture/comparison.svg','image/svg+xml'],
+  ['architecture/comparison.png','image/png'],
+  ['architecture/architecture.pdf','application/pdf'],
+  ...['platform','journey','repair','funding','updates'].flatMap(name=>[
+    ['architecture/flows/'+name+'.svg','image/svg+xml'],
+    ['architecture/flows/'+name+'.flowcraft.json','application/json']
+  ]),
   ['learn/index.html','text/html'],
   ['learn/guide.css','text/css'],
   ['learn/guide.js','text/javascript'],

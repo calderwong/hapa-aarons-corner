@@ -1,0 +1,195 @@
+{
+  "format": "flowcraft",
+  "version": 6,
+  "id": "repair",
+  "title": "How nodes adjust their share of the archive",
+  "description": "A possible repeating policy. Each node runs it on the evidence it can see. Measurements inform the next round. They do not silently change the protocol.",
+  "nodes": [
+    {
+      "id": "observe",
+      "type": "process",
+      "label": "01  /  OBSERVE\nRead the signals\nChecks · reads · exits",
+      "notes": "Use recent checks, failed requests, expiring commitments and bounded support. Expire old reports. Keep private reading histories on the device.",
+      "x": 28,
+      "y": 78,
+      "w": 292,
+      "h": 130,
+      "color": "blue",
+      "status": "none"
+    },
+    {
+      "id": "protect",
+      "type": "decision",
+      "label": "02  /  PRESERVE\nRepair gaps first\nParents · appeals · risks",
+      "notes": "Compare the last verified coverage with the published minimum. Prioritize at-risk dependencies, new voices, minority views and challenges. Advertise any shortfall that remains.",
+      "x": 386,
+      "y": 78,
+      "w": 292,
+      "h": 130,
+      "color": "amber",
+      "status": "none"
+    },
+    {
+      "id": "project",
+      "type": "process",
+      "label": "03  /  FORECAST\nEstimate demand\nRecent history · support",
+      "notes": "Use past eligible demand and freshness to forecast future reads. Cap additional weight from preservation signals. A burst of clicks alone should never displace a required citation.",
+      "x": 744,
+      "y": 78,
+      "w": 292,
+      "h": 130,
+      "color": "blue",
+      "status": "none"
+    },
+    {
+      "id": "offer",
+      "type": "process",
+      "label": "04  /  COORDINATE\nOffer a place\nFree space · time · cost",
+      "notes": "Peers exchange short-lived offers and claims. Choose a willing provider with room and a different failure risk when possible. Reconcile simultaneous claims before rewarding service.",
+      "x": 744,
+      "y": 308,
+      "w": 292,
+      "h": 130,
+      "color": "teal",
+      "status": "none"
+    },
+    {
+      "id": "check",
+      "type": "decision",
+      "label": "05  /  TRANSFER\nVerify a copy\nFetch · check · confirm",
+      "notes": "A surviving provider supplies the bytes. The new host verifies and saves them. A separate read tests availability before anyone relies on the new copy. If no source responds, repair stays pending.",
+      "x": 386,
+      "y": 308,
+      "w": 292,
+      "h": 130,
+      "color": "teal",
+      "status": "none"
+    },
+    {
+      "id": "learn",
+      "type": "process",
+      "label": "06  /  REPEAT\nCompare results\nMisses · waste · cost",
+      "notes": "Compare forecast and actual eligible demand. Renew useful copies. Allow excess assignments to expire after checking coverage and obligations. Feed observations into the next round.",
+      "x": 28,
+      "y": 308,
+      "w": 292,
+      "h": 130,
+      "color": "slate",
+      "status": "none"
+    }
+  ],
+  "edges": [
+    {
+      "id": "observe-protect",
+      "from": "observe",
+      "to": "protect",
+      "fromPort": "right",
+      "toPort": "left",
+      "label": "",
+      "color": "teal",
+      "dashed": false
+    },
+    {
+      "id": "protect-project",
+      "from": "protect",
+      "to": "project",
+      "fromPort": "right",
+      "toPort": "left",
+      "label": "",
+      "color": "teal",
+      "dashed": false
+    },
+    {
+      "id": "project-offer",
+      "from": "project",
+      "to": "offer",
+      "fromPort": "bottom",
+      "toPort": "top",
+      "label": "",
+      "color": "teal",
+      "dashed": false
+    },
+    {
+      "id": "offer-check",
+      "from": "offer",
+      "to": "check",
+      "fromPort": "left",
+      "toPort": "right",
+      "label": "",
+      "color": "teal",
+      "dashed": false
+    },
+    {
+      "id": "check-learn",
+      "from": "check",
+      "to": "learn",
+      "fromPort": "left",
+      "toPort": "right",
+      "label": "",
+      "color": "teal",
+      "dashed": false
+    },
+    {
+      "id": "learn-observe",
+      "from": "learn",
+      "to": "observe",
+      "fromPort": "top",
+      "toPort": "bottom",
+      "label": "Next",
+      "color": "amber",
+      "dashed": true
+    }
+  ],
+  "assets": [],
+  "lighting": {
+    "nodes": {
+      "mode": "solid",
+      "colorMode": "palette",
+      "color": "#35e5ff",
+      "color2": "#b77cff",
+      "intensity": 60,
+      "spread": 10,
+      "width": 1.6,
+      "min": 35,
+      "max": 100,
+      "speed": 0.6,
+      "duty": 50,
+      "phase": 0
+    },
+    "edges": {
+      "mode": "pulse",
+      "colorMode": "custom",
+      "color": "#35e5ff",
+      "color2": "#b77cff",
+      "intensity": 65,
+      "spread": 9,
+      "width": 1.8,
+      "min": 35,
+      "max": 100,
+      "speed": 0.6,
+      "duty": 50,
+      "phase": 0
+    }
+  },
+  "voice": {
+    "playback": "click"
+  },
+  "space": {
+    "mode": "2d",
+    "yaw": -28,
+    "pitch": 32,
+    "zoom": 1,
+    "panX": 0,
+    "panY": 0,
+    "focusX": 0,
+    "focusY": 0,
+    "focusZ": 0,
+    "depth": 24,
+    "grid": true
+  },
+  "view": {
+    "x": 0,
+    "y": 0,
+    "k": 1
+  }
+}

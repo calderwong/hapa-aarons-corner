@@ -10,11 +10,13 @@ Use Node.js 22 or later. Run `npm test`, then `npm run build:pages` in a clean c
 
 The build uses an explicit asset list, the reviewed source Markdown and `.hapa/snapshot.json`. It does not download scripts, fetch the live board or copy the Git directory. The public document preserves all catalog and proposal IDs. Private source locators are omitted. The source digest in `.hapa/board.json` identifies this public edition.
 
-## Publish the field guide
+## Publish the illustrated guides
 
 [Field guide](https://calderwong.github.io/hapa-aarons-corner/learn/) · [Evidence and replay](moderation-lab/README.md)
 
 The local and static readers share the explicit list in `scripts/learning-assets.mjs`. Run `node tests/learning.mjs` and, with the existing browser setup, `node tests/learning-browser.mjs`. The browser check serves the built subpath and the local reader. After publication add `--public` to check the live Pages edition. Review the PDF, links, public source facts and all retained experiment files before publishing. Never copy the model folder, private records or the working directory into the site. An educational revision leaves the board event ledger and its approved snapshot unchanged.
+
+The [network guide](https://calderwong.github.io/hapa-aarons-corner/architecture/) has a separate [source and method note](architecture/README.md). Run `node tests/architecture.mjs` and `node tests/architecture-browser.mjs` before publishing. After deployment, run the browser check again with `--public`. Verify the ten-page PDF, seven diagrams, stand-alone comparison and three public example files. The outage exercise pins their exact bytes from the moderation guide. If those files change, review the evidence and update the manifest, counts, print edition and tests together. Never relax verification to make an example load.
 
 ## Refresh the public board
 

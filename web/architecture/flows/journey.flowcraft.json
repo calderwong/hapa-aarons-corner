@@ -1,0 +1,185 @@
+{
+  "format": "flowcraft",
+  "version": 6,
+  "id": "journey",
+  "title": "How a reply reaches a second reader",
+  "description": "The top row follows a write. The lower row follows a later read, which may start with an entirely different provider.",
+  "nodes": [
+    {
+      "id": "author",
+      "type": "data",
+      "label": "01  /  WRITE\nSign a reply\nAuthor · parent · version",
+      "notes": "The participant approves a public reply. Their application signs a stable reference, payload and parent. If offline, the application keeps a draft or an explicitly queued intent.",
+      "x": 28,
+      "y": 78,
+      "w": 292,
+      "h": 130,
+      "color": "teal",
+      "status": "none"
+    },
+    {
+      "id": "admit",
+      "type": "decision",
+      "label": "02  /  RECEIVING NODE\nCheck the record\nFormat · grant · limits",
+      "notes": "A receiving node checks the version, byte limits, signature, authority and links. Unsupported or invalid records stay out. Missing context stays visible as a gap.",
+      "x": 386,
+      "y": 78,
+      "w": 292,
+      "h": 130,
+      "color": "blue",
+      "status": "none"
+    },
+    {
+      "id": "retain",
+      "type": "database",
+      "label": "03  /  CUSTODY\nAgree to keep it\nBytes · term · receipt",
+      "notes": "Willing peers check the same record before accepting an assignment. Each reports what it actually stored and for how long. One acknowledgment cannot promise other copies.",
+      "x": 744,
+      "y": 78,
+      "w": 292,
+      "h": 130,
+      "color": "slate",
+      "status": "none"
+    },
+    {
+      "id": "locate",
+      "type": "process",
+      "label": "04  /  LATER READ\nFind a provider\nIndex · peer · fallback",
+      "notes": "The reader uses a thread reference and asks a reachable peer. A provider hint is a place to try. If it fails, another peer, relay or imported list may lead to a surviving copy.",
+      "x": 744,
+      "y": 308,
+      "w": 292,
+      "h": 130,
+      "color": "blue",
+      "status": "none"
+    },
+    {
+      "id": "verify",
+      "type": "decision",
+      "label": "05  /  READER\nVerify the bytes\nIdentity · lineage · age",
+      "notes": "Check the record against the expected reference, author history and parent links. Reject an altered response. A valid reply can still have unavailable context.",
+      "x": 386,
+      "y": 308,
+      "w": 292,
+      "h": 130,
+      "color": "teal",
+      "status": "none"
+    },
+    {
+      "id": "view",
+      "type": "terminal",
+      "label": "06  /  RESULT\nOpen the thread\nSource · chosen view",
+      "notes": "Reconstruct the source order from available records. Show coverage, uncertainty and the effect of the selected rules. A private report stays outside the public thread.",
+      "x": 28,
+      "y": 308,
+      "w": 292,
+      "h": 130,
+      "color": "slate",
+      "status": "none"
+    }
+  ],
+  "edges": [
+    {
+      "id": "author-admit",
+      "from": "author",
+      "to": "admit",
+      "fromPort": "right",
+      "toPort": "left",
+      "label": "",
+      "color": "teal",
+      "dashed": false
+    },
+    {
+      "id": "admit-retain",
+      "from": "admit",
+      "to": "retain",
+      "fromPort": "right",
+      "toPort": "left",
+      "label": "",
+      "color": "teal",
+      "dashed": false
+    },
+    {
+      "id": "retain-locate",
+      "from": "retain",
+      "to": "locate",
+      "fromPort": "bottom",
+      "toPort": "top",
+      "label": "Later",
+      "color": "amber",
+      "dashed": true
+    },
+    {
+      "id": "locate-verify",
+      "from": "locate",
+      "to": "verify",
+      "fromPort": "left",
+      "toPort": "right",
+      "label": "",
+      "color": "teal",
+      "dashed": false
+    },
+    {
+      "id": "verify-view",
+      "from": "verify",
+      "to": "view",
+      "fromPort": "left",
+      "toPort": "right",
+      "label": "",
+      "color": "teal",
+      "dashed": false
+    }
+  ],
+  "assets": [],
+  "lighting": {
+    "nodes": {
+      "mode": "solid",
+      "colorMode": "palette",
+      "color": "#35e5ff",
+      "color2": "#b77cff",
+      "intensity": 60,
+      "spread": 10,
+      "width": 1.6,
+      "min": 35,
+      "max": 100,
+      "speed": 0.6,
+      "duty": 50,
+      "phase": 0
+    },
+    "edges": {
+      "mode": "pulse",
+      "colorMode": "custom",
+      "color": "#35e5ff",
+      "color2": "#b77cff",
+      "intensity": 65,
+      "spread": 9,
+      "width": 1.8,
+      "min": 35,
+      "max": 100,
+      "speed": 0.6,
+      "duty": 50,
+      "phase": 0
+    }
+  },
+  "voice": {
+    "playback": "click"
+  },
+  "space": {
+    "mode": "2d",
+    "yaw": -28,
+    "pitch": 32,
+    "zoom": 1,
+    "panX": 0,
+    "panY": 0,
+    "focusX": 0,
+    "focusY": 0,
+    "focusZ": 0,
+    "depth": 24,
+    "grid": true
+  },
+  "view": {
+    "x": 0,
+    "y": 0,
+    "k": 1
+  }
+}

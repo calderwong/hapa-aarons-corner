@@ -1,0 +1,195 @@
+{
+  "format": "flowcraft",
+  "version": 6,
+  "id": "updates",
+  "title": "How the network could change its rules",
+  "description": "Storage adjusts continually. Changing the rules themselves would require a separate, reviewable decision and a compatible release.",
+  "nodes": [
+    {
+      "id": "issue",
+      "type": "data",
+      "label": "01  /  FIND A GAP\nShow the failure\nCoverage · cost · bias",
+      "notes": "Publish a reproducible issue and the version that produced it. Remove personal activity from the evidence. Compare the current policy against a simple fixed-copy baseline.",
+      "x": 28,
+      "y": 78,
+      "w": 292,
+      "h": 130,
+      "color": "blue",
+      "status": "none"
+    },
+    {
+      "id": "trial",
+      "type": "process",
+      "label": "02  /  COMPARE\nTest a change\nReplay · held-out cases",
+      "notes": "Try a different rule on earlier workloads and unseen cases. Check both busy and quiet threads. A faster average cannot excuse losing every copy of an appeal.",
+      "x": 386,
+      "y": 78,
+      "w": 292,
+      "h": 130,
+      "color": "blue",
+      "status": "none"
+    },
+    {
+      "id": "authorize",
+      "type": "decision",
+      "label": "03  /  GOVERNANCE\nReview the rule\nConsent · dissent · scope",
+      "notes": "People and agents can propose a change. Apply the disclosed decision process for this scope. If it is rejected, keep the old rule and the reasons.",
+      "x": 744,
+      "y": 78,
+      "w": 292,
+      "h": 130,
+      "color": "amber",
+      "status": "none"
+    },
+    {
+      "id": "version",
+      "type": "data",
+      "label": "04  /  RELEASE\nPublish a version\nManifest · test vectors",
+      "notes": "An authorized release names its version, activation conditions, compatibility rules, verification examples and a recovery plan. Allow more than one distributor.",
+      "x": 744,
+      "y": 308,
+      "w": 292,
+      "h": 130,
+      "color": "teal",
+      "status": "none"
+    },
+    {
+      "id": "install",
+      "type": "process",
+      "label": "05  /  EACH NODE\nCheck locally\nVerify · stage · activate",
+      "notes": "A node obtains the approved package, checks its origin and runs compatibility tests before activation. It rejects unrecognized changes and reports when it cannot follow a newer rule.",
+      "x": 386,
+      "y": 308,
+      "w": 292,
+      "h": 130,
+      "color": "teal",
+      "status": "none"
+    },
+    {
+      "id": "watch",
+      "type": "process",
+      "label": "06  /  FOLLOW UP\nMeasure again\nRetain history · recover",
+      "notes": "Compare results with the promised improvement. Pause or reverse a harmful rollout under the stated procedure. Preserve signed history and reasons, including contrary findings.",
+      "x": 28,
+      "y": 308,
+      "w": 292,
+      "h": 130,
+      "color": "slate",
+      "status": "none"
+    }
+  ],
+  "edges": [
+    {
+      "id": "issue-trial",
+      "from": "issue",
+      "to": "trial",
+      "fromPort": "right",
+      "toPort": "left",
+      "label": "",
+      "color": "teal",
+      "dashed": false
+    },
+    {
+      "id": "trial-authorize",
+      "from": "trial",
+      "to": "authorize",
+      "fromPort": "right",
+      "toPort": "left",
+      "label": "",
+      "color": "teal",
+      "dashed": false
+    },
+    {
+      "id": "authorize-version",
+      "from": "authorize",
+      "to": "version",
+      "fromPort": "bottom",
+      "toPort": "top",
+      "label": "",
+      "color": "teal",
+      "dashed": false
+    },
+    {
+      "id": "version-install",
+      "from": "version",
+      "to": "install",
+      "fromPort": "left",
+      "toPort": "right",
+      "label": "",
+      "color": "teal",
+      "dashed": false
+    },
+    {
+      "id": "install-watch",
+      "from": "install",
+      "to": "watch",
+      "fromPort": "left",
+      "toPort": "right",
+      "label": "",
+      "color": "teal",
+      "dashed": false
+    },
+    {
+      "id": "watch-issue",
+      "from": "watch",
+      "to": "issue",
+      "fromPort": "top",
+      "toPort": "bottom",
+      "label": "Learn",
+      "color": "amber",
+      "dashed": true
+    }
+  ],
+  "assets": [],
+  "lighting": {
+    "nodes": {
+      "mode": "solid",
+      "colorMode": "palette",
+      "color": "#35e5ff",
+      "color2": "#b77cff",
+      "intensity": 60,
+      "spread": 10,
+      "width": 1.6,
+      "min": 35,
+      "max": 100,
+      "speed": 0.6,
+      "duty": 50,
+      "phase": 0
+    },
+    "edges": {
+      "mode": "pulse",
+      "colorMode": "custom",
+      "color": "#35e5ff",
+      "color2": "#b77cff",
+      "intensity": 65,
+      "spread": 9,
+      "width": 1.8,
+      "min": 35,
+      "max": 100,
+      "speed": 0.6,
+      "duty": 50,
+      "phase": 0
+    }
+  },
+  "voice": {
+    "playback": "click"
+  },
+  "space": {
+    "mode": "2d",
+    "yaw": -28,
+    "pitch": 32,
+    "zoom": 1,
+    "panX": 0,
+    "panY": 0,
+    "focusX": 0,
+    "focusY": 0,
+    "focusZ": 0,
+    "depth": 24,
+    "grid": true
+  },
+  "view": {
+    "x": 0,
+    "y": 0,
+    "k": 1
+  }
+}

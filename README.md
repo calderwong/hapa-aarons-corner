@@ -8,6 +8,14 @@ The community would set the rules. A public AI agent would handle routine modera
 
 [**Start with the illustrated guide to open moderation**](https://calderwong.github.io/hapa-aarons-corner/learn/) · [Read the ten-page PDF](https://calderwong.github.io/hapa-aarons-corner/learn/field-guide.pdf) · [Evidence and experiments](docs/moderation-lab/README.md)
 
+A moderation record only helps if someone can still retrieve it. The proposed **decentralized network** gives each full node the same application, a common set of checks and space for an overlapping portion of the archive. Other people’s computers could still serve the original discussion after its author logs off. That takes independent copies, working connections and people willing to keep providing both.
+
+[**Compare the two architectures**](https://calderwong.github.io/hapa-aarons-corner/architecture/) · [Take a node offline](https://calderwong.github.io/hapa-aarons-corner/architecture/#copies) · [Test a funding cut](https://calderwong.github.io/hapa-aarons-corner/architecture/#forecast) · [Read the network PDF](https://calderwong.github.io/hapa-aarons-corner/architecture/architecture.pdf) · [Sources, diagrams and calculations](docs/architecture/README.md)
+
+![Two copies of a reply can share one provider or live on independently operated computers that run the same checks.](web/architecture/comparison.png)
+
+[Download the comparison image](https://calderwong.github.io/hapa-aarons-corner/architecture/comparison.png) · [Open the vector illustration](https://calderwong.github.io/hapa-aarons-corner/architecture/comparison.svg)
+
 ## What exists today
 
 **Project Seed** is the public starting point for teams building the forum. The [reader](https://calderwong.github.io/hapa-aarons-corner/) connects each [requirement](docs/Aarons_Corner_Full_Requirements_2026-12-20.md) to its [board task](https://calderwong.github.io/hapa-aarons-corner/board/). The discussion network and public moderators remain proposals.
@@ -34,7 +42,7 @@ Each group contains six AC/VT obligations, two scenarios, a delivery package and
 
 ## Read on the web
 
-Open either page above without a login or installation. Both views use the same dated, read-only export. Choose a board card to inspect the task in the reader. Choose a requirement badge to jump back to that exact card. The local reader can also consult the live owner.
+Open the reader, guides or task board without a login or installation. The reader and board use the same dated, read-only export. Choose a board card to inspect the task in the reader. Choose a requirement badge to jump back to that exact card. The local reader can also consult the live owner.
 
 ## Read locally
 

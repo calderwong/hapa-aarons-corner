@@ -1,0 +1,185 @@
+{
+  "format": "flowcraft",
+  "version": 6,
+  "id": "platform",
+  "title": "A company operates the service",
+  "description": "A typical system simplified from several published accounts. A reply can be stored before a worker updates a search index or an analyst runs a report.",
+  "nodes": [
+    {
+      "id": "edge",
+      "type": "process",
+      "label": "01  /  FRONT DOOR\nRoute the request\nEdge · API · load sharing",
+      "notes": "A browser or phone asks the platform to publish. The front door checks request limits. Routing spreads traffic across healthy production servers. Some reads can finish at a cache.",
+      "x": 28,
+      "y": 78,
+      "w": 292,
+      "h": 130,
+      "color": "blue",
+      "status": "none"
+    },
+    {
+      "id": "service",
+      "type": "process",
+      "label": "02  /  LIVE SERVICE\nCheck the reply\nAccount · rules · limits",
+      "notes": "An application server checks the account, thread, request and abuse limits. It directs storage and background work. A separate service may rank the feed.",
+      "x": 386,
+      "y": 78,
+      "w": 292,
+      "h": 130,
+      "color": "slate",
+      "status": "none"
+    },
+    {
+      "id": "write",
+      "type": "database",
+      "label": "03  /  STORAGE\nSave the record\nDatabase · cache",
+      "notes": "The database holds the accepted change. A cache speeds common reads. The application returns the result to the client. A cache can be rebuilt.",
+      "x": 744,
+      "y": 78,
+      "w": 292,
+      "h": 130,
+      "color": "teal",
+      "status": "none"
+    },
+    {
+      "id": "replica",
+      "type": "database",
+      "label": "RECOVERY\nKeep extra copies\nReplicas · backups",
+      "notes": "Replicas can serve reads or take over a failed host. Backups help restore older state. One organization manages the recovery policy, even across multiple regions.",
+      "x": 744,
+      "y": 308,
+      "w": 292,
+      "h": 130,
+      "color": "teal",
+      "status": "none"
+    },
+    {
+      "id": "workers",
+      "type": "process",
+      "label": "BACKGROUND\nProcess events\nIndexes · notifications",
+      "notes": "Other services can use a change event to update an index or notify a reader. Selected events and measurements also support analytics. The dashed connection is a separate path.",
+      "x": 386,
+      "y": 308,
+      "w": 292,
+      "h": 130,
+      "color": "amber",
+      "status": "none"
+    },
+    {
+      "id": "warehouse",
+      "type": "database",
+      "label": "ANALYSIS\nStudy patterns\nData warehouse",
+      "notes": "An analytics warehouse groups historical events for later queries. A request to publish does not have to wait for an analyst to finish a report. This link is conceptual.",
+      "x": 28,
+      "y": 308,
+      "w": 292,
+      "h": 130,
+      "color": "amber",
+      "status": "none"
+    }
+  ],
+  "edges": [
+    {
+      "id": "edge-service",
+      "from": "edge",
+      "to": "service",
+      "fromPort": "right",
+      "toPort": "left",
+      "label": "",
+      "color": "teal",
+      "dashed": false
+    },
+    {
+      "id": "service-write",
+      "from": "service",
+      "to": "write",
+      "fromPort": "right",
+      "toPort": "left",
+      "label": "",
+      "color": "teal",
+      "dashed": false
+    },
+    {
+      "id": "write-replica",
+      "from": "write",
+      "to": "replica",
+      "fromPort": "bottom",
+      "toPort": "top",
+      "label": "",
+      "color": "teal",
+      "dashed": false
+    },
+    {
+      "id": "service-workers",
+      "from": "service",
+      "to": "workers",
+      "fromPort": "bottom",
+      "toPort": "top",
+      "label": "",
+      "color": "amber",
+      "dashed": true
+    },
+    {
+      "id": "workers-warehouse",
+      "from": "workers",
+      "to": "warehouse",
+      "fromPort": "left",
+      "toPort": "right",
+      "label": "",
+      "color": "amber",
+      "dashed": true
+    }
+  ],
+  "assets": [],
+  "lighting": {
+    "nodes": {
+      "mode": "solid",
+      "colorMode": "palette",
+      "color": "#35e5ff",
+      "color2": "#b77cff",
+      "intensity": 60,
+      "spread": 10,
+      "width": 1.6,
+      "min": 35,
+      "max": 100,
+      "speed": 0.6,
+      "duty": 50,
+      "phase": 0
+    },
+    "edges": {
+      "mode": "pulse",
+      "colorMode": "custom",
+      "color": "#35e5ff",
+      "color2": "#b77cff",
+      "intensity": 65,
+      "spread": 9,
+      "width": 1.8,
+      "min": 35,
+      "max": 100,
+      "speed": 0.6,
+      "duty": 50,
+      "phase": 0
+    }
+  },
+  "voice": {
+    "playback": "click"
+  },
+  "space": {
+    "mode": "2d",
+    "yaw": -28,
+    "pitch": 32,
+    "zoom": 1,
+    "panX": 0,
+    "panY": 0,
+    "focusX": 0,
+    "focusY": 0,
+    "focusZ": 0,
+    "depth": 24,
+    "grid": true
+  },
+  "view": {
+    "x": 0,
+    "y": 0,
+    "k": 1
+  }
+}

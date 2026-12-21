@@ -1,0 +1,57 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1064 496" width="1064" height="496" role="img" aria-labelledby="title desc">
+<title id="title">How the network could change its rules</title>
+<desc id="desc">Storage adjusts continually. Changing the rules themselves would require a separate, reviewable decision and a compatible release. Publish a reproducible issue and the version that produced it. Remove personal activity from the evidence. Compare the current policy against a simple fixed-copy baseline. Try a different rule on earlier workloads and unseen cases. Check both busy and quiet threads. A faster average cannot excuse losing every copy of an appeal. People and agents can propose a change. Apply the disclosed decision process for this scope. If it is rejected, keep the old rule and the reasons. An authorized release names its version, activation conditions, compatibility rules, verification examples and a recovery plan. Allow more than one distributor. A node obtains the approved package, checks its origin and runs compatibility tests before activation. It rejects unrecognized changes and reports when it cannot follow a newer rule. Compare results with the promised improvement. Pause or reverse a harmful rollout under the stated procedure. Preserve signed history and reasons, including contrary findings.</desc>
+<defs>
+<pattern id="grid" width="14" height="14" patternUnits="userSpaceOnUse"><circle cx="4" cy="4" r="1" fill="#244c44" opacity=".15"/></pattern>
+<marker id="arrow0" viewBox="0 0 10 10" markerWidth="5" markerHeight="5" refX="10" refY="5" orient="auto"><path d="M0 0L10 5L0 10Z" fill="#33685e"/></marker><marker id="arrow1" viewBox="0 0 10 10" markerWidth="5" markerHeight="5" refX="10" refY="5" orient="auto"><path d="M0 0L10 5L0 10Z" fill="#ae5019"/></marker>
+</defs>
+<rect width="100%" height="100%" rx="18" fill="#f6f4ea"/>
+<rect width="100%" height="100%" rx="18" fill="url(#grid)"/>
+<g font-family="Arial, sans-serif" fill="#244c44">
+<text x="28" y="42" font-size="17" font-weight="bold" letter-spacing="1.6">HOW THE NETWORK COULD CHANGE ITS RULES</text>
+<text x="1036" y="42" text-anchor="end" font-family="monospace" font-size="16">FIG. 06</text>
+<path d="M 311 143 L 386 143" stroke="#33685e" stroke-width="3.5" fill="none" stroke-linejoin="round" marker-end="url(#arrow0)"/>
+<path d="M 678 143 L 744 143" stroke="#33685e" stroke-width="3.5" fill="none" stroke-linejoin="round" marker-end="url(#arrow0)"/>
+<path d="M 890 208 L 890 308" stroke="#33685e" stroke-width="3.5" fill="none" stroke-linejoin="round" marker-end="url(#arrow0)"/>
+<path d="M 753 373 L 678 373" stroke="#33685e" stroke-width="3.5" fill="none" stroke-linejoin="round" marker-end="url(#arrow0)"/>
+<path d="M 386 373 L 320 373" stroke="#33685e" stroke-width="3.5" fill="none" stroke-linejoin="round" marker-end="url(#arrow0)"/>
+<path d="M 174 308 L 174 208" stroke="#ae5019" stroke-width="3.5" fill="none" stroke-linejoin="round" stroke-dasharray="7 6" marker-end="url(#arrow1)"/>
+<rect x="138" y="243" width="72" height="30" rx="7" fill="#f6f4ea"/><text x="174" y="264" font-size="19" font-weight="bold" fill="#ae5019" text-anchor="middle">Learn</text>
+<g transform="translate(28 78)" fill="#254f6a">
+<rect x="9" y="0" width="274" height="130" rx="13" fill="#d5e6f0" stroke="#254f6a" stroke-width="1.4"/>
+<g transform="translate(258 26)" fill="none" stroke="#254f6a" stroke-width="1.8" stroke-linejoin="round"><path d="M-6 -8H2L7 -3V8H-6ZM2 -8V-3H7M-3 1H4M-3 5H2"/></g>
+<text x="25" y="31" font-size="13" font-weight="700" letter-spacing="1.1">01  /  FIND A GAP</text>
+<text x="25" y="72" font-size="25" font-family="Georgia, serif" font-weight="bold">Show the failure</text>
+<text x="25" y="105" font-size="18">Coverage · cost · bias</text></g>
+<g transform="translate(386 78)" fill="#254f6a">
+<rect x="0" y="0" width="292" height="130" rx="13" fill="#d5e6f0" stroke="#254f6a" stroke-width="1.4"/>
+<g transform="translate(258 26)" fill="none" stroke="#254f6a" stroke-width="1.8" stroke-linejoin="round"><path d="M-8 -6H7M-8 0H7M-8 6H7"/><circle cx="-3" cy="-6" r="2"/><circle cx="3" r="2"/><circle cx="-3" cy="6" r="2"/></g>
+<text x="25" y="31" font-size="13" font-weight="700" letter-spacing="1.1">02  /  COMPARE</text>
+<text x="25" y="72" font-size="25" font-family="Georgia, serif" font-weight="bold">Test a change</text>
+<text x="25" y="105" font-size="18">Replay · held-out cases</text></g>
+<g transform="translate(744 78)" fill="#823812">
+<rect x="0" y="0" width="292" height="130" rx="13" fill="#ffe0b5" stroke="#823812" stroke-width="1.4"/>
+<g transform="translate(258 26)" fill="none" stroke="#823812" stroke-width="1.8" stroke-linejoin="round"><path d="M0 -9L9 0L0 9L-9 0Z"/></g>
+<text x="25" y="31" font-size="13" font-weight="700" letter-spacing="1.1">03  /  GOVERNANCE</text>
+<text x="25" y="72" font-size="25" font-family="Georgia, serif" font-weight="bold">Review the rule</text>
+<text x="25" y="105" font-size="18">Consent · dissent · scope</text></g>
+<g transform="translate(744 308)" fill="#164e43">
+<rect x="9" y="0" width="274" height="130" rx="13" fill="#d3ecda" stroke="#164e43" stroke-width="1.4"/>
+<g transform="translate(258 26)" fill="none" stroke="#164e43" stroke-width="1.8" stroke-linejoin="round"><path d="M-6 -8H2L7 -3V8H-6ZM2 -8V-3H7M-3 1H4M-3 5H2"/></g>
+<text x="25" y="31" font-size="13" font-weight="700" letter-spacing="1.1">04  /  RELEASE</text>
+<text x="25" y="72" font-size="25" font-family="Georgia, serif" font-weight="bold">Publish a version</text>
+<text x="25" y="105" font-size="18">Manifest · test vectors</text></g>
+<g transform="translate(386 308)" fill="#164e43">
+<rect x="0" y="0" width="292" height="130" rx="13" fill="#d3ecda" stroke="#164e43" stroke-width="1.4"/>
+<g transform="translate(258 26)" fill="none" stroke="#164e43" stroke-width="1.8" stroke-linejoin="round"><path d="M-8 -6H7M-8 0H7M-8 6H7"/><circle cx="-3" cy="-6" r="2"/><circle cx="3" r="2"/><circle cx="-3" cy="6" r="2"/></g>
+<text x="25" y="31" font-size="13" font-weight="700" letter-spacing="1.1">05  /  EACH NODE</text>
+<text x="25" y="72" font-size="25" font-family="Georgia, serif" font-weight="bold">Check locally</text>
+<text x="25" y="105" font-size="18">Verify · stage · activate</text></g>
+<g transform="translate(28 308)" fill="#f6f7db">
+<rect x="0" y="0" width="292" height="130" rx="13" fill="#18493f" stroke="#f6f7db" stroke-width="1.4"/>
+<g transform="translate(258 26)" fill="none" stroke="#f6f7db" stroke-width="1.8" stroke-linejoin="round"><path d="M-8 -6H7M-8 0H7M-8 6H7"/><circle cx="-3" cy="-6" r="2"/><circle cx="3" r="2"/><circle cx="-3" cy="6" r="2"/></g>
+<text x="25" y="31" font-size="13" font-weight="700" letter-spacing="1.1">06  /  FOLLOW UP</text>
+<text x="25" y="72" font-size="25" font-family="Georgia, serif" font-weight="bold">Measure again</text>
+<text x="25" y="105" font-size="18">Retain history · recover</text></g>
+</g>
+</svg>
