@@ -7,7 +7,11 @@ Aaron’s Corner is a decentralized global town hall for conversations between h
 
 **First end-to-end proof.** A phone publishes a signed criticism. A second participant replies. Independent nodes accept custody. A charter view folds the post, a reader inspects the original and an appeal restores its position. Shut down the author’s node and the first gateway while settlement is unavailable. Another provider must still return the same verified thread, decisions and appeal history. The first discussion trial covers publishing and retrieval at G1, followed by accountable review at G2.
 
+**Follow the reply.** [Walk through a challenge in Project Seed](https://calderwong.github.io/hapa-aarons-corner/#follow-a-reply) or start with [the record other computers must keep](#ac-mod-001). Compare [what a charter can change](#ac-chr-003) with [what the agent has to disclose](#ac-mod-003). Then ask [who can reverse the decision](#ac-chr-004) and [what happens if the last accessible copy goes missing](#at-31). The [moderation guide](https://calderwong.github.io/hapa-aarons-corner/learn/) and [network guide](https://calderwong.github.io/hapa-aarons-corner/architecture/) illustrate those questions.
+
 **Readiness.** The planning application and interface demonstrations supply examples. The 185 inherited requirements and 18 additions are drafts. All 38 end-to-end scenarios await execution and all 22 architecture decisions remain unratified. This edition integrates 70 later proposals into the same product model. No live service, spending authorization, training consent or deployment is established here.
+
+**How to use the illustrations.** [Find an example by question](#illustrated-reading-paths) or follow the diagrams in each chapter. Examples explain the draft. They contribute no acceptance evidence. [Moderation PDF](https://calderwong.github.io/hapa-aarons-corner/learn/field-guide.pdf) · [Network PDF](https://calderwong.github.io/hapa-aarons-corner/architecture/architecture.pdf)
 
 **Contents**
 
@@ -36,11 +40,25 @@ Aaron’s Corner is a decentralized global town hall for conversations between h
 
 **What changed.** BEN adds a lifecycle benchmark beyond application performance tests. MOD moves the normal execution of presentation rules from human moderation to autonomous public agents under a verifiable mandate. VAL adds an external market for eligible data and services. The proposal keeps the existing reciprocal training obligations for covered material. Removing a human moderator can remove one source of discretion while leaving biases in rules, training, tools, memory, selection and appeals. Commercial demand can fund custody while also rewarding volume or capture. These risks are part of acceptance.
 
+> **[Could a sponsor quietly change the outcome?](https://calderwong.github.io/hapa-aarons-corner/learn/#audit)**
+>
+> Trace a decision to the agreed rule, public memory, model weights and the people who approved each revision. Look for a private exception or different treatment of a critic.
+>
+> [Open in Project Seed](https://calderwong.github.io/hapa-aarons-corner/#visual-audit) · [AC-MOD-003](#ac-mod-003) · [AC-MOD-005](#ac-mod-005) · [AT-14](#at-14)
+
 The original 185 AC/VT pairs keep their identifiers and wording. This revision adds 18 pairs, six scenarios, three delivery packages and three open design decisions. U16–U18 record the owner’s direction. Metrics, gate placement, process designs and tests are proposals. No objective has passed on the strength of this specification. See the [fork and evaluation guide](BENCHMARK.md) for a first run.
 
 ### The governing principle
 
 CJ corrected the design to **“without censorship.”** A valid public contribution remains independently addressable, including criticism of a founder, sponsor, majority, model, charter or the protocol itself. A person can choose a curated view, inspect what it changed and return to source chronology. A provider may isolate an unsafe payload, protect confidential evidence or report local non-service. Such limits require a bounded reason and a review path wherever disclosure is safe. They confer no global erasure power.
+
+> **[Who decides what a reader sees?](https://calderwong.github.io/hapa-aarons-corner/learn/#openness)**
+>
+> Compare a discussion in source order with a community’s chosen view. A reader can reveal a valid original and challenge how a rule affected it.
+>
+> ![Read a single discussion in source order and through an agreed charter. A folded reply remains linked to its original and to the decision that changed its placement.](../web/learn/flows/conversation.svg)
+>
+> [Open in Project Seed](https://calderwong.github.io/hapa-aarons-corner/#visual-openness) · [AC-CST-001](#ac-cst-001) · [AC-CHR-003](#ac-chr-003) · [AT-03](#at-03)
 
 | Keep separate | Question the product must answer |
 |---|---|
@@ -53,6 +71,14 @@ CJ corrected the design to **“without censorship.”** A valid public contribu
 ### Scope and language
 
 A **Corner** is a community with a stable identity, purpose and versioned charter. The **Commons** is the reader’s entry point. A **Sticky Conflict Post** is the persistent discussion and evidence dossier for a dispute. A **full node** serves signed records and contributes bounded resources. A **light client** reads and signs through selectable providers. A **Frame** is an equal-weight, contribution-earned unit for directing eligible work. A **quest** specifies that work and its acceptance terms. A **capsule** fixes the inputs and conditions of a run. A **watcher** checks a declared condition under a limited grant.
+
+> **[Who controls the copies?](https://calderwong.github.io/hapa-aarons-corner/architecture/#compare)**
+>
+> Compare two copies behind one company’s front door with two copies held by independent operators. A machine failure and the loss of a whole service put different things at risk.
+>
+> ![Two copies can still depend on a single company. In the proposed network, operators A and B both keep the same record while holding different parts of the archive.](../web/architecture/comparison.svg)
+>
+> [Open in Project Seed](https://calderwong.github.io/hapa-aarons-corner/#visual-compare) · [AC-STO-002](#ac-sto-002) · [AC-MOD-001](#ac-mod-001) · [AT-01](#at-01)
 
 The complete target includes independent publishing and discovery, appeals, public Red, Blue and Green analysis, private agents, closed-loop work, shared media, recovery, learning, portability and eventual operation without the founders. The first trial uses synthetic media and nonspendable balances. Reading public material, posting a valid contribution and opening an appeal require no Frame purchase.
 
@@ -80,6 +106,14 @@ Open on the Commons. Offer **Topics of Interest**, **Recent Activity** and **Ope
 
 A contributor chooses a pseudonym and Corner, drafts a title with text or a link, previews the audience and terms, then signs with a device under their control. Nested replies retain their parent and cited version. A late child displays a missing-parent marker until it can be attached. Share links resolve the network, object and version independently of a gateway. Label author edits, let the reader compare revisions and show which version an assessment used. Concurrent edits branch visibly until the author reconciles them. Never silently overwrite an earlier branch.
 
+> **[What happens between signing and reading?](https://calderwong.github.io/hapa-aarons-corner/architecture/#journey)**
+>
+> Follow a reply through local checks, storage and a second reader’s verification. A signed reply can travel even when an unrelated payment must wait.
+>
+> ![The author signs once, receiving peers check the record, and a later reader can verify it through a different provider.](../web/architecture/flows/journey.svg)
+>
+> [Open in Project Seed](https://calderwong.github.io/hapa-aarons-corner/#visual-journey) · [AC-UX-008](#ac-ux-008) · [ADR-03](#adr-03) · [EP-03](#ep-03)
+
 Separate **discard a private draft**, **cancel an unsent item**, **clear this device’s copy**, **withdraw a published version** and **request protective handling**. Explain replication before publication. Append a withdrawal notice and stop normal promotion of the withdrawn body. Preserve references and reply structure. Mark previously distributed copies as potentially recoverable elsewhere. A withdrawal cannot promise erasure from independent peers, exports or trained models. A local block limits what the person sees and receives. It conveys no global removal power.
 
 On exit, export authored records, versions, references, subscriptions, feed settings and outstanding receipts with explicit scope and omissions. Keep private drafts, signing recovery and public training exports separate. A provider never needs the root secret. Use separate pseudonyms without publicly linking them by default. Disclose provider-visible metadata and avoid promising anonymity.
@@ -90,13 +124,33 @@ On exit, export authored records, versions, references, subscriptions, feed sett
 
 Offer one Windows, macOS and Linux full-node package and an HTTPS home-screen web app on phones. Pair a real phone with an operator it selects, retain fallback providers and verify signed source history. Separate the origin supplying executable code, providers supplying data and the person controlling keys. Verify pairing on a real second device separately from any preview toggle. Hypercore/Pear are the design starting point. The precise stack and bootstrap arrangements still need evidence.
 
+> **[What runs on a full node?](https://calderwong.github.io/hapa-aarons-corner/architecture/#node)**
+>
+> The same installation gives a person a reader and serves other people’s requests. A phone can use another provider while keeping control of its signing key.
+>
+> ![Each desktop runs the reader and the same checks. The letters show overlapping records on four computers. A phone can choose one of them as its provider.](../web/architecture/peers.svg)
+>
+> [Open in Project Seed](https://calderwong.github.io/hapa-aarons-corner/#visual-node) · [AC-INT-001](#ac-int-001) · [ADR-02](#adr-02) · [EP-05](#ep-05)
+
 Offline, show cached records with age and coverage. Keep drafts local. Queue only an explicitly authorized publication, with a stable intent reference. Show queued, received, source durable, below replica target, verified copies and rejection separately. Recheck authority, expiry, target version and applicable terms before sending. Pause for review if any consequential condition changed. Preserve the draft after rejection. Retry without duplicate posts and reconcile a missing acknowledgment before treating a cancellation as successful. Settlement loss leaves ordinary publication available and conflicting spends pending.
 
 **Proposed acceptance** — Queue a reply, restart, restore a connection, drop the first acknowledgment and switch gateways. Exactly one accepted reply resolves under the right parent. A second queued item facing a changed grant stays private for review. Using three independent full-node processes and a separate phone, stop the author node and initial gateway after independent custody acknowledgments. Retrieve and verify the original plus lineage on a surviving peer. With all copies gone, show unavailable. Retain the baseline’s proposed test targets of visible degradation within 10 seconds and a fallback attempt within 30 seconds under a declared test profile.
 
+> **[Can I still read it after the host leaves?](https://calderwong.github.io/hapa-aarons-corner/architecture/#copies)**
+>
+> Take a holder offline before and after repair. A fingerprint lets the reader check a copy, but cannot recreate missing bytes.
+>
+> [Open in Project Seed](https://calderwong.github.io/hapa-aarons-corner/#visual-copies) · [AC-STO-005](#ac-sto-005) · [AT-01](#at-01) · [AT-31](#at-31)
+
 ### Give support a measurable effect without selling control
 
 Before enrollment, show measured free space and separate limits for disk, bandwidth, compute and metered networks. The initial contribution is **10 GB**. The draft’s decimal interpretation includes common material, assigned discussion data, indexes, proofs and staging overhead. Disclose binaries, models and private archives separately. Do not promise to store the entire network. A smaller device can remain a participant with reduced service. Pausing new assignments leaves existing obligations visible. Draining or retiring announces shortfalls and requests repair.
+
+> **[How much of 10 GB can hold discussions?](https://calderwong.github.io/hapa-aarons-corner/architecture/#capacity)**
+>
+> Change the number of computers, space reserved for common data and the number of copies. The remainder sets a ceiling on distinct content.
+>
+> [Open in Project Seed](https://calderwong.github.io/hapa-aarons-corner/#visual-capacity) · [AC-STO-001](#ac-sto-001) · [ADR-06](#adr-06) · [AT-05](#at-05)
 
 Keep these controls distinct. The names and exact rules are proposals.
 
@@ -114,15 +168,37 @@ A qualifying upvote should increase weight when other factors are equal and capa
 
 **Proposed acceptance** — At the agreed disk ceiling, compare two otherwise equal posts. Valid additional support changes the allocation preference without spending a Frame. Flood one item with repeat votes and remove a host. Preserve required dependencies and appeals or report a measured shortage. No duplicated reward or extra constitutional vote appears.
 
+> **[When does forecasting help?](https://calderwong.github.io/hapa-aarons-corner/architecture/#forecast)**
+>
+> Compare a forecast with fixed targets under the same limits. A rush can arrive before the extra copies. A preservation vote can alter priority without spending funds.
+>
+> [Open in Project Seed](https://calderwong.github.io/hapa-aarons-corner/#visual-forecast) · [AC-STO-003](#ac-sto-003) · [AC-UX-006](#ac-ux-006) · [AT-05](#at-05)
+
 ### Moderate a view, protect people and allow appeal
 
 Show a source chronology and clearly named optional charter views. A reader may reveal a valid public original, compare views, mute, block, report or appeal without a payment or a successful appeal first. In the target system, an autonomous public agent proposes an annotation, reroute or collapse and a separate validator automatically applies only actions authorized for this view. During shadow evaluation, record the proposed change without affecting real readers. A moderator cannot quietly override either result. A charter never rewrites a source or penalizes someone solely for criticizing a founder or the charter itself.
 
 Record the target version, charter version and clause, author or agent profile, policy, prompt, permitted input, rationale, decision, actual action and appeal route. Keep a non-sensitive public explanation for private evidence, plus a restricted review path. Label incomplete replay. A report of private information cannot make that information public again. Distinguish malformed submissions, spam limits, harassment, dangerous payloads, local non-service, voluntary filtering and viewpoint disputes. Bound repeat reports, new-account floods and mention storms. Never treat a report count as a verdict.
 
+> **[When can the moderator act?](https://calderwong.github.io/hapa-aarons-corner/learn/#rules)**
+>
+> Suppose a Corner adopts a rule like r/science’s Rule 2c. It keeps the first discussion of a paper whose score exceeds 100 and collapses later repeats in one view. An independent check would need to establish the paper, the order of crossing and the agent’s authority. The example leaves the view unchanged if any check fails.
+>
+> ![A local check separates the AI’s recommendation from its authority to change one view. Missing evidence or an invalid mandate stops the action.](../web/learn/flows/authority.svg)
+>
+> [Open in Project Seed](https://calderwong.github.io/hapa-aarons-corner/#visual-rules) · [AC-CHR-005](#ac-chr-005) · [AC-MOD-004](#ac-mod-004) · [AT-35](#at-35)
+
 Route a dispute to a reviewer independent of the original decision where possible. Show reviewer, conflict disclosures, pending status, escalation route, outcome and evidence. If no reviewer is available, show that gap. A reversal restores placement in the affected view, links prior decisions and reaches cached clients after reconnection. Humans and agents may propose amendments with reasons. Their ability to propose confers no right to adopt them.
 
 **Proposed acceptance** — Compare paired criticisms, an off-topic post, spam and a private-data report. Verify original access for safe material, no sensitive disclosure, a clause-specific notice and a successful reversal in the original thread position. A later charter version cannot retroactively alter the old receipt.
+
+> **[What can the public evidence establish?](https://calderwong.github.io/hapa-aarons-corner/learn/#case)**
+>
+> A real r/science repost notice linked to a second discussion. Could both reports be about the same study? A publication identifier helps check that. The notice alone cannot establish the order in which the posts passed 100 or which rule revision applied. It provides no evidence of a sponsor’s involvement.
+>
+> ![A public r/science notice points to another discussion. The reports alone cannot show which discussion passed the score threshold first.](../web/learn/flows/evidence.svg)
+>
+> [Open in Project Seed](https://calderwong.github.io/hapa-aarons-corner/#visual-case) · [AC-CHR-002](#ac-chr-002) · [AC-MOD-004](#ac-mod-004) · [AT-03](#at-03)
 
 ### Keep a Sticky Conflict Post useful
 
@@ -136,6 +212,14 @@ Give each continuing dispute a permanent link and visible entry in its Corner, e
 
 Show the same human-readable terms and machine-readable policy version on both clients. Reading and ordinary retrieval or inference create no training grant. For a covered new contribution, explain the author’s rights, exact version, covered material and reciprocal duty before publication. Record explicit acknowledgment and scope. Never treat earlier contributions, a user’s entire archive, a linked work, private agent memory or recovery evidence as covered by default. Exclude mixed-rights material until compatible authority is established. Keep a private draft if the contributor declines. Whether an author can publish outside the training pool is a governance decision. Preserve an accessible way to challenge the policy itself.
 
+> **[Can a public reply become training data?](https://calderwong.github.io/hapa-aarons-corner/learn/#rights)**
+>
+> Trace permission and attribution from a contribution through a lesson or model to a new reply. Reading, training and commercial licensing have separate conditions.
+>
+> ![A contribution can lead to a lesson, a model and a new reply. The proposed training and commercial routes check permission separately.](../web/learn/flows/rights.svg)
+>
+> [Open in Project Seed](https://calderwong.github.io/hapa-aarons-corner/#visual-rights) · [AC-SUP-004](#ac-sup-004) · [AC-VAL-001](#ac-val-001) · [AT-37](#at-37)
+
 For training or fine-tuning covered by reciprocal terms, require usable learned weights and open-source training and inference code. Check base dependencies, adapters, configurations, licenses, dataset lineage and downstream notices. Record missing evidence. A badge or repository URL does not establish compliance. A dispute pauses future cooperative export of affected records pending review and appeal. No promise of retroactive unlearning. Keep export eligibility separate from source visibility, rewards and membership.
 
 **Proposed acceptance** — Mix a new authorized post, a quote, a private draft, a legacy post and a disputed reply. The training export includes only eligible material with version, attribution, applicable terms and exclusion accounting. A policy change cannot rewrite earlier grants. A closed dependency preventing usable release leaves compliance unresolved.
@@ -143,6 +227,14 @@ For training or fine-tuning covered by reciprocal terms, require usable learned 
 ### Earn, delegate and recover
 
 An earning identity chooses a quest, checks what counts as success and commits existing Frames to named slots. A personal agent may use only a bounded delegation. An operator can earn through eligible custody, delivery or computation. An independent reviewer accepts completion against the declared method even if the result contradicts the sponsor. Unused funding returns according to the original contract.
+
+> **[Why would someone keep a node online?](https://calderwong.github.io/hapa-aarons-corner/architecture/#funding)**
+>
+> Distinguish keeping a rarely read record from delivering it on request. Each needs its own evidence. Paying for either grants no say over a moderator’s decision.
+>
+> ![A host sees a need and the terms it would accept. Evidence of storage or delivery supports a claim. What operators renew determines future coverage.](../web/architecture/flows/funding.svg)
+>
+> [Open in Project Seed](https://calderwong.github.io/hapa-aarons-corner/#visual-funding) · [AC-STO-009](#ac-sto-009) · [AC-GOV-002](#ac-gov-002) · [AT-14](#at-14)
 
 A participant can register a recovery policy in advance. After device loss, witnesses evaluate a specific new controller and notify existing controllers. A challenge pauses finalization. Recovery restores control of the same identity. Private history requires separate recovery material. A three-seat Campfire (🔥 🪑🪑🪑) begins with three distinct founding identities. A physical ceremony additionally asks for three consenting people, devices, a fresh challenge and a jointly signed manifest. A ceremony never proves unique personhood.
 
@@ -160,11 +252,25 @@ A human–agent team chooses a version of Project Seed, declares an evaluation p
 
 A reviewer reproduces a candidate, compares outcomes and traces a user-reported problem to the release and requirement that produced it. The team proposes a change to the wording or an additional ID, adds a failing regression case and tests a correction. It can also change its own process, for example by moving rights review earlier. A merge records the provenance of the ideas adopted and the alternatives declined. Preserve the previous benchmark version and run a fresh comparison on the merged baseline. Repeat with independent release authority, an iteration cap, a resource budget and a stop path.
 
+> **[How can two teams learn from the same failure?](https://calderwong.github.io/hapa-aarons-corner/learn/#teams)**
+>
+> Start with one version of the requirements, compare observed outcomes and follow a proposed fix into a second release. Keep failed attempts and contrary findings.
+>
+> ![Two teams can start from the same requirements, compare their evidence, adopt a tested improvement and repeat the comparison.](../web/learn/flows/benchmark.svg)
+>
+> [Open in Project Seed](https://calderwong.github.io/hapa-aarons-corner/#visual-teams) · [AC-BEN-001](#ac-ben-001) · [EP-17](#ep-17) · [AT-34](#at-34)
+
 ### Follow a contribution through learning and paid use
 
 A participant opens a lesson based on a thread. The citation resolves to the precise revision, speaker, surrounding dispute, source license, translator and editor. An eligible builder can obtain an authorized package for open-source, open-weight public use, then program an agent or train a model. When it returns, the reply exposes its operator, code or model, build and dataset ancestry. Show specific retrieved passages separately. An ancestor in a training corpus does not establish that a passage caused an output.
 
 A closed-system buyer sees a catalog of approved offers, price basis, permitted purpose, exclusions, audit requirements and service levels. The buyer requests a quote. At delivery the system rechecks rights, issues a receipt and credits eligible contributors and verified service providers. A party can challenge authorship, eligibility or an allocation without losing discussion access. Withdrawals and disputes change future availability according to the grant and applicable law. Publish what can and cannot be recalled.
+
+> **[Where could the money go?](https://calderwong.github.io/hapa-aarons-corner/learn/#value)**
+>
+> Remove a buyer’s revenue from an example budget. Deduct refunds, costs, reserves and disputed amounts before considering any contribution or service payment.
+>
+> [Open in Project Seed](https://calderwong.github.io/hapa-aarons-corner/#visual-value) · [AC-VAL-005](#ac-val-005) · [AC-VAL-006](#ac-val-006) · [AT-38](#at-38)
 
 ## 3 Technical design
 
@@ -172,7 +278,23 @@ A closed-system buyer sees a catalog of approved offers, price basis, permitted 
 
 The reference design uses a desktop coordinator, isolated peer, signing, media and model workers, and an HTTPS gateway for the phone’s progressive web app (PWA). Evaluate Hypercore author logs, Corestore, Hyperbee or Hyperdrive indexes and artifacts, Hyperswarm peer discovery and optional Pear packaging. The phone may use streaming subscriptions through independent providers. Do not assume native peer transport inside the browser. A local event loop schedules work. Separate agreement rules govern network finality.
 
+> **[What does a large platform do behind the scenes?](https://calderwong.github.io/hapa-aarons-corner/architecture/#company)**
+>
+> Follow a request through the services that route it, save a comment, build an index and analyze traffic. The diagram combines common patterns with published Reddit engineering accounts.
+>
+> ![A large service can route requests to many servers under one operator. Saving a reply, updating an index and running a report are distinct jobs.](../web/architecture/flows/platform.svg)
+>
+> [Open in Project Seed](https://calderwong.github.io/hapa-aarons-corner/#visual-company) · [AC-UX-004](#ac-ux-004) · [AC-NFR-003](#ac-nfr-003)
+
 An author signs an event under a valid controller version. A peer verifies it, persists it and returns the achieved durability level. Other nodes accept explicitly scoped custody. Indexers build replaceable thread, feed and search views from checkpoints. Readers verify source bytes and lineage independently of ranking. Cache eviction changes availability. Preserve accepted checkpoints to detect later conflicting histories, including writer truncation. Mark conflicting branches and withhold unsupported continuity claims.
+
+> **[What deserves the next copy?](https://calderwong.github.io/hapa-aarons-corner/architecture/#repair)**
+>
+> Keep the parent, the evidence and the appeal available even when a popular reply attracts nearly all the reads. A late check may reveal a gap that needs repair first.
+>
+> ![Nodes compare recent checks, repair gaps, estimate demand, find willing hosts and verify transfers. Results inform the next round.](../web/architecture/flows/repair.svg)
+>
+> [Open in Project Seed](https://calderwong.github.io/hapa-aarons-corner/#visual-repair) · [AC-STO-003](#ac-sto-003) · [AC-STO-004](#ac-sto-004) · [AT-05](#at-05)
 
 Keep exclusive transitions such as issuance, spending and protected role changes on one accepted settlement history per network. Replay from genesis and finalized transitions. Verify snapshots against rules and state roots. Never silently merge incompatible spending histories. The proposed metered EVM has zero-priced gas. Bound deterministic operations and keep model calls and outside network reads out of settlement.
 
@@ -341,6 +463,12 @@ Use versioned, portable records with a stable ID, parent revisions, actor or acc
 
 **What can be proved.** Any verifier should check a mandate, rule version, evidence integrity and whether the recorded operation is permitted. Replay model behavior under a declared runtime and compare divergence separately. A model’s rationale cannot demonstrate its internal cognition, the sincerity of a human or the absence of bias. Measure errors against independently reviewed examples, publish contested labels, and test matched language, viewpoint and authority changes. Report the fraction of eligible cases acted on, abstentions, false restrictions, missed violations, reversals and appeal time with denominators and uncertainty. Predeclare thresholds and floors. An abstaining agent cannot claim fairness by handling no hard cases.
 
+> **[What happens if a source is missing?](https://calderwong.github.io/hapa-aarons-corner/learn/#search)**
+>
+> The same search model can return a different top match when a paper disappears from its list. Compare saved runs. To reproduce a decision, a reviewer needs both the model weights and the information the agent could retrieve at the time.
+>
+> [Open in Project Seed](https://calderwong.github.io/hapa-aarons-corner/#visual-search) · [AC-AGT-006](#ac-agt-006) · [AC-MOD-003](#ac-mod-003) · [AT-21](#at-21)
+
 **Economic boundary.** Public access, inclusion in an open training package, external commercial use and eligibility for payment are separate permissions. For a given period, reconcile gross receipts with refunds, documented costs, reserves, holds and allocated shares, counting each unit once. A proposed synthetic example uses 100 units, 5 refunded, 15 costs, 10 reserved, 10 disputed and 60 allocated across contributors and operators. It specifies no production split. Publish earned service evidence and detect duplicate or collusive claims. Report recurring revenue relative to actual recurring costs, service coverage and dependency on individual buyers. Keep money outside Frame supply, votes, ranking, training consent and moderator authority.
 
 ### Interoperability and portability
@@ -395,9 +523,23 @@ The following choices affect the first product trial. The proposed decision owne
 
 **Appeal authority remains unresolved.** Compare a rotating local panel with an independent cross-Corner reviewer selected under a disclosed policy. Test conflicts, capture, delay, access to restricted evidence, reversals and escalation when nobody is available. An agent’s recommendation alone cannot make its decision final.
 
+> **[How could participants test for favoritism?](https://calderwong.github.io/hapa-aarons-corner/learn/#checks)**
+>
+> Change the named party while keeping the relevant facts the same. Check the approved release and who could override it. A repeatable decision can still implement a biased rule.
+>
+> [Open in Project Seed](https://calderwong.github.io/hapa-aarons-corner/#visual-checks) · [AC-AGT-009](#ac-agt-009) · [AC-MOD-005](#ac-mod-005) · [AT-36](#at-36)
+
 **Training policy remains unresolved.** AC-UX-002 permits publication under validity and bounded anti-abuse rules. Making reciprocal training terms mandatory for all public posts would change that participation rule. Treat it as a proposed amendment requiring a separate decision. Until then, never infer a grant from publication. Decide how contributor capacity, minors, delegated agents, third-party content, distillation, downstream releases, internal use, timing, withdrawal and remedies are handled. Obtain rights review before activation. Neither the demo acknowledgment nor reading an existing post establishes permission. Review changes through a versioned proposal with affected-party consent.
 
 **Authority to change the system.** Publish each change with author, exact difference, affected participants, alternatives, risk, evaluation, decision rule, dissent, activation checkpoint, expiration and recovery procedure. Humans and agents can contribute reasons. Separate eligibility from number of keys, resource ownership and Frame balance. Emergency measures require narrow scope, expiry, audit and appeal. No founder exemption.
+
+> **[Who can update the rules?](https://calderwong.github.io/hapa-aarons-corner/architecture/#changes)**
+>
+> Separate daily synchronization from a change to the rules everyone checks. Test what happens when the original distributor leaves or a release has to be reversed.
+>
+> ![Peers can report failures, test alternatives, review a proposal and verify a release. A change in demand alone cannot authorize a new rule.](../web/architecture/flows/updates.svg)
+>
+> [Open in Project Seed](https://calderwong.github.io/hapa-aarons-corner/#visual-changes) · [AC-GOV-009](#ac-gov-009) · [ADR-19](#adr-19) · [AT-30](#at-30)
 
 ### Architecture decisions
 
@@ -659,6 +801,8 @@ Maintain open reciprocity for covered contributions. Evaluate separately license
 Each AC record below contains a proposed obligation, an acceptance check with its original VT identifier, a gate, priority, origin and responsible role. **MUST** is the inherited conformance priority. **RESEARCH** calls for evaluation. A role is a planning responsibility. U and S references resolve in Appendix C. The linked proposals resolve in Appendix B and add concrete cases to the same obligations. Each proposal is counted once even if it refines several requirements.
 
 The numeric limits and implementation candidates retain draft standing. G0 through G2 use synthetic assets. G3 is the earliest candidate for live settlement and remains blocked by rights, governance, recovery and independent review. Production media custody obligations at earlier stages are tested with approved substitutes until the rights gate clears.
+
+**Find a worked example.** [Choose a question](#illustrated-reading-paths) to reach the part of the catalog it explains. The [reader](https://calderwong.github.io/hapa-aarons-corner/#5-requirements-catalog) places examples beside individual requirements. A board badge reports work status independently of the illustration.
 
 | Domain | Records | Domain | Records |
 |---|---|---|---|
@@ -3064,6 +3208,12 @@ Before live Frames, require a rights-cleared media registry, count and credits, 
 
 The 32 inherited scenarios and six added cases (AT-33 through AT-38) are proposed and unexecuted. Each blocks its stated gate until assessed with the required evidence. Preserve observations, failed trials and limitations. Use consented, non-sensitive fixtures and separate shadow networks. The checks in the participant journeys and Appendix B supplement these cases. They do not retroactively change the recorded acceptance history.
 
+> **[Would the town hall survive without its founders?](https://calderwong.github.io/hapa-aarons-corner/architecture/#evidence)**
+>
+> Test new installs, independent custody and retrieval after the original operators leave. Check whether loss of funding leaves a quiet objection or its supporting evidence unreachable.
+>
+> [Open in Project Seed](https://calderwong.github.io/hapa-aarons-corner/#visual-evidence) · [AC-NFR-009](#ac-nfr-009) · [AT-30](#at-30) · [AT-38](#at-38)
+
 ### G0 scenarios
 
 <a id="at-06"></a>
@@ -3543,6 +3693,35 @@ Examples include the proposed labels for the upvote controls, default charter vi
 ## Appendix C Sources and status
 
 The 20 December development objectives add U16–U18 as owner direction. The [prior public draft](https://github.com/calderwong/hapa-aarons-corner/blob/ab66749a7ec1206a1002c1e2f342d8c23526bd91/docs/Aarons_Corner_Full_Requirements_2026-12-20.md) preserves the pre-objectives baseline. New acceptance checks and policy options are proposed for review. The new mandate for autonomous execution extends the earlier recommendation role. Open training obligations continue for already covered data.
+
+### Illustrated reading paths
+
+Each question opens the relevant chapter of one of the two guides. The references lead back to the obligations, proposed tests and decisions in this edition. They identify places to investigate, without changing the scope of any task. The reader can demonstrate selected checks in place.
+
+| Question | Related requirements, decisions and trials |
+|---|---|
+| [Who decides what a reader sees?](https://calderwong.github.io/hapa-aarons-corner/learn/#openness) | [AC-CST-001](#ac-cst-001) · [AC-CST-002](#ac-cst-002) · [AC-CST-005](#ac-cst-005) · [AC-CST-006](#ac-cst-006) · [AC-UX-003](#ac-ux-003) · [AC-CHR-001](#ac-chr-001) · [AC-CHR-002](#ac-chr-002) · [AC-CHR-003](#ac-chr-003) · [AC-CHR-004](#ac-chr-004) · [AC-CHR-006](#ac-chr-006) · [ADR-04](#adr-04) · [AT-02](#at-02) · [AT-03](#at-03) · [EP-06](#ep-06) · [APPEAL](#4-decisions-and-alternatives) |
+| [Who controls the copies?](https://calderwong.github.io/hapa-aarons-corner/architecture/#compare) | [AC-CST-003](#ac-cst-003) · [AC-CST-008](#ac-cst-008) · [AC-UX-002](#ac-ux-002) · [AC-STO-002](#ac-sto-002) · [AC-MOD-001](#ac-mod-001) · [EP-18](#ep-18) · [AT-01](#at-01) |
+| [What does a large platform do behind the scenes?](https://calderwong.github.io/hapa-aarons-corner/architecture/#company) | [AC-UX-004](#ac-ux-004) · [AC-NFR-002](#ac-nfr-002) · [AC-NFR-003](#ac-nfr-003) |
+| [What runs on a full node?](https://calderwong.github.io/hapa-aarons-corner/architecture/#node) | [AC-INT-001](#ac-int-001) · [AC-INT-002](#ac-int-002) · [AC-INT-003](#ac-int-003) · [AC-INT-004](#ac-int-004) · [AC-IDN-003](#ac-idn-003) · [ADR-01](#adr-01) · [ADR-02](#adr-02) · [EP-05](#ep-05) |
+| [What happens between signing and reading?](https://calderwong.github.io/hapa-aarons-corner/architecture/#journey) | [AC-UX-001](#ac-ux-001) · [AC-UX-008](#ac-ux-008) · [AC-STO-006](#ac-sto-006) · [AC-INT-005](#ac-int-005) · [AC-INT-008](#ac-int-008) · [AC-MOD-001](#ac-mod-001) · [ADR-03](#adr-03) · [EP-03](#ep-03) · [AT-12](#at-12) |
+| [Can I still read it after the host leaves?](https://calderwong.github.io/hapa-aarons-corner/architecture/#copies) | [AC-STO-004](#ac-sto-004) · [AC-STO-005](#ac-sto-005) · [AC-STO-007](#ac-sto-007) · [AC-UX-005](#ac-ux-005) · [AC-MOD-001](#ac-mod-001) · [AC-NFR-004](#ac-nfr-004) · [AC-NFR-005](#ac-nfr-005) · [AT-01](#at-01) · [AT-31](#at-31) · [EP-04](#ep-04) |
+| [How much of 10 GB can hold discussions?](https://calderwong.github.io/hapa-aarons-corner/architecture/#capacity) | [AC-STO-001](#ac-sto-001) · [AC-STO-002](#ac-sto-002) · [AC-STO-008](#ac-sto-008) · [AC-MED-010](#ac-med-010) · [ADR-06](#adr-06) · [AT-05](#at-05) |
+| [What deserves the next copy?](https://calderwong.github.io/hapa-aarons-corner/architecture/#repair) | [AC-STO-003](#ac-sto-003) · [AC-STO-004](#ac-sto-004) · [AC-STO-007](#ac-sto-007) · [AC-STO-010](#ac-sto-010) · [AC-DEL-001](#ac-del-001) · [AC-DEL-003](#ac-del-003) · [EP-04](#ep-04) · [AT-05](#at-05) |
+| [When does forecasting help?](https://calderwong.github.io/hapa-aarons-corner/architecture/#forecast) | [AC-STO-003](#ac-sto-003) · [AC-UX-006](#ac-ux-006) · [AC-BEN-002](#ac-ben-002) · [AT-05](#at-05) · [SIGNALS](#4-decisions-and-alternatives) |
+| [Could a sponsor quietly change the outcome?](https://calderwong.github.io/hapa-aarons-corner/learn/#audit) | [AC-UX-007](#ac-ux-007) · [AC-AGT-005](#ac-agt-005) · [AC-AGT-006](#ac-agt-006) · [AC-AGT-007](#ac-agt-007) · [AC-AGT-010](#ac-agt-010) · [AC-CHR-008](#ac-chr-008) · [AC-MOD-003](#ac-mod-003) · [AC-MOD-005](#ac-mod-005) · [ADR-12](#adr-12) · [ADR-21](#adr-21) · [AT-21](#at-21) · [AT-35](#at-35) · [AT-14](#at-14) |
+| [How could participants test for favoritism?](https://calderwong.github.io/hapa-aarons-corner/learn/#checks) | [AC-AGT-009](#ac-agt-009) · [AC-AGT-012](#ac-agt-012) · [AC-SEC-006](#ac-sec-006) · [AC-SEC-008](#ac-sec-008) · [AC-SEC-009](#ac-sec-009) · [AC-CHR-007](#ac-chr-007) · [AC-MOD-005](#ac-mod-005) · [AC-GOV-005](#ac-gov-005) · [AC-FRM-005](#ac-frm-005) · [AC-JOB-006](#ac-job-006) · [AT-14](#at-14) · [AT-22](#at-22) · [AT-36](#at-36) · [APPEAL](#4-decisions-and-alternatives) |
+| [What can the public evidence establish?](https://calderwong.github.io/hapa-aarons-corner/learn/#case) | [AC-CHR-002](#ac-chr-002) · [AC-DEL-004](#ac-del-004) · [AC-DEL-005](#ac-del-005) · [AC-AGT-003](#ac-agt-003) · [AC-MOD-004](#ac-mod-004) · [AT-03](#at-03) |
+| [What happens if a source is missing?](https://calderwong.github.io/hapa-aarons-corner/learn/#search) | [AC-AGT-006](#ac-agt-006) · [AC-AGT-008](#ac-agt-008) · [AC-JOB-002](#ac-job-002) · [AC-JOB-007](#ac-job-007) · [AC-MOD-003](#ac-mod-003) · [AT-21](#at-21) · [AT-35](#at-35) |
+| [When can the moderator act?](https://calderwong.github.io/hapa-aarons-corner/learn/#rules) | [AC-CHR-005](#ac-chr-005) · [AC-CHR-008](#ac-chr-008) · [AC-CST-004](#ac-cst-004) · [AC-MOD-002](#ac-mod-002) · [AC-MOD-004](#ac-mod-004) · [AC-SEC-001](#ac-sec-001) · [ADR-21](#adr-21) · [AT-35](#at-35) · [EP-06](#ep-06) |
+| [Can a public reply become training data?](https://calderwong.github.io/hapa-aarons-corner/learn/#rights) | [AC-SUP-001](#ac-sup-001) · [AC-SUP-003](#ac-sup-003) · [AC-SUP-004](#ac-sup-004) · [AC-SUP-005](#ac-sup-005) · [AC-SUP-006](#ac-sup-006) · [AC-VAL-001](#ac-val-001) · [AC-VAL-002](#ac-val-002) · [AC-VAL-003](#ac-val-003) · [AC-VAL-004](#ac-val-004) · [ADR-22](#adr-22) · [AT-37](#at-37) · [EP-19](#ep-19) · [RIGHTS](#4-decisions-and-alternatives) |
+| [Why would someone keep a node online?](https://calderwong.github.io/hapa-aarons-corner/architecture/#funding) | [AC-STO-009](#ac-sto-009) · [AC-FRM-002](#ac-frm-002) · [AC-FRM-008](#ac-frm-008) · [AC-FRM-012](#ac-frm-012) · [AC-JOB-012](#ac-job-012) · [AC-GOV-002](#ac-gov-002) · [AC-GOV-004](#ac-gov-004) · [ADR-11](#adr-11) · [AT-11](#at-11) · [AT-14](#at-14) · [SERVICE](#4-decisions-and-alternatives) |
+| [Where could the money go?](https://calderwong.github.io/hapa-aarons-corner/learn/#value) | [AC-SUP-002](#ac-sup-002) · [AC-VAL-005](#ac-val-005) · [AC-VAL-006](#ac-val-006) · [AC-FRM-005](#ac-frm-005) · [ADR-22](#adr-22) · [AT-27](#at-27) · [AT-38](#at-38) |
+| [Who can update the rules?](https://calderwong.github.io/hapa-aarons-corner/architecture/#changes) | [AC-CST-009](#ac-cst-009) · [AC-GOV-001](#ac-gov-001) · [AC-GOV-007](#ac-gov-007) · [AC-GOV-008](#ac-gov-008) · [AC-GOV-009](#ac-gov-009) · [AC-MOD-006](#ac-mod-006) · [AC-NFR-008](#ac-nfr-008) · [AC-NFR-009](#ac-nfr-009) · [ADR-19](#adr-19) · [AT-29](#at-29) · [AT-30](#at-30) · [AT-36](#at-36) · [EP-16](#ep-16) |
+| [How can two teams learn from the same failure?](https://calderwong.github.io/hapa-aarons-corner/learn/#teams) | [AC-BEN-001](#ac-ben-001) · [AC-BEN-002](#ac-ben-002) · [AC-BEN-003](#ac-ben-003) · [AC-BEN-004](#ac-ben-004) · [AC-BEN-005](#ac-ben-005) · [AC-BEN-006](#ac-ben-006) · [AC-NFR-001](#ac-nfr-001) · [ADR-20](#adr-20) · [EP-17](#ep-17) · [AT-33](#at-33) · [AT-34](#at-34) |
+| [Would the town hall survive without its founders?](https://calderwong.github.io/hapa-aarons-corner/architecture/#evidence) | [AC-CST-009](#ac-cst-009) · [AC-NFR-009](#ac-nfr-009) · [AC-GOV-009](#ac-gov-009) · [AC-VAL-006](#ac-val-006) · [AT-30](#at-30) · [AT-31](#at-31) · [AT-38](#at-38) · [EP-16](#ep-16) |
+
+The [public moderation notes](moderation-lab/README.md) identify the Reddit record, preserved evidence and retrieval experiment. The [network notes](architecture/README.md) separate Reddit engineering reports from the proposed design and give the assumptions behind the storage and funding exercises. These illustrations and links extend the [preceding requirements edition](https://github.com/calderwong/hapa-aarons-corner/blob/c1f101d13a3591466c37922a2b8e1f3ac3aae498/docs/Aarons_Corner_Full_Requirements_2026-12-20.md). The issued requirements, verification checks, author intent and task definitions are unchanged.
 
 ### Authority and edition history
 

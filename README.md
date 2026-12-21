@@ -28,6 +28,20 @@ A moderation record only helps if someone can still retrieve it. The proposed **
 
 [Local Overwatch board](http://127.0.0.1:5181/?project=hapa-app-hapa-aarons-corner) · [Quest Keeper index](http://127.0.0.1:8768/) · [Board binding](.hapa/board.json)
 
+## Follow one reply through the requirements
+
+[Start with a reply that criticizes a sponsor](https://calderwong.github.io/hapa-aarons-corner/#follow-a-reply). The AI moderator collapses it in one community view. The first computer holding it then goes offline. How would a reader find out what happened?
+
+| Question | What to try in Project Seed | What is still open |
+|---|---|---|
+| Who can still serve the reply? | [Take the first host offline](https://calderwong.github.io/hapa-aarons-corner/#ac-mod-001). Compare repairing a copy with losing both hosts first. | [Which discussions get extra copies when space runs short?](https://calderwong.github.io/hapa-aarons-corner/#ac-sto-003) |
+| Did the agreed rule authorize the change? | [Check a private override or a different set of weights](https://calderwong.github.io/hapa-aarons-corner/#ac-mod-003). Compare the result with a complete record. | [How could the community detect unequal treatment?](https://calderwong.github.io/hapa-aarons-corner/#visual-checks) |
+| Can the author challenge it? | [Follow the appeal](https://calderwong.github.io/hapa-aarons-corner/#reply-appeal) from the signed original to a recorded outcome. | [Who has independent review authority?](https://calderwong.github.io/hapa-aarons-corner/#task/APPEAL) |
+
+The reply above is an illustration. [The r/science notice](https://calderwong.github.io/hapa-aarons-corner/#visual-case) is a separate public example with gaps in the evidence. It makes no claim about a sponsor or a moderator’s motives.
+
+[Browse all 20 questions](https://calderwong.github.io/hapa-aarons-corner/#illustrated-reading-paths) or [open the index in the Markdown](docs/Aarons_Corner_Full_Requirements_2026-12-20.md#illustrated-reading-paths). Each example points to requirements and proposed tests. The badges show the board’s assessment of the work. Trying an example does not change that assessment.
+
 ## Development objectives
 
 [Read the owner objectives](https://calderwong.github.io/hapa-aarons-corner/#development-objectives) · [Fork Project Seed](https://github.com/calderwong/hapa-aarons-corner/fork) · [Run a comparison](docs/BENCHMARK.md)

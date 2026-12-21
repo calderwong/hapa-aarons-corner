@@ -1,11 +1,12 @@
 import {objectives,ordered,bind,read,md} from './model.mjs'
+import {illustrations} from './reading.mjs'
 const ids=JSON.parse(read('.hapa/tasks.json'))
 const snapshot=JSON.parse(read('.hapa/snapshot.json'))
 const columns=new Set(['backlog','ready','in_progress','review','blocked','done'])
 export const capabilities={node:bind.node,contract_version:'aarons-corner.seed/1',stage:'Project Seed',owner:bind.owner,features:['reader','objectives','benchmark-template','board','task','io','docs','standards'],routes:['/health','/capabilities','/v1/docs','/v1/board','/v1/io','/v1/task/{key}']}
 export const health={ok:true,service:bind.node,stage:capabilities.stage,version:'0.1.0'}
 export function documents(){
-  return {requirements:md,benchmark:read('docs/BENCHMARK.md'),readme:read('README.md'),adoption:read('docs/HAPA_NODE.md'),operations:read('docs/OPERATIONS.md'),provenance:read('docs/UPSTREAM_PROVENANCE.md'),agents:read('AGENTS.md'),binding:bind}
+  return {requirements:md,illustrations,benchmark:read('docs/BENCHMARK.md'),readme:read('README.md'),adoption:read('docs/HAPA_NODE.md'),operations:read('docs/OPERATIONS.md'),provenance:read('docs/UPSTREAM_PROVENANCE.md'),agents:read('AGENTS.md'),binding:bind}
 }
 export function project(cut,mode='live',error=null){
   if(cut?.project?.id!==bind.project||!Array.isArray(cut.tasks))throw Error('Wrong project or missing task list')

@@ -3,6 +3,9 @@ import {readFileSync} from 'node:fs'
 // The guide is public and self-contained. Do not publish runtime directories,
 // model binaries, experiments in progress or additional files by wildcard.
 export const learningAssets=new Map([
+  ['reading.js','text/javascript'],
+  ['reading.css','text/css'],
+  ['reader-return.js','text/javascript'],
   ['architecture/index.html','text/html'],
   ['architecture/architecture.css','text/css'],
   ['architecture/architecture.js','text/javascript'],

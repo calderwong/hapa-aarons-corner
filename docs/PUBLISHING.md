@@ -10,6 +10,14 @@ Use Node.js 22 or later. Run `npm test`, then `npm run build:pages` in a clean c
 
 The build uses an explicit asset list, the reviewed source Markdown and `.hapa/snapshot.json`. It does not download scripts, fetch the live board or copy the Git directory. The public document preserves all catalog and proposal IDs. Private source locators are omitted. The source digest in `.hapa/board.json` identifies this public edition.
 
+## Check illustrations in the requirements
+
+The master document contains the questions, captions, image links and [task index](Aarons_Corner_Full_Requirements_2026-12-20.md#illustrated-reading-paths). The reader builds its links from the same index. When updating a question, keep the linked title and guide destination identical in its callout and index row. Keep examples outside the requirement and verification paragraphs. Check the guide anchor and the text alternative for every image. A new exercise also needs a reviewed reader control and a browser check.
+
+Run `node tests/reading.mjs` to validate the links and asset list. After building Pages, run `node tests/reading-browser.mjs` using the existing browser setup. It checks both delivery paths, exercises, keyboard controls, phone widths, guide returns and task links. After publication, repeat with `--public`.
+
+Editorial changes to the master change its SHA-256. Review the new digest in `.hapa/board.json` and confirm it matches both the built edition and the exported task edition. For an illustration-only revision, compare every task definition and status with the preceding edition. The approved board snapshot and task event history must remain unchanged. If an obligation or test has changed, treat it as a requirements revision and review the mapping before publication.
+
 ## Publish the illustrated guides
 
 [Field guide](https://calderwong.github.io/hapa-aarons-corner/learn/) · [Evidence and replay](moderation-lab/README.md)
