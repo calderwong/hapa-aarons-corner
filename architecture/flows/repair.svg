@@ -1,0 +1,57 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1064 496" width="1064" height="496" role="img" aria-labelledby="title desc">
+<title id="title">How nodes adjust their share of the archive</title>
+<desc id="desc">A possible repeating policy. Each node runs it on the evidence it can see. Measurements inform the next round. They do not silently change the protocol. Use recent checks, failed requests, expiring commitments and bounded support. Expire old reports. Keep private reading histories on the device. Compare the last verified coverage with the published minimum. Prioritize at-risk dependencies, new voices, minority views and challenges. Advertise any shortfall that remains. Use past eligible demand and freshness to forecast future reads. Cap additional weight from preservation signals. A burst of clicks alone should never displace a required citation. Peers exchange short-lived offers and claims. Choose a willing provider with room and a different failure risk when possible. Reconcile simultaneous claims before rewarding service. A surviving provider supplies the bytes. The new host verifies and saves them. A separate read tests availability before anyone relies on the new copy. If no source responds, repair stays pending. Compare forecast and actual eligible demand. Renew useful copies. Allow excess assignments to expire after checking coverage and obligations. Feed observations into the next round.</desc>
+<defs>
+<pattern id="grid" width="14" height="14" patternUnits="userSpaceOnUse"><circle cx="4" cy="4" r="1" fill="#244c44" opacity=".15"/></pattern>
+<marker id="arrow0" viewBox="0 0 10 10" markerWidth="5" markerHeight="5" refX="10" refY="5" orient="auto"><path d="M0 0L10 5L0 10Z" fill="#33685e"/></marker><marker id="arrow1" viewBox="0 0 10 10" markerWidth="5" markerHeight="5" refX="10" refY="5" orient="auto"><path d="M0 0L10 5L0 10Z" fill="#ae5019"/></marker>
+</defs>
+<rect width="100%" height="100%" rx="18" fill="#f6f4ea"/>
+<rect width="100%" height="100%" rx="18" fill="url(#grid)"/>
+<g font-family="Arial, sans-serif" fill="#244c44">
+<text x="28" y="42" font-size="17" font-weight="bold" letter-spacing="1.6">HOW NODES ADJUST THEIR SHARE OF THE ARCHIVE</text>
+<text x="1036" y="42" text-anchor="end" font-family="monospace" font-size="16">FIG. 04</text>
+<path d="M 320 143 L 386 143" stroke="#33685e" stroke-width="3.5" fill="none" stroke-linejoin="round" marker-end="url(#arrow0)"/>
+<path d="M 678 143 L 744 143" stroke="#33685e" stroke-width="3.5" fill="none" stroke-linejoin="round" marker-end="url(#arrow0)"/>
+<path d="M 890 208 L 890 308" stroke="#33685e" stroke-width="3.5" fill="none" stroke-linejoin="round" marker-end="url(#arrow0)"/>
+<path d="M 744 373 L 678 373" stroke="#33685e" stroke-width="3.5" fill="none" stroke-linejoin="round" marker-end="url(#arrow0)"/>
+<path d="M 386 373 L 320 373" stroke="#33685e" stroke-width="3.5" fill="none" stroke-linejoin="round" marker-end="url(#arrow0)"/>
+<path d="M 174 308 L 174 208" stroke="#ae5019" stroke-width="3.5" fill="none" stroke-linejoin="round" stroke-dasharray="7 6" marker-end="url(#arrow1)"/>
+<rect x="138" y="243" width="72" height="30" rx="7" fill="#f6f4ea"/><text x="174" y="264" font-size="19" font-weight="bold" fill="#ae5019" text-anchor="middle">Next</text>
+<g transform="translate(28 78)" fill="#254f6a">
+<rect x="0" y="0" width="292" height="130" rx="13" fill="#d5e6f0" stroke="#254f6a" stroke-width="1.4"/>
+<g transform="translate(258 26)" fill="none" stroke="#254f6a" stroke-width="1.8" stroke-linejoin="round"><path d="M-8 -6H7M-8 0H7M-8 6H7"/><circle cx="-3" cy="-6" r="2"/><circle cx="3" r="2"/><circle cx="-3" cy="6" r="2"/></g>
+<text x="25" y="31" font-size="13" font-weight="700" letter-spacing="1.1">01  /  OBSERVE</text>
+<text x="25" y="72" font-size="25" font-family="Georgia, serif" font-weight="bold">Read the signals</text>
+<text x="25" y="105" font-size="18">Checks · reads · exits</text></g>
+<g transform="translate(386 78)" fill="#823812">
+<rect x="0" y="0" width="292" height="130" rx="13" fill="#ffe0b5" stroke="#823812" stroke-width="1.4"/>
+<g transform="translate(258 26)" fill="none" stroke="#823812" stroke-width="1.8" stroke-linejoin="round"><path d="M0 -9L9 0L0 9L-9 0Z"/></g>
+<text x="25" y="31" font-size="13" font-weight="700" letter-spacing="1.1">02  /  PRESERVE</text>
+<text x="25" y="72" font-size="25" font-family="Georgia, serif" font-weight="bold">Repair gaps first</text>
+<text x="25" y="105" font-size="18">Parents · appeals · risks</text></g>
+<g transform="translate(744 78)" fill="#254f6a">
+<rect x="0" y="0" width="292" height="130" rx="13" fill="#d5e6f0" stroke="#254f6a" stroke-width="1.4"/>
+<g transform="translate(258 26)" fill="none" stroke="#254f6a" stroke-width="1.8" stroke-linejoin="round"><path d="M-8 -6H7M-8 0H7M-8 6H7"/><circle cx="-3" cy="-6" r="2"/><circle cx="3" r="2"/><circle cx="-3" cy="6" r="2"/></g>
+<text x="25" y="31" font-size="13" font-weight="700" letter-spacing="1.1">03  /  FORECAST</text>
+<text x="25" y="72" font-size="25" font-family="Georgia, serif" font-weight="bold">Estimate demand</text>
+<text x="25" y="105" font-size="18">Recent history · support</text></g>
+<g transform="translate(744 308)" fill="#164e43">
+<rect x="0" y="0" width="292" height="130" rx="13" fill="#d3ecda" stroke="#164e43" stroke-width="1.4"/>
+<g transform="translate(258 26)" fill="none" stroke="#164e43" stroke-width="1.8" stroke-linejoin="round"><path d="M-8 -6H7M-8 0H7M-8 6H7"/><circle cx="-3" cy="-6" r="2"/><circle cx="3" r="2"/><circle cx="-3" cy="6" r="2"/></g>
+<text x="25" y="31" font-size="13" font-weight="700" letter-spacing="1.1">04  /  COORDINATE</text>
+<text x="25" y="72" font-size="25" font-family="Georgia, serif" font-weight="bold">Offer a place</text>
+<text x="25" y="105" font-size="18">Free space · time · cost</text></g>
+<g transform="translate(386 308)" fill="#164e43">
+<rect x="0" y="0" width="292" height="130" rx="13" fill="#d3ecda" stroke="#164e43" stroke-width="1.4"/>
+<g transform="translate(258 26)" fill="none" stroke="#164e43" stroke-width="1.8" stroke-linejoin="round"><path d="M0 -9L9 0L0 9L-9 0Z"/></g>
+<text x="25" y="31" font-size="13" font-weight="700" letter-spacing="1.1">05  /  TRANSFER</text>
+<text x="25" y="72" font-size="25" font-family="Georgia, serif" font-weight="bold">Verify a copy</text>
+<text x="25" y="105" font-size="18">Fetch · check · confirm</text></g>
+<g transform="translate(28 308)" fill="#f6f7db">
+<rect x="0" y="0" width="292" height="130" rx="13" fill="#18493f" stroke="#f6f7db" stroke-width="1.4"/>
+<g transform="translate(258 26)" fill="none" stroke="#f6f7db" stroke-width="1.8" stroke-linejoin="round"><path d="M-8 -6H7M-8 0H7M-8 6H7"/><circle cx="-3" cy="-6" r="2"/><circle cx="3" r="2"/><circle cx="-3" cy="6" r="2"/></g>
+<text x="25" y="31" font-size="13" font-weight="700" letter-spacing="1.1">06  /  REPEAT</text>
+<text x="25" y="72" font-size="25" font-family="Georgia, serif" font-weight="bold">Compare results</text>
+<text x="25" y="105" font-size="18">Misses · waste · cost</text></g>
+</g>
+</svg>

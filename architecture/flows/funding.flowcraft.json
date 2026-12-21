@@ -1,0 +1,195 @@
+{
+  "format": "flowcraft",
+  "version": 6,
+  "id": "funding",
+  "title": "Why someone might keep a node online",
+  "description": "The incentive hypothesis. Real costs are paid locally. Renewing service depends on its value to participants, eligible rewards and verifiable evidence of useful work.",
+  "nodes": [
+    {
+      "id": "need",
+      "type": "data",
+      "label": "01  /  NEED\nName the work\nStorage or delivery",
+      "notes": "A public need identifies an object, size, term and check. A cold archive can need another keeper even if nobody is reading it today.",
+      "x": 28,
+      "y": 78,
+      "w": 292,
+      "h": 130,
+      "color": "teal",
+      "status": "none"
+    },
+    {
+      "id": "budget",
+      "type": "process",
+      "label": "02  /  TERMS\nSet a limit\nScope · proof · reward",
+      "notes": "Publish eligibility, funding limits, deadlines, dispute terms and evidence requirements. Volunteer work is possible. Never promise an unfunded reward.",
+      "x": 386,
+      "y": 78,
+      "w": 292,
+      "h": 130,
+      "color": "amber",
+      "status": "none"
+    },
+    {
+      "id": "host",
+      "type": "process",
+      "label": "03  /  OPERATOR\nChoose to help\nDisk · power · upload",
+      "notes": "An operator compares the benefit of keeping the forum available with wear, electricity, bandwidth and any eligible reward. They accept only work within their limits.",
+      "x": 744,
+      "y": 78,
+      "w": 292,
+      "h": 130,
+      "color": "blue",
+      "status": "none"
+    },
+    {
+      "id": "service",
+      "type": "database",
+      "label": "04  /  SERVICE\nStore or serve\nRetention · useful reads",
+      "notes": "A storage assignment needs evidence across its term. A delivery claim needs a valid request and a bounded receipt. Possessing a file name or repeatedly asking yourself earns nothing.",
+      "x": 744,
+      "y": 308,
+      "w": 292,
+      "h": 130,
+      "color": "teal",
+      "status": "none"
+    },
+    {
+      "id": "review",
+      "type": "decision",
+      "label": "05  /  REVIEW\nCheck the claim\nDuplicates · disputes",
+      "notes": "Reviewers check terms and reject duplicate claims. Disputed work waits. Use separate records for verified work, earned Frames and any authorized financial allocation.",
+      "x": 386,
+      "y": 308,
+      "w": 292,
+      "h": 130,
+      "color": "amber",
+      "status": "none"
+    },
+    {
+      "id": "renew",
+      "type": "process",
+      "label": "06  /  RENEWAL\nStay or withdraw\nCoverage · shortfalls",
+      "notes": "An operator renews, reduces capacity or gives notice. Measure who stays and where coverage fails as funding changes. A sponsor has no authority to select a winner or change a ranking.",
+      "x": 28,
+      "y": 308,
+      "w": 292,
+      "h": 130,
+      "color": "slate",
+      "status": "none"
+    }
+  ],
+  "edges": [
+    {
+      "id": "need-budget",
+      "from": "need",
+      "to": "budget",
+      "fromPort": "right",
+      "toPort": "left",
+      "label": "",
+      "color": "teal",
+      "dashed": false
+    },
+    {
+      "id": "budget-host",
+      "from": "budget",
+      "to": "host",
+      "fromPort": "right",
+      "toPort": "left",
+      "label": "",
+      "color": "teal",
+      "dashed": false
+    },
+    {
+      "id": "host-service",
+      "from": "host",
+      "to": "service",
+      "fromPort": "bottom",
+      "toPort": "top",
+      "label": "",
+      "color": "teal",
+      "dashed": false
+    },
+    {
+      "id": "service-review",
+      "from": "service",
+      "to": "review",
+      "fromPort": "left",
+      "toPort": "right",
+      "label": "",
+      "color": "teal",
+      "dashed": false
+    },
+    {
+      "id": "review-renew",
+      "from": "review",
+      "to": "renew",
+      "fromPort": "left",
+      "toPort": "right",
+      "label": "",
+      "color": "teal",
+      "dashed": false
+    },
+    {
+      "id": "renew-need",
+      "from": "renew",
+      "to": "need",
+      "fromPort": "top",
+      "toPort": "bottom",
+      "label": "Again",
+      "color": "amber",
+      "dashed": true
+    }
+  ],
+  "assets": [],
+  "lighting": {
+    "nodes": {
+      "mode": "solid",
+      "colorMode": "palette",
+      "color": "#35e5ff",
+      "color2": "#b77cff",
+      "intensity": 60,
+      "spread": 10,
+      "width": 1.6,
+      "min": 35,
+      "max": 100,
+      "speed": 0.6,
+      "duty": 50,
+      "phase": 0
+    },
+    "edges": {
+      "mode": "pulse",
+      "colorMode": "custom",
+      "color": "#35e5ff",
+      "color2": "#b77cff",
+      "intensity": 65,
+      "spread": 9,
+      "width": 1.8,
+      "min": 35,
+      "max": 100,
+      "speed": 0.6,
+      "duty": 50,
+      "phase": 0
+    }
+  },
+  "voice": {
+    "playback": "click"
+  },
+  "space": {
+    "mode": "2d",
+    "yaw": -28,
+    "pitch": 32,
+    "zoom": 1,
+    "panX": 0,
+    "panY": 0,
+    "focusX": 0,
+    "focusY": 0,
+    "focusZ": 0,
+    "depth": 24,
+    "grid": true
+  },
+  "view": {
+    "x": 0,
+    "y": 0,
+    "k": 1
+  }
+}

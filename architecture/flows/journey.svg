@@ -1,0 +1,56 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1064 496" width="1064" height="496" role="img" aria-labelledby="title desc">
+<title id="title">How a reply reaches a second reader</title>
+<desc id="desc">The top row follows a write. The lower row follows a later read, which may start with an entirely different provider. The participant approves a public reply. Their application signs a stable reference, payload and parent. If offline, the application keeps a draft or an explicitly queued intent. A receiving node checks the version, byte limits, signature, authority and links. Unsupported or invalid records stay out. Missing context stays visible as a gap. Willing peers check the same record before accepting an assignment. Each reports what it actually stored and for how long. One acknowledgment cannot promise other copies. The reader uses a thread reference and asks a reachable peer. A provider hint is a place to try. If it fails, another peer, relay or imported list may lead to a surviving copy. Check the record against the expected reference, author history and parent links. Reject an altered response. A valid reply can still have unavailable context. Reconstruct the source order from available records. Show coverage, uncertainty and the effect of the selected rules. A private report stays outside the public thread.</desc>
+<defs>
+<pattern id="grid" width="14" height="14" patternUnits="userSpaceOnUse"><circle cx="4" cy="4" r="1" fill="#244c44" opacity=".15"/></pattern>
+<marker id="arrow0" viewBox="0 0 10 10" markerWidth="5" markerHeight="5" refX="10" refY="5" orient="auto"><path d="M0 0L10 5L0 10Z" fill="#33685e"/></marker><marker id="arrow1" viewBox="0 0 10 10" markerWidth="5" markerHeight="5" refX="10" refY="5" orient="auto"><path d="M0 0L10 5L0 10Z" fill="#ae5019"/></marker>
+</defs>
+<rect width="100%" height="100%" rx="18" fill="#f6f4ea"/>
+<rect width="100%" height="100%" rx="18" fill="url(#grid)"/>
+<g font-family="Arial, sans-serif" fill="#244c44">
+<text x="28" y="42" font-size="17" font-weight="bold" letter-spacing="1.6">HOW A REPLY REACHES A SECOND READER</text>
+<text x="1036" y="42" text-anchor="end" font-family="monospace" font-size="16">FIG. 03</text>
+<path d="M 311 143 L 386 143" stroke="#33685e" stroke-width="3.5" fill="none" stroke-linejoin="round" marker-end="url(#arrow0)"/>
+<path d="M 678 143 L 744 143" stroke="#33685e" stroke-width="3.5" fill="none" stroke-linejoin="round" marker-end="url(#arrow0)"/>
+<path d="M 890 208 L 890 308" stroke="#ae5019" stroke-width="3.5" fill="none" stroke-linejoin="round" stroke-dasharray="7 6" marker-end="url(#arrow1)"/>
+<rect x="854" y="243" width="72" height="30" rx="7" fill="#f6f4ea"/><text x="890" y="264" font-size="19" font-weight="bold" fill="#ae5019" text-anchor="middle">Later</text>
+<path d="M 744 373 L 678 373" stroke="#33685e" stroke-width="3.5" fill="none" stroke-linejoin="round" marker-end="url(#arrow0)"/>
+<path d="M 386 373 L 320 373" stroke="#33685e" stroke-width="3.5" fill="none" stroke-linejoin="round" marker-end="url(#arrow0)"/>
+<g transform="translate(28 78)" fill="#164e43">
+<rect x="9" y="0" width="274" height="130" rx="13" fill="#d3ecda" stroke="#164e43" stroke-width="1.4"/>
+<g transform="translate(258 26)" fill="none" stroke="#164e43" stroke-width="1.8" stroke-linejoin="round"><path d="M-6 -8H2L7 -3V8H-6ZM2 -8V-3H7M-3 1H4M-3 5H2"/></g>
+<text x="25" y="31" font-size="13" font-weight="700" letter-spacing="1.1">01  /  WRITE</text>
+<text x="25" y="72" font-size="25" font-family="Georgia, serif" font-weight="bold">Sign a reply</text>
+<text x="25" y="105" font-size="18">Author · parent · version</text></g>
+<g transform="translate(386 78)" fill="#254f6a">
+<rect x="0" y="0" width="292" height="130" rx="13" fill="#d5e6f0" stroke="#254f6a" stroke-width="1.4"/>
+<g transform="translate(258 26)" fill="none" stroke="#254f6a" stroke-width="1.8" stroke-linejoin="round"><path d="M0 -9L9 0L0 9L-9 0Z"/></g>
+<text x="25" y="31" font-size="13" font-weight="700" letter-spacing="1.1">02  /  RECEIVING NODE</text>
+<text x="25" y="72" font-size="25" font-family="Georgia, serif" font-weight="bold">Check the record</text>
+<text x="25" y="105" font-size="18">Format · grant · limits</text></g>
+<g transform="translate(744 78)" fill="#f6f7db">
+<rect x="0" y="0" width="292" height="130" rx="13" fill="#18493f" stroke="#f6f7db" stroke-width="1.4"/>
+<g transform="translate(258 26)" fill="none" stroke="#f6f7db" stroke-width="1.8" stroke-linejoin="round"><ellipse cy="-6" rx="8" ry="3"/><path d="M-8 -6V6C-8 10 8 10 8 6V-6M-8 0C-8 5 8 5 8 0"/></g>
+<text x="25" y="31" font-size="13" font-weight="700" letter-spacing="1.1">03  /  CUSTODY</text>
+<text x="25" y="72" font-size="25" font-family="Georgia, serif" font-weight="bold">Agree to keep it</text>
+<text x="25" y="105" font-size="18">Bytes · term · receipt</text></g>
+<g transform="translate(744 308)" fill="#254f6a">
+<rect x="0" y="0" width="292" height="130" rx="13" fill="#d5e6f0" stroke="#254f6a" stroke-width="1.4"/>
+<g transform="translate(258 26)" fill="none" stroke="#254f6a" stroke-width="1.8" stroke-linejoin="round"><path d="M-8 -6H7M-8 0H7M-8 6H7"/><circle cx="-3" cy="-6" r="2"/><circle cx="3" r="2"/><circle cx="-3" cy="6" r="2"/></g>
+<text x="25" y="31" font-size="13" font-weight="700" letter-spacing="1.1">04  /  LATER READ</text>
+<text x="25" y="72" font-size="25" font-family="Georgia, serif" font-weight="bold">Find a provider</text>
+<text x="25" y="105" font-size="18">Index · peer · fallback</text></g>
+<g transform="translate(386 308)" fill="#164e43">
+<rect x="0" y="0" width="292" height="130" rx="13" fill="#d3ecda" stroke="#164e43" stroke-width="1.4"/>
+<g transform="translate(258 26)" fill="none" stroke="#164e43" stroke-width="1.8" stroke-linejoin="round"><path d="M0 -9L9 0L0 9L-9 0Z"/></g>
+<text x="25" y="31" font-size="13" font-weight="700" letter-spacing="1.1">05  /  READER</text>
+<text x="25" y="72" font-size="25" font-family="Georgia, serif" font-weight="bold">Verify the bytes</text>
+<text x="25" y="105" font-size="18">Identity · lineage · age</text></g>
+<g transform="translate(28 308)" fill="#f6f7db">
+<rect x="0" y="0" width="292" height="130" rx="13" fill="#18493f" stroke="#f6f7db" stroke-width="1.4"/>
+<g transform="translate(258 26)" fill="none" stroke="#f6f7db" stroke-width="1.8" stroke-linejoin="round"><circle r="8"/><circle r="3"/></g>
+<text x="25" y="31" font-size="13" font-weight="700" letter-spacing="1.1">06  /  RESULT</text>
+<text x="25" y="72" font-size="25" font-family="Georgia, serif" font-weight="bold">Open the thread</text>
+<text x="25" y="105" font-size="18">Source · chosen view</text></g>
+</g>
+</svg>

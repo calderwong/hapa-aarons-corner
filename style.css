@@ -33,9 +33,12 @@ article table{font:14px/1.6 system-ui;border-collapse:collapse;width:100%;min-wi
 #stats .cta{width:100%}
 @media(min-width:1121px){#layout{grid-template-columns:minmax(235px,20%) minmax(0,1fr) minmax(278px,21%)}}
 @media(max-width:760px){#stats{max-width:440px}}
-.field-guide{display:grid;gap:6px;background:#103d35;color:#fcfaf4;padding:20px 24px;border-radius:13px;text-decoration:none;margin-top:-12px;font-size:14px}
-.field-guide .label{color:#f7c597}.field-guide strong{font:600 22px/1.2 var(--serif);letter-spacing:-.5px}
-.field-guide:hover{color:#fff}.field-guide:hover strong{text-decoration:underline;text-underline-offset:4px}
+.guide-pair{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(270px,100%),1fr));gap:12px;margin-top:-12px}
+.guide-pair a{display:grid;align-content:start;gap:8px;background:#103d35;color:#fcfaf4;padding:20px 22px;border-radius:13px;text-decoration:none;font-size:14px}
+.guide-pair .network-guide{background:#1d4457}
+.guide-pair .label{color:#f7c597}.network-guide .label{color:#bde5ef}
+.guide-pair strong{font:600 22px/1.2 var(--serif);letter-spacing:-.5px}
+.guide-pair a:hover{color:#fff}.guide-pair a:hover strong{text-decoration:underline;text-underline-offset:4px}
 #objectives{margin:26px 0 34px}
 #objectives .label a{text-decoration:none}
 .seed-intro{font-size:15px;color:#364d46;margin:8px 0 4px;line-height:1.5}
