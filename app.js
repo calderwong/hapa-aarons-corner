@@ -7,7 +7,7 @@ const slug=s=>s.toLowerCase().replace(/[^a-z0-9 -]/g,'').replaceAll(' ','-')
 const labels={backlog:'Backlog',ready:'Ready',in_progress:'In progress',blocked:'Blocked',review:'In review',done:'Done',unknown:'Unknown'}
 const date=s=>s?new Date(s).toLocaleString([], {month:'short',day:'numeric',hour:'numeric',minute:'2-digit'}):'No reading'
 const root='aarons-corner'
-let docs,data,chapters,byId,byKey,locations={},terms=[],active,scope,detailKey,pending=false
+let reading,docs,data,chapters,byId,byKey,locations={},terms=[],active,scope,detailKey,pending=false
 const emptyFilters=()=>({search:'',type:'',status:'',gate:'',objective:''})
 let filters=emptyFilters()
 const names={benchmark:'Benchmark guide',readme:'Repository guide',adoption:'Hapa standard',operations:'Operations',provenance:'Attribution',agents:'Agent guide'}
@@ -31,19 +31,22 @@ async function get(path){
   return r.json()
 }
 function parse(src){
+  // Recreate reviewed figures from the edition index. Untrusted Markdown images stay disabled.
+  src=src.replace(/^> !\[.+\]\(\.\.\/web\/[a-z/-]+\.svg\)$/gm,'>')
   const html=DOMPurify.sanitize(marked.parse(src),{ALLOWED_TAGS:['a','h1','h2','h3','h4','h5','strong','em','p','br','hr','ul','li','ol','table','thead','tbody','tr','td','th','code','pre','blockquote','del'],ALLOWED_ATTR:['id','href'],ALLOW_DATA_ATTR:false})
   const el=document.createElement('article')
   el.innerHTML=html
   el.querySelectorAll('a[href]').forEach(a=>{
     let url=a.getAttribute('href')
     if(url.startsWith('#'))return
-    if(url===docs.binding.pages+'#development-objectives'){a.href='#development-objectives';return}
-    if(url===docs.binding.pages+'learn/'){a.href='./learn/';return}
+    const local=reading.localLink(url,active||root)
+    if(local){a.href=local;return}
     if(url==='BENCHMARK.md'||url==='docs/BENCHMARK.md'){a.href='#doc/benchmark';return}
     if(url===docs.binding.publicBoard&&pages){a.href='./board/';return}
     if(pages&&url.startsWith('http://')){a.removeAttribute('href');return}
     if(location.hash==='#doc/operations'&&url==='PUBLISHING.md')url='docs/'+url
-    if(url.startsWith('docs/Aarons_Corner_Full')){a.href='#'+root;return}
+    if(url.startsWith('docs/Aarons_Corner_Full')){a.href=url.includes('#')?'#'+url.split('#')[1]:'#'+root;return}
+    if(['moderation-lab/README.md','architecture/README.md'].includes(url))url='docs/'+url
     if(!/^https:\/\//.test(url)){
       if(location.hash==='#doc/adoption'||location.hash==='#doc/provenance')url=url.startsWith('../')?url.slice(3):/^(http|#)/.test(url)?url:'docs/'+url
       if(/^https?:/.test(url)&&!url.startsWith('http://127.0.0.1:')){a.removeAttribute('href');return}
@@ -65,6 +68,7 @@ function indexDoc(){
     const domains=[]
     let last=key
     locations[key]=i
+    reading.index(source,locations,i)
     for(const line of source.split('\n')){
       if(line.startsWith('### ')){
         const s=line.slice(4)
@@ -72,7 +76,7 @@ function indexDoc(){
         if(i===5)domains.push([last,s])
       }
       for(const a of line.matchAll(/<a id="([^"]+)">/g)){last=a[1];locations[last]=i}
-      if(line.length>18&&!/^\||^<a |^####/.test(line))terms.push([last,line.replace(/\[([^\]]+)\]\([^)]+\)/g,'$1').replace(/[*#]/g,'')])
+      if(line.length>18&&!/^\||^<a |^####|^>/.test(line))terms.push([last,line.replace(/\[([^\]]+)\]\([^)]+\)/g,'$1').replace(/[*#]/g,'')])
     }
     return {title,source,key,domains}
   })
@@ -82,14 +86,22 @@ const lookup=k=>byKey.get(k.toUpperCase())
 function navigation(){
  const q=$('query').value.trim().toLowerCase()
  if(q){
+   const illustrations=reading.search(q.replace(/^vt-/,'ac-'))
    const hit=data.tasks.filter(t=>[t.key,t.vt,t.title,t.description,t.acceptance.join(' ')].join(' ').toLowerCase().includes(q))
+   const exact=hit.find(t=>t.key.toLowerCase()===q||String(t.vt||'').toLowerCase()===q)
+   if(exact)hit.unshift(...hit.splice(hit.indexOf(exact),1))
    const lines=terms.filter(([k,l])=>l.toLowerCase().includes(q)&&!lookup(k)).slice(0,18)
-   $('nav').innerHTML='<h3>'+hit.length+' task matches</h3>'+hit.slice(0,80).map(t=>'<a class="hit" href="#'+(locations[t.anchor]!==undefined?t.anchor:'task/'+t.key)+'"><span>'+t.key+' · '+labels[t.column]+'</span>'+esc(t.title)+'</a>').join('')+(hit.length>80?'<p class="muted">Refine to see more matches.</p>':'')+'<h3>In the text</h3>'+lines.map(([k,s])=>'<a class="hit" href="#'+k+'">'+esc(s.slice(Math.max(0,s.toLowerCase().indexOf(q)-30),s.toLowerCase().indexOf(q)+90))+'</a>').join('')
-   if(!hit.length&&!lines.length)$('nav').innerHTML='<p>No matching records. Try an ID or a shorter phrase.</p>'
+   $('nav').innerHTML='<h3>'+(exact?'Exact match':hit.length+' task matches')+'</h3>'+hit.slice(0,80).map(t=>'<a class="hit" href="#'+(locations[t.anchor]!==undefined?t.anchor:'task/'+t.key)+'"><span>'+t.key+' · '+labels[t.column]+'</span>'+esc(t.title)+'</a>').join('')+(hit.length>80?'<p class="muted">Refine to see more matches.</p>':'')+'<h3>In the text</h3>'+lines.map(([k,s])=>'<a class="hit" href="#'+k+'">'+esc(s.slice(Math.max(0,s.toLowerCase().indexOf(q)-30),s.toLowerCase().indexOf(q)+90))+'</a>').join('')
+   if(illustrations.length){
+     const links='<h3>Illustrated examples</h3>'+illustrations.map(t=>'<a class="rg-match" href="#visual-'+t.id+'">'+esc(t.title)+'</a>').join('')
+     if(exact)$('nav').querySelector('a.hit').insertAdjacentHTML('afterend',links+(hit.length>1?'<h3>Other task matches</h3>':''))
+     else $('nav').insertAdjacentHTML('afterbegin',links)
+   }
+   if(!hit.length&&!lines.length&&!illustrations.length)$('nav').innerHTML='<p>No matching records. Try an ID or a shorter phrase.</p>'
    return
  }
  const nav=(key,txt,n='',cls='')=>'<a class="'+cls+((active===key||scope>0&&chapters[scope]?.key===key)?' active':'')+'" href="#'+key+'">'+(n?'<span>'+n+'</span>':'')+esc(txt)+'</a>'
- $('nav').innerHTML='<h3>Requirements</h3>'+nav('development-objectives','Development objectives','↗')+chapters.map((ch,i)=>(i===7?'<h3>Appendices</h3>':'')+nav(ch.key,ch.title.replace(/^([1-6]|Appendix [ABC]) /,''),i===0?'◉':i<7?'0'+i:'ABC'[i-7])+(i===5&&scope===5?ch.domains.map(([k,s])=>nav(k,s,'','domain')).join(''):'')).join('')+'<h3>Project documents</h3>'+Object.entries(names).map(([k,v])=>nav('doc/'+k,v)).join('')
+ $('nav').innerHTML='<h3>Requirements</h3>'+nav('development-objectives','Development objectives','↗')+chapters.map((ch,i)=>(i===7?'<h3>Appendices</h3>':'')+nav(ch.key,ch.title.replace(/^([1-6]|Appendix [ABC]) /,''),i===0?'◉':i<7?'0'+i:'ABC'[i-7])+(i===5&&scope===5?ch.domains.map(([k,s])=>nav(k,s,'','domain')).join(''):'')).join('')+'<h3>Illustrated guides</h3>'+nav('follow-a-reply','Follow a reply')+nav('illustrated-reading-paths','Explore by question')+'<a href="./learn/">Open moderation →</a><a href="./architecture/">Network architecture →</a><h3>Project documents</h3>'+Object.entries(names).map(([k,v])=>nav('doc/'+k,v)).join('')
 }
 function requirementTotal(){
  return Object.values(data.requirements).reduce((sum,n)=>sum+n,0)
@@ -148,7 +160,7 @@ function objectivePanel(){
    const board=(pages?'./board/':docs.binding.publicBoard)+'#objective/'+o.code
    return `<section class="objective">
     <span class="index">0${i+1}</span>
-    <div><h3><a href="#${o.anchor}">${esc(o.title)} →</a></h3>
+    <div data-aim="${o.code}"><h3><a href="#${o.anchor}">${esc(o.title)} →</a></h3>
     <p>${esc(o.summary)}</p>
     <div class="objective-links"><span>${verified}/${requirements.length} verified</span>
     <a href="#objective/${o.code}">${records.length} tasks</a>
@@ -164,6 +176,9 @@ function objectivePanel(){
     <div class="objective-links"><button class="outline" id="packet">Download run template</button>
     <a href="#doc/benchmark">Run guide</a>${external('https://github.com/'+docs.binding.repository+'/fork','Fork on GitHub')}</div>
    </div></div>`
+}
+function connectObjectives(){
+  for(const group of document.querySelectorAll('#objectives [data-aim]'))group.append(reading.sectionPaths(group.dataset.aim))
 }
 function downloadPacket(){
  const id=crypto.randomUUID()
@@ -203,19 +218,24 @@ function readerPage(i,hash){
    spot.insertAdjacentHTML('beforeend',badge(t))
  }
  if(i===4)for(const [j,li] of [...el.querySelectorAll('ol>li')].entries()){
-   for(const k of [['SIGNALS','SERVICE'],['RIGHTS'],['APPEAL']][j]||[]){
+   const decisions=[['SIGNALS','SERVICE'],['RIGHTS'],['APPEAL']][j]||[]
+   for(const k of decisions){
      li.insertAdjacentHTML('beforeend',badge(lookup(k)))
    }
+   reading.decisionPaths(li,decisions)
  }
+ reading.decorate(el,hash)
  $('page').replaceChildren(el)
  if(!i){
    $('page').prepend($('cover').content.cloneNode(true))
+   $('page').querySelector('.rg-quick').after(reading.walkthrough(hash))
    el.insertAdjacentHTML('beforebegin',objectivePanel())
+   connectObjectives()
  }
  const next=chapters[i+1],prev=chapters[i-1]
  $('page').insertAdjacentHTML('beforeend','<div class="pager">'+(prev?'<a href="#'+prev.key+'">← '+esc(prev.title)+'</a>':'<a href="#5-requirements-catalog">Open catalog ↗</a>')+(next?'<a href="#'+next.key+'">'+esc(next.title)+' →</a>':'<a href="#'+root+'">Back to overview ↑</a>')+'</div>')
  if(hash!==ch.key){
-   const anchor=$(hash),target=anchor?.closest('tr')||(anchor?.closest('p')||anchor)?.nextElementSibling
+   const anchor=reading.storyIndex(hash)!==-1?$('follow-a-reply'):$(hash),target=anchor?.closest('tr')||(anchor?.closest('p')||anchor)?.nextElementSibling
    const dest=anchor?.tagName==='A'?target:anchor
    if(dest){dest.classList.add('selected');dest.scrollIntoView({block:'start'})}
  }
@@ -247,6 +267,7 @@ function inspect(key){
  const show=k=>{const v=byKey.get(k)||byId.get(k);return v?'<p><button class="cardlink" data-key="'+v.key+'">'+esc(v.key+' · '+v.title)+'</button> · '+labels[v.column]+'</p>':''}
  const anchor=t.type==='standard'?'doc/adoption':t.key==='SEED'?root:t.anchor
  $('record').innerHTML='<div class="label">'+t.key+' / '+t.gate+' · '+t.type+'</div><h2>'+esc(t.title)+'</h2><span class="badge '+t.column+'">'+labels[t.column]+'</span> &nbsp; '+esc(t.priority)+' · '+esc(t.owner||'Unknown')+'<p>'+esc(t.description)+'</p><div class="label">Acceptance</div>'+t.acceptance.map(a=>'<p>'+esc(a)+'</p>').join('')+(t.decision?'<div class="label">Decision · '+esc(t.decision.outcome||'Open')+'</div><p>'+esc(t.decision.options.join(' / '))+'</p>':'')+'<div class="label">Evidence · '+esc(t.verification)+' · '+t.evidence+' references</div><p>'+esc(t.next)+'</p>'+(t.depends.length?'<div class="label">Prerequisites · '+t.waiting.length+' waiting</div>'+t.depends.map(show).join(''):'')+(t.related.length?'<div class="label">Related work</div>'+t.related.map(show).join(''):'')+'<p class="muted">'+esc(t.id)+'<br>'+esc(data.mode)+' · '+date(t.updated)+'</p><div class="actions"><a href="#'+anchor+'" id="source">Read source</a>'+external('https://github.com/'+docs.binding.repository+'/blob/'+docs.binding.branch+'/README.md#'+t.id,'GitHub task')+external((pages?'./board/':docs.binding.publicBoard)+'#'+t.key,'Board card')+(pages?'':external(docs.binding.live,'Live board'))+external('#task/'+t.key,'Task link')+'</div>'
+ if(reading.forTask(key).length)$('record').append(reading.nearby(t))
  $('source').onclick=()=>{$('detail').close();if(location.hash==='#'+anchor)route()}
  if(!$('detail').open)$('detail').showModal()
  $('detail').scrollTop=0
@@ -255,7 +276,7 @@ async function refresh(initial=false){
  if(pending)return
  pending=true;$('refresh').disabled=true;$('mode').textContent='Checking…'
  try{
-   if(!docs){docs=await get('/v1/docs');indexDoc()}
+   if(!docs){docs=await get('/v1/docs');reading=createReading(docs,id=>lookup(id));indexDoc()}
    const previous=data
    data=await get('/v1/board')
    byKey=new Map(data.tasks.map(t=>[t.key,t]));byId=new Map(data.tasks.map(t=>[t.id,t]))
@@ -263,7 +284,10 @@ async function refresh(initial=false){
    if(!previous||initial)route()
    else{
      if($('rows'))showRows()
-     if($('objectives')&&!$('objectives').contains(document.activeElement))$('objectives').outerHTML=objectivePanel()
+     if($('objectives')&&!$('objectives').contains(document.activeElement)){
+       $('objectives').outerHTML=objectivePanel()
+       connectObjectives()
+     }
      if($('query').value)navigation()
      document.querySelectorAll('button.badge[data-key]').forEach(b=>b.outerHTML=badge(byKey.get(b.dataset.key)))
      if($('detail').open)inspect(detailKey)
