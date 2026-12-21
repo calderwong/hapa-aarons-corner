@@ -27,6 +27,15 @@ function createReading(docs,taskFor){
   function localLink(url,from){
     if(!url.startsWith(docs.binding.pages))return null
     const path=url.slice(docs.binding.pages.length)
+    if(typeof interfaceLab!=='undefined'&&path.startsWith('prototype/')){
+      const u=new URL(url)
+      const v=u.searchParams.get('v')||'0.5'
+      const id=u.hash.slice(1)||'commons'
+      if(u.pathname===new URL(docs.binding.pages+'prototype/').pathname&&
+         interfaceLab.versions.some(x=>x.v===v)&&interfaceLab.available(v).some(s=>s.id===id)){
+        return './prototype/'+interfaceLab.route(id,from,v)
+      }
+    }
     if(/^(learn|architecture)\/(?:#[a-z0-9-]+|[a-z-]+\.(?:pdf|svg|png))?$/.test(path)){
       const topic=topics.find(t=>canonical(t)===url)
       return topic?guideURL(topic,from):'./'+path
@@ -366,9 +375,103 @@ function createReading(docs,taskFor){
   }
 
 
+  function demoLink(s,from,caption){
+    const a=link('./prototype/'+interfaceLab.route(s.id,from),caption||'Prototype · '+s.label+' →','lab-link')
+    a.title='Open a simulation of '+s.label+' in Interface Lab v0.5'
+    return a
+  }
+  function screenGuide(title,anchor){
+    const {screens,shot}=interfaceLab
+    const intro=title.nextElementSibling
+    const notice=intro?.nextElementSibling
+    const image=notice?.nextElementSibling
+    const table=image?.nextElementSibling
+    if(!table?.matches('.scroll')||table.querySelectorAll('tbody tr').length!==screens.length)return
+    let index=Math.max(0,screens.findIndex(s=>'prototype-'+s.id===anchor))
+    const gallery=node('section','lab-gallery')
+    gallery.setAttribute('aria-label','Saved interface screens')
+    const select=node('select')
+    select.setAttribute('aria-label','Choose a prototype screen')
+    for(const group of new Set(screens.map(s=>s.group))){
+      const options=node('optgroup')
+      options.label=group
+      for(const s of screens.filter(s=>s.group===group))options.append(new Option(s.label,s.id))
+      select.append(options)
+    }
+    const controls=node('div','lab-controls')
+    const progress=node('span')
+    const previous=action('←',()=>choose(index-1))
+    const next=action('→',()=>choose(index+1))
+    previous.setAttribute('aria-label','Previous screen')
+    next.setAttribute('aria-label','Next screen')
+    controls.append(select,progress,previous,next)
+    const preview=node('div','lab-preview')
+    const prompt=node('div','lab-question')
+    prompt.setAttribute('aria-live','polite')
+    const references=node('div','rg-links')
+    const context=node('details','lab-note')
+    context.append(node('summary','','How to use this reference'),intro,notice)
+    gallery.append(controls,preview,prompt,node('span','lab-caption','Compare with the draft'),references,context)
+    image.remove()
+    table.replaceWith(gallery)
+    function choose(n,remember=true){
+      index=(n+screens.length)%screens.length
+      const s=screens[index],id='prototype-'+s.id
+      select.value=s.id
+      progress.textContent=(index+1)+' / '+screens.length
+      gallery.id=id
+      if(remember)history.replaceState(null,'','#'+id)
+      const screen=demoLink(s,id,'')
+      screen.className='lab-screenshot'
+      const img=node('img')
+      img.alt='Open the interactive '+s.label+' screen. Preview from Interface Lab v0.5.'
+      img.width=s.id==='mobile'?390:1280
+      img.height=s.id==='mobile'?844:832
+      img.src='./'+shot(s)
+      screen.replaceChildren(img)
+      preview.replaceChildren(screen)
+      const open=demoLink(s,id,'Try this screen →')
+      open.className='lab-open'
+      prompt.replaceChildren(node('span','lab-caption',s.group+' · v0.5 simulation'),node('p','',s.question),open)
+      references.replaceChildren(...s.keys.map(taskFor).filter(Boolean).map(reference))
+    }
+    select.onchange=()=>choose(screens.findIndex(s=>s.id===select.value))
+    choose(index,false)
+  }
+  function connectLab(article,anchor){
+    if(typeof interfaceLab==='undefined')return
+    const title=article.querySelector('#interface-prototype')
+    if(title)screenGuide(title,anchor)
+    const catalog=article.querySelector('[id="5-requirements-catalog"]')
+    if(catalog){
+      const p=catalog.nextElementSibling
+      if(p?.querySelector('strong')?.textContent==='Try the prototype.'){
+        const promo=node('div','lab-promo')
+        const thumb=demoLink(interfaceLab.screens[0],catalog.id)
+        thumb.className='lab-thumb'
+        const img=node('img')
+        img.alt='Open the prototype Commons'
+        img.src='./prototype/commons.jpg'
+        img.width=1280
+        img.height=832
+        thumb.replaceChildren(img)
+        p.replaceWith(promo)
+        promo.append(thumb,p)
+      }
+    }
+    for(const item of article.querySelectorAll('[data-ref]')){
+      const key=item.dataset.ref
+      const s=interfaceLab.related(key)
+      if(!s)continue
+      const spot=item.matches('tr')?item.lastElementChild:item
+      spot.append(demoLink(s,key.toLowerCase()))
+    }
+  }
   function nearby(t){
     const nav=node('div','rg-near')
     nav.append(node('span','rg-kicker','Explore this task'))
+    const screen=typeof interfaceLab!=='undefined'&&interfaceLab.related(t.key)
+    if(screen)nav.append(demoLink(screen,'task/'+t.key))
     for(const topic of forTask(t.key))nav.append(full(topic,'task/'+t.key,topic.title+' →'))
     return nav
   }
@@ -437,6 +540,7 @@ function createReading(docs,taskFor){
     article.querySelector('h2')?.after(tools)
   }
   function decorate(article,anchor){
+    connectLab(article,anchor)
     const quotes=article.querySelectorAll('blockquote')
     for(const q of quotes){
       const t=topics.find(t=>t.title===q.querySelector('strong a')?.textContent)
@@ -557,6 +661,7 @@ function createReading(docs,taskFor){
 
   function index(chapter,locations,i){
     for(const t of topics)if(chapter.includes('> **['+t.title+']('+canonical(t)+')**'))locations['visual-'+t.id]=i
+    if(typeof interfaceLab!=='undefined'&&chapter.includes('### Interface prototype\n'))for(const s of interfaceLab.screens)locations['prototype-'+s.id]=i
     if(i===0)steps.forEach((_,n)=>{locations[stepId(n)]=0})
   }
   function search(q){

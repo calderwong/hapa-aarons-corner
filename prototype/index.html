@@ -1,0 +1,28 @@
+<!doctype html>
+<html lang="en"><head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="referrer" content="no-referrer">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self'; style-src 'self'; frame-src 'self'; base-uri 'none'; form-action 'none'">
+<title>Aaron’s Corner · Interface Lab</title>
+<link rel="stylesheet" href="./reference.css">
+<script src="./screens.js" defer></script>
+<script src="./reference.js" defer></script>
+</head><body>
+<header>
+  <a id="back" href="../#interface-prototype">← Project Seed</a>
+  <span class="identity">Interface Lab</span>
+  <span class="notice">Prototype · edits reset on reload<span id="terms"> · <a href="../#task/RIGHTS">Draft training terms</a></span></span>
+  <select id="edition" aria-label="Prototype edition. Changing it resets demo edits."></select>
+  <button id="browse" aria-haspopup="dialog" aria-controls="choices">Screens &amp; notes</button>
+</header>
+<main id="host"><noscript>This interactive reference needs JavaScript. <a href="../#interface-prototype">Read the screen guide</a> or <a href="https://github.com/calderwong/hapa-aarons-corner/tree/main/docs/prototype">view the source notes</a>.</noscript></main>
+<dialog id="choices" aria-labelledby="heading">
+  <div class="heading"><h1 id="heading">Explore the prototype</h1><button id="close" autofocus>Close</button></div>
+  <p id="context"></p>
+  <p>These sample conversations, agents, hosts and balances run in your browser. Use sample text only. A shortcut, edition change or reload starts a fresh session. Downloads you choose to save stay on your device.</p>
+  <p id="consent">The October training banner shows one proposed agreement. Nothing you do here grants permission. <a href="../#task/RIGHTS">Can an author decline training and still publish?</a></p>
+  <nav aria-label="Start at a screen" id="list"></nav>
+  <footer><a href="../#interface-prototype">Compare with requirements</a><a href="https://github.com/calderwong/hapa-aarons-corner/tree/main/docs/prototype" target="_blank" rel="noreferrer">Sources &amp; credits ↗</a></footer>
+</dialog>
+</body></html>

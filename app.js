@@ -46,7 +46,7 @@ function parse(src){
     if(pages&&url.startsWith('http://')){a.removeAttribute('href');return}
     if(location.hash==='#doc/operations'&&url==='PUBLISHING.md')url='docs/'+url
     if(url.startsWith('docs/Aarons_Corner_Full')){a.href=url.includes('#')?'#'+url.split('#')[1]:'#'+root;return}
-    if(['moderation-lab/README.md','architecture/README.md'].includes(url))url='docs/'+url
+    if(['moderation-lab/README.md','architecture/README.md','prototype/README.md'].includes(url))url='docs/'+url
     if(!/^https:\/\//.test(url)){
       if(location.hash==='#doc/adoption'||location.hash==='#doc/provenance')url=url.startsWith('../')?url.slice(3):/^(http|#)/.test(url)?url:'docs/'+url
       if(/^https?:/.test(url)&&!url.startsWith('http://127.0.0.1:')){a.removeAttribute('href');return}
@@ -58,6 +58,19 @@ function parse(src){
     }
     a.href=url;a.target='_blank';a.rel='noreferrer'
   })
+  if(src===docs.readme){
+    const thumb=el.querySelector('a[href^="./prototype/"]:empty')
+    if(thumb){
+      const img=document.createElement('img')
+      img.src='./prototype/commons.jpg'
+      img.className='lab-readme'
+      img.alt='Open the prototype Commons, with three feeds and the reader’s balance above a discussion.'
+      img.width=1280
+      img.height=832
+      img.loading='lazy'
+      thumb.append(img)
+    }
+  }
   for(const t of el.querySelectorAll('table')){const wrap=document.createElement('div');wrap.className='scroll';wrap.tabIndex=0;t.before(wrap);wrap.append(t)}
   return el
 }
@@ -97,11 +110,18 @@ function navigation(){
      if(exact)$('nav').querySelector('a.hit').insertAdjacentHTML('afterend',links+(hit.length>1?'<h3>Other task matches</h3>':''))
      else $('nav').insertAdjacentHTML('afterbegin',links)
    }
-   if(!hit.length&&!lines.length&&!illustrations.length)$('nav').innerHTML='<p>No matching records. Try an ID or a shorter phrase.</p>'
+   const previews=typeof interfaceLab==='undefined'?[]:interfaceLab.screens.filter(s=>[s.label,s.group,s.question,...s.keys].join(' ').toLowerCase().includes(q.replace(/^vt-/,'ac-'))).slice(0,4)
+   if(previews.length){
+     const entries='<h3>Prototype screens</h3>'+previews.map(s=>'<a class="hit" href="#prototype-'+s.id+'">'+esc(s.label)+' →</a>').join('')
+     const first=$('nav').querySelector('a.hit')
+     if(exact&&first)first.insertAdjacentHTML('afterend',entries)
+     else $('nav').insertAdjacentHTML('afterbegin',entries)
+   }
+   if(!hit.length&&!lines.length&&!illustrations.length&&!previews.length)$('nav').innerHTML='<p>No matching records. Try an ID or a shorter phrase.</p>'
    return
  }
  const nav=(key,txt,n='',cls='')=>'<a class="'+cls+((active===key||scope>0&&chapters[scope]?.key===key)?' active':'')+'" href="#'+key+'">'+(n?'<span>'+n+'</span>':'')+esc(txt)+'</a>'
- $('nav').innerHTML='<h3>Requirements</h3>'+nav('development-objectives','Development objectives','↗')+chapters.map((ch,i)=>(i===7?'<h3>Appendices</h3>':'')+nav(ch.key,ch.title.replace(/^([1-6]|Appendix [ABC]) /,''),i===0?'◉':i<7?'0'+i:'ABC'[i-7])+(i===5&&scope===5?ch.domains.map(([k,s])=>nav(k,s,'','domain')).join(''):'')).join('')+'<h3>Illustrated guides</h3>'+nav('follow-a-reply','Follow a reply')+nav('illustrated-reading-paths','Explore by question')+'<a href="./learn/">Open moderation →</a><a href="./architecture/">Network architecture →</a><h3>Project documents</h3>'+Object.entries(names).map(([k,v])=>nav('doc/'+k,v)).join('')
+ $('nav').innerHTML='<h3>Requirements</h3>'+nav('interface-prototype','Interface prototype','↗')+nav('development-objectives','Development objectives','↗')+chapters.map((ch,i)=>(i===7?'<h3>Appendices</h3>':'')+nav(ch.key,ch.title.replace(/^([1-6]|Appendix [ABC]) /,''),i===0?'◉':i<7?'0'+i:'ABC'[i-7])+(i===5&&scope===5?ch.domains.map(([k,s])=>nav(k,s,'','domain')).join(''):'')).join('')+'<h3>Illustrated guides</h3>'+nav('follow-a-reply','Follow a reply')+nav('illustrated-reading-paths','Explore by question')+'<a href="./learn/">Open moderation →</a><a href="./architecture/">Network architecture →</a><h3>Project documents</h3>'+Object.entries(names).map(([k,v])=>nav('doc/'+k,v)).join('')
 }
 function requirementTotal(){
  return Object.values(data.requirements).reduce((sum,n)=>sum+n,0)
@@ -267,7 +287,7 @@ function inspect(key){
  const show=k=>{const v=byKey.get(k)||byId.get(k);return v?'<p><button class="cardlink" data-key="'+v.key+'">'+esc(v.key+' · '+v.title)+'</button> · '+labels[v.column]+'</p>':''}
  const anchor=t.type==='standard'?'doc/adoption':t.key==='SEED'?root:t.anchor
  $('record').innerHTML='<div class="label">'+t.key+' / '+t.gate+' · '+t.type+'</div><h2>'+esc(t.title)+'</h2><span class="badge '+t.column+'">'+labels[t.column]+'</span> &nbsp; '+esc(t.priority)+' · '+esc(t.owner||'Unknown')+'<p>'+esc(t.description)+'</p><div class="label">Acceptance</div>'+t.acceptance.map(a=>'<p>'+esc(a)+'</p>').join('')+(t.decision?'<div class="label">Decision · '+esc(t.decision.outcome||'Open')+'</div><p>'+esc(t.decision.options.join(' / '))+'</p>':'')+'<div class="label">Evidence · '+esc(t.verification)+' · '+t.evidence+' references</div><p>'+esc(t.next)+'</p>'+(t.depends.length?'<div class="label">Prerequisites · '+t.waiting.length+' waiting</div>'+t.depends.map(show).join(''):'')+(t.related.length?'<div class="label">Related work</div>'+t.related.map(show).join(''):'')+'<p class="muted">'+esc(t.id)+'<br>'+esc(data.mode)+' · '+date(t.updated)+'</p><div class="actions"><a href="#'+anchor+'" id="source">Read source</a>'+external('https://github.com/'+docs.binding.repository+'/blob/'+docs.binding.branch+'/README.md#'+t.id,'GitHub task')+external((pages?'./board/':docs.binding.publicBoard)+'#'+t.key,'Board card')+(pages?'':external(docs.binding.live,'Live board'))+external('#task/'+t.key,'Task link')+'</div>'
- if(reading.forTask(key).length)$('record').append(reading.nearby(t))
+ if(reading.forTask(key).length||typeof interfaceLab!=='undefined'&&interfaceLab.related(key))$('record').append(reading.nearby(t))
  $('source').onclick=()=>{$('detail').close();if(location.hash==='#'+anchor)route()}
  if(!$('detail').open)$('detail').showModal()
  $('detail').scrollTop=0
