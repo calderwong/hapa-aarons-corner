@@ -14,7 +14,7 @@
   "live": "http://127.0.0.1:5181/?project=hapa-app-hapa-aarons-corner",
   "updateMode": "Reviewed public snapshot on hapa-board and Pages. Private Overwatch publication disabled.",
   "document": "docs/Aarons_Corner_Full_Requirements_2026-12-20.md",
-  "digest": "7d10421e309c36b9677fb6409b574a6e4bbe04eaff82c19a22cff32945f36a8d",
+  "digest": "8b93b0221504a1c001304d432716e4280fb19f229fa63475eb6f3c5b517a71e0",
   "pages": "https://calderwong.github.io/hapa-aarons-corner/",
   "publicBoard": "https://calderwong.github.io/hapa-aarons-corner/board/"
 }

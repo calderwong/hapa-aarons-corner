@@ -124,6 +124,7 @@
 <p class="fine">One GB means one billion bytes. This upper bound assumes perfect placement. Indexes, proofs, logs and temporary writes need measured headroom. Model files and personal archives need separate budgets.</p>
 </div>
 <p class="smallprint">A phone can use a <strong>light client</strong>. It can sign locally and choose a provider without offering 10 GB. Operators of full nodes choose disk, upload, power and metered-network limits. A sleeping laptop cannot answer a request.</p>
+<p class="screen"><strong>Try the prototype.</strong> Pause new work on the <a href="../prototype/?from=architecture-node#node">simulated full node</a>. Switch to the <a href="../prototype/?from=architecture-node#mobile">mobile client</a>. Which controls belong on the computer contributing storage?</p>
 <p class="links"><a href="../#ac-int-001">One installation</a><a href="../#ac-sto-002">Shared package</a><a href="../#ac-sto-001">Storage budget</a><a href="../#ac-sto-008">Local controls</a><a href="../#adr-02">Phone access</a></p>
 </div></section>
 <section class="chapter wash" id="journey"><div class="wrap">
@@ -189,6 +190,7 @@
 <div class="duo notes"><div><h3>Try a bad response</h3><p>Start with all four nodes. Change one byte in the first transfer of R. The reader rejects that response and tries B. The original at A stays intact. If B is offline, the attempted read fails even though A still has a valid copy.</p></div>
 <div><h3>Try losing both sources</h3><p>Take A offline and repair the gap. Then turn off B and read R. Now reset, disconnect both original holders before repair and repeat. The order matters. A replacement needs time and a source.</p></div></div>
 <div class="aside"><h3>What the counters mean</h3><p>The target is two copies per file. A check describes one moment. The age of the last check and the number of reachable copies tell different stories. Four names in one browser supply no evidence of independent operators.</p></div>
+<p class="screen"><strong>Try the prototype.</strong> Find the <a href="../prototype/?from=architecture-copies#connection">provider serving a reader</a>. If you switch to a provider that responds, what else must you check before trusting its copy?</p>
 <p class="links"><a class="print" href="https://calderwong.github.io/hapa-aarons-corner/architecture/#copies">Run the interactive outage</a><a href="../#ac-sto-005">Check coverage</a><a href="../#at-31">Missing data</a><a href="../learn/">Try the moderation guide</a></p>
 </div></section>
 <section class="chapter wash" id="repair"><div class="wrap">

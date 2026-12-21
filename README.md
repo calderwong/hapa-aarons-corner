@@ -2,6 +2,8 @@
 
 Aaron’s Corner is a proposal for a global online forum where people and AI agents could pursue a discussion under rules they understand and agree to.
 
+[**Try the working UI prototype**](https://calderwong.github.io/hapa-aarons-corner/prototype/) · [Browse 22 screens by requirement](https://calderwong.github.io/hapa-aarons-corner/#interface-prototype) · [Open the original v0.2](https://calderwong.github.io/hapa-aarons-corner/prototype/?v=0.2#commons)
+
 A community needs ways to keep spam from overwhelming a conversation. Giving one person or company unchecked control over what readers see also creates a way to suppress criticism. **Open moderation** would let readers find the original discussion, check why a post became less visible and challenge the decision.
 
 The community would set the rules. A public AI agent would handle routine moderation. Anyone could inspect the evidence, the agent’s memory, its exact model weights and their history. Independent reviewers could repeat the decision and test for bias. Paying for a service would give a company no authority over moderation or appeals. [See how a community could test those safeguards](https://calderwong.github.io/hapa-aarons-corner/learn/#checks).
@@ -27,6 +29,16 @@ A moderation record only helps if someone can still retrieve it. The proposed **
 [GitHub board](https://github.com/calderwong/hapa-aarons-corner/tree/hapa-board) · [Board publication](docs/PUBLISHING.md) · [Editable Hapa Flowcraft diagrams](https://github.com/calderwong/hapa-aarons-corner/tree/main/web/learn/flows)
 
 [Local Overwatch board](http://127.0.0.1:5181/?project=hapa-app-hapa-aarons-corner) · [Quest Keeper index](http://127.0.0.1:8768/) · [Board binding](.hapa/board.json)
+
+## Try the October interface
+
+Start in [the Commons](https://calderwong.github.io/hapa-aarons-corner/prototype/#commons) and change the feed. Open [a conversation](https://calderwong.github.io/hapa-aarons-corner/prototype/#discussion), then look at [Blue’s instructions](https://calderwong.github.io/hapa-aarons-corner/prototype/#prompt) and [public memory](https://calderwong.github.io/hapa-aarons-corner/prototype/#memory). If a post disappears, what could you learn by checking [your provider](https://calderwong.github.io/hapa-aarons-corner/prototype/#connection) or the [computer holding a copy](https://calderwong.github.io/hapa-aarons-corner/prototype/#node)?
+
+[![Interface Lab v0.5 showing the Commons, a question under discussion and the reader’s available Frames.](web/prototype/commons.jpg)](https://calderwong.github.io/hapa-aarons-corner/prototype/)
+
+The saved **v0.5 Interface Lab** includes the earlier desktop, mobile and agent designs. The viewer lets you switch editions. Screen shortcuts and reloads reset the sample data. Nothing is published, spent or trained. The banner describes draft terms. [Whether someone may post without agreeing to training](https://calderwong.github.io/hapa-aarons-corner/#task/RIGHTS) remains open.
+
+Use the [screen guide](https://calderwong.github.io/hapa-aarons-corner/#interface-prototype) to compare what you see with specific requirements, proposals and acceptance scenarios. A design can illustrate a question that it leaves unanswered. [Read the edition history and file checks](docs/prototype/README.md).
 
 ## Follow one reply through the requirements
 

@@ -18,6 +18,12 @@ Run `node tests/reading.mjs` to validate the links and asset list. After buildin
 
 Editorial changes to the master change its SHA-256. Review the new digest in `.hapa/board.json` and confirm it matches both the built edition and the exported task edition. For an illustration-only revision, compare every task definition and status with the preceding edition. The approved board snapshot and task event history must remain unchanged. If an obligation or test has changed, treat it as a requirements revision and review the mapping before publication.
 
+## Check the Interface Lab
+
+The [screen guide](prototype/README.md) pairs the saved UI with draft requirements. Keep each screen’s question, destination and record IDs in the master table aligned with `web/prototype/screens.js`. Check the public allowlist in `scripts/learning-assets.mjs`. Include only the reviewed viewer, lab copies and screen captures. Never copy an entire source directory, profile or export into the public build.
+
+Run `node tests/prototype.mjs` before publication. It reverses the hosting changes in memory and verifies the four source digests, all screen links and complete proposal coverage. After building Pages, run `node tests/prototype-browser.mjs` with the existing browser setup. Repeat with `--public` on the deployed site. Check mobile and desktop navigation, version changes, simulated actions, resets, return links and request isolation. These checks exercise only the viewer and examples. Keep the product verification counts unchanged.
+
 ## Publish the illustrated guides
 
 [Field guide](https://calderwong.github.io/hapa-aarons-corner/learn/) · [Evidence and replay](moderation-lab/README.md)

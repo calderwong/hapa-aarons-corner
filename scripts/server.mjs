@@ -15,7 +15,7 @@ export function makeServer(token=process.env.AC_API_TOKEN){
   res.setHeader('Referrer-Policy','no-referrer')
   function send(code,value,mime='application/json'){
     const body=mime==='application/json'&&!Buffer.isBuffer(value)?JSON.stringify(value):value
-    res.writeHead(code,{'Content-Type':mime+(['application/pdf','image/png'].includes(mime)?'':'; charset=utf-8')})
+    res.writeHead(code,{'Content-Type':mime+(['application/pdf','image/png','image/jpeg'].includes(mime)?'':'; charset=utf-8')})
     res.end(body)
     if(code===200&&path!=='/v1/io'&&path.startsWith('/v1/'))observe('Reader → client · '+path.split('/').slice(0,3).join('/'),Buffer.byteLength(body),performance.now()-start,'response issued')
   }
@@ -33,12 +33,21 @@ export function makeServer(token=process.env.AC_API_TOKEN){
     }
     if(req.method!=='GET')return send(405,{error:'read_only'})
     if(path==='/health')return send(200,health)
-    if(path==='/learn'||path==='/architecture'){
-      res.writeHead(308,{Location:path+'/'})
+    if(path==='/learn'||path==='/architecture'||path==='/prototype'){
+      res.writeHead(308,{Location:path+'/'+req.url.slice(path.length)})
       return res.end()
     }
-    const guide=path==='/learn/'||path==='/architecture/'?path.slice(1)+'index.html':path.slice(1)
-    if(learningAssets.has(guide))return send(200,learningFile(guide),learningAssets.get(guide))
+    const guide=path==='/learn/'||path==='/architecture/'||path==='/prototype/'?path.slice(1)+'index.html':path.slice(1)
+    if(learningAssets.has(guide)){
+      // Only the lab host can embed a frame. Each reviewed edition also pins
+      // its own inline scripts by hash and forbids network access in its HTML.
+      if(guide==='prototype/index.html'){
+        res.setHeader('Content-Security-Policy',res.getHeader('Content-Security-Policy')+"; frame-src 'self'")
+      }else if(guide.startsWith('prototype/lab-')&&guide.endsWith('.html')){
+        res.setHeader('Content-Security-Policy',"frame-ancestors 'self'; sandbox allow-scripts allow-downloads allow-forms allow-popups; connect-src 'none'; base-uri 'none'; form-action 'none'")
+      }
+      return send(200,learningFile(guide),learningAssets.get(guide))
+    }
     if(Object.hasOwn(assets,path)){
       const [file,mime]=assets[path]
       return send(200,read('web/'+file),mime)

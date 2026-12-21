@@ -177,3 +177,38 @@ article .rg-objective-table a[href^="#adr-"],article .rg-objective-table a[href^
  .rg-options,.rg-launch,.rg-tools,.rg-supplement:not([open]){display:none}
  .rg-example,.rg-walk,.rg-figure,.rg-experiment{break-inside:avoid}
 }
+
+/* Interface Lab is a reference. Only Quest Keeper buttons report task state. */
+.rg-quick .lab-quick{color:#874421;font-weight:700}
+.lab-gallery,.lab-promo{--accent:#165444;--line-rg:#ccd9cd;background:#f1f4ec;border:1px solid #ccd9cd;border-radius:14px;font:15px/1.47 system-ui,sans-serif;color:var(--ink);padding:16px;margin:0 0 22px;scroll-margin-top:24px}
+.lab-promo{display:flex;align-items:center;gap:17px}
+.lab-thumb{width:27%;flex-shrink:0}
+.lab-thumb img{width:100%;height:auto;border:1px solid #c6d1c5;border-radius:7px;display:block}
+.lab-promo p{margin:0}
+.lab-promo strong{display:block;font:600 22px/1.28 var(--serif);margin-bottom:4px}
+.lab-controls{display:flex;gap:8px;align-items:center;flex-wrap:wrap}
+.lab-controls select,.lab-controls button{background:white;border:1px solid #a9bcae;color:#123e35;border-radius:8px;height:40px;padding:0 10px}
+.lab-controls select{font-weight:600;min-width:0;flex:auto}
+.lab-controls button{width:40px;line-height:1}
+.lab-controls button:hover{background:#dae8d9}
+.lab-controls span{font:12px var(--mono);color:#436051;white-space:nowrap;padding:0 5px}
+.lab-preview{background:#e4e9df;border:1px solid #c4d2c3;margin:13px 0;border-radius:9px}
+.lab-screenshot{display:grid;place-items:center;border-radius:8px}
+.lab-screenshot img{display:block;max-width:100%;width:auto;height:auto;max-height:min(42vh,430px);border-radius:8px;object-fit:contain}
+.lab-screenshot:hover,.lab-thumb:hover img{outline:2px solid var(--pine)}
+.lab-caption{font:600 11px/1.45 var(--mono);letter-spacing:.06em;text-transform:uppercase;color:#456052;display:block;margin-bottom:7px}
+.lab-question p{font:20px/1.36 var(--serif);margin:0 0 11px}
+.lab-open{background:#174d40;color:white;display:inline-block;border-radius:8px;font-size:14px;font-weight:600;text-decoration:none;padding:10px 14px;margin-bottom:17px}
+.lab-open:hover{color:#ffdea2}
+.lab-note{border-top:1px solid #c5d5c5;margin-top:16px;padding-top:11px;font-size:14px}
+.lab-note summary{font-weight:600;cursor:pointer;color:var(--pine)}
+.lab-note p{margin:12px 0 0}
+.lab-link{font:600 13px/1.5 system-ui,sans-serif;color:#77411d;display:block;width:fit-content;margin-top:7px}
+.rg-near .lab-link{margin-top:0;font-size:14px}
+@container reader (max-width:510px){
+ .lab-promo{display:block}.lab-thumb{display:none}
+ .lab-gallery,.lab-promo{padding:12px;font-size:14px}
+ .lab-controls{gap:6px}.lab-controls select{flex-basis:100%}.lab-controls span{margin-right:auto;padding:0}
+ .lab-question p{font-size:18px}
+}
+.lab-readme{display:block;width:100%;height:auto;border-radius:10px;border:1px solid var(--line)}

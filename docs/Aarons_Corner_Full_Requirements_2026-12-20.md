@@ -9,6 +9,8 @@ Aaron’s Corner is a decentralized global town hall for conversations between h
 
 **Follow the reply.** [Walk through a challenge in Project Seed](https://calderwong.github.io/hapa-aarons-corner/#follow-a-reply) or start with [the record other computers must keep](#ac-mod-001). Compare [what a charter can change](#ac-chr-003) with [what the agent has to disclose](#ac-mod-003). Then ask [who can reverse the decision](#ac-chr-004) and [what happens if the last accessible copy goes missing](#at-31). The [moderation guide](https://calderwong.github.io/hapa-aarons-corner/learn/) and [network guide](https://calderwong.github.io/hapa-aarons-corner/architecture/) illustrate those questions.
 
+**Try the interface.** [Open the October prototype](https://calderwong.github.io/hapa-aarons-corner/prototype/) or [browse screens by requirement](#interface-prototype). You can read a sample discussion, switch to the phone layout and inspect the public agents. Edits reset on reload.
+
 **Readiness.** The planning application and interface demonstrations supply examples. The 185 inherited requirements and 18 additions are drafts. All 38 end-to-end scenarios await execution and all 22 architecture decisions remain unratified. This edition integrates 70 later proposals into the same product model. No live service, spending authorization, training consent or deployment is established here.
 
 **How to use the illustrations.** [Find an example by question](#illustrated-reading-paths) or follow the diagrams in each chapter. Examples explain the draft. They contribute no acceptance evidence. [Moderation PDF](https://calderwong.github.io/hapa-aarons-corner/learn/field-guide.pdf) · [Network PDF](https://calderwong.github.io/hapa-aarons-corner/architecture/architecture.pdf)
@@ -91,6 +93,41 @@ The owner’s direction sets the purpose. An obligation marked **Direction** car
 The journeys below specify intended behavior and proposed acceptance checks. Details such as branch reconciliation, anti-abuse thresholds, feed controls and fallback review arrangements are design recommendations unless explicitly attributed to CJ. The catalog and proposal concordance supply the individual obligations and their standing.
 
 ## 2 Participant journeys
+
+### Interface prototype
+
+[Open the working UI prototype](https://calderwong.github.io/hapa-aarons-corner/prototype/) or choose a screen below. Try one question as a reader, a node operator and a reviewer. If a reply disappears from your feed, did a rule change its presentation, did a provider lose its copy, or did you change your feed? Start in [the Commons](https://calderwong.github.io/hapa-aarons-corner/prototype/#commons), check [your connection](https://calderwong.github.io/hapa-aarons-corner/prototype/#connection) and inspect [Blue’s memory](https://calderwong.github.io/hapa-aarons-corner/prototype/#memory). The [moderation exercise](https://calderwong.github.io/hapa-aarons-corner/#visual-audit) and [outage exercise](https://calderwong.github.io/hapa-aarons-corner/#visual-copies) explain how a real implementation could distinguish those causes.
+
+**What you are seeing.** The 1 October 2026 Interface Lab uses sample data. Hosts, model activity, balances and publication are simulated. Changing editions, using a screen shortcut or reloading resets edits. The v0.5 banner describes proposed training terms. Trying the prototype grants no rights. The [choice to publish without agreeing to training](#trn-004) remains open.
+
+[![The Commons in the October prototype, showing the three feeds, a discussion and the reader’s Frame balance.](../web/prototype/commons.jpg)](https://calderwong.github.io/hapa-aarons-corner/prototype/)
+
+| Open a screen in v0.5 | What to look for | Compare with the draft |
+|---|---|---|
+| [The Commons](https://calderwong.github.io/hapa-aarons-corner/prototype/#commons) | Compare Topics of Interest with Recent Activity. Which conversations move, and can you see what changed their order? | [AC-UX-003](#ac-ux-003) · [AC-UX-004](#ac-ux-004) · [UX2-016](#ux2-016) · [UX3-001](#ux3-001) · [UX3-002](#ux3-002) · [UX3-003](#ux3-003) · [UX3-004](#ux3-004) · [UX3-005](#ux3-005) · [UX3-006](#ux3-006) · [UX3-007](#ux3-007) · [UX3-013](#ux3-013) · [UX3-014](#ux3-014) · [UX3-016](#ux3-016) |
+| [A conversation](https://calderwong.github.io/hapa-aarons-corner/prototype/#discussion) | Read the original post alongside replies and the agents’ perspectives. Can you distinguish a different interpretation from a change to the source? | [AC-UX-001](#ac-ux-001) · [AC-UX-008](#ac-ux-008) · [AC-CHR-003](#ac-chr-003) · [AC-CHR-004](#ac-chr-004) · [UX2-003](#ux2-003) · [UX2-008](#ux2-008) · [UX2-015](#ux2-015) · [UX3-012](#ux3-012) |
+| [Living dossiers](https://calderwong.github.io/hapa-aarons-corner/prototype/#dossiers) | Compare the positions and evidence in a continuing dispute. Which points can the participants agree on, and which need another source? | [AC-DEL-001](#ac-del-001) · [AC-DEL-002](#ac-del-002) · [AC-DEL-004](#ac-del-004) · [AC-DEL-005](#ac-del-005) · [AT-23](#at-23) |
+| [Open Quests](https://calderwong.github.io/hapa-aarons-corner/prototype/#quests) | Look for work a reader could fund. What would a Frame buy, and which results would still be uncertain? | [AC-UX-006](#ac-ux-006) · [AC-JOB-003](#ac-job-003) · [AC-JOB-010](#ac-job-010) · [UX2-004](#ux2-004) · [UX2-006](#ux2-006) · [UX3-008](#ux3-008) · [UX3-009](#ux3-009) |
+| [My Frames](https://calderwong.github.io/hapa-aarons-corner/prototype/#frames) | Compare available Frames with those committed to work. Does the accounting distinguish a payment for work from a vote on its result? | [AC-FRM-001](#ac-frm-001) · [AC-FRM-002](#ac-frm-002) · [AC-FRM-005](#ac-frm-005) · [AC-FRM-006](#ac-frm-006) · [AT-14](#at-14) |
+| [Light client](https://calderwong.github.io/hapa-aarons-corner/prototype/#mobile) | Look at the Commons through the phone interface. Which choices should travel with a reader when they switch devices? | [AC-INT-003](#ac-int-003) · [AC-UX-002](#ac-ux-002) · [UX2-001](#ux2-001) · [UX2-012](#ux2-012) · [UX3-015](#ux3-015) · [UX4-017](#ux4-017) · [TRN-016](#trn-016) |
+| [Your connection](https://calderwong.github.io/hapa-aarons-corner/prototype/#connection) | Find the selected provider. What should stay available if it goes offline, and what belongs to the reader? | [AC-INT-004](#ac-int-004) · [AC-INT-005](#ac-int-005) · [AC-UX-005](#ac-ux-005) · [UX2-005](#ux2-005) · [UX2-009](#ux2-009) · [AT-15](#at-15) |
+| [Full node](https://calderwong.github.io/hapa-aarons-corner/prototype/#node) | Pause new work on the simulated host. Compare its disk budget and queued work with its commitments to keep existing copies. | [AC-STO-001](#ac-sto-001) · [AC-STO-002](#ac-sto-002) · [AC-STO-004](#ac-sto-004) · [AC-STO-005](#ac-sto-005) · [AC-STO-008](#ac-sto-008) · [AC-MOD-001](#ac-mod-001) · [UX2-002](#ux2-002) · [UX2-010](#ux2-010) · [UX2-014](#ux2-014) · [UX4-016](#ux4-016) |
+| [Checking Corners](https://calderwong.github.io/hapa-aarons-corner/prototype/#watchers) | Advance one check. What is the difference between a condition becoming true and an action being authorized? | [AC-LOP-001](#ac-lop-001) · [AC-LOP-008](#ac-lop-008) · [AC-LOP-010](#ac-lop-010) · [UX2-013](#ux2-013) |
+| [Common library](https://calderwong.github.io/hapa-aarons-corner/prototype/#library) | Inspect a planned source entry. What evidence would show that a file is actually held, attributed and available? | [AC-MED-001](#ac-med-001) · [AC-MED-003](#ac-med-003) · [AC-SUP-001](#ac-sup-001) · [UX2-011](#ux2-011) · [TRN-006](#trn-006) |
+| [Public agents](https://calderwong.github.io/hapa-aarons-corner/prototype/#agents) | Compare Red, Blue and Green. Which role challenges an argument, which weighs the evidence and which suggests a next step? | [AC-AGT-001](#ac-agt-001) · [AC-AGT-002](#ac-agt-002) · [AC-AGT-003](#ac-agt-003) · [AC-AGT-004](#ac-agt-004) · [UX2-007](#ux2-007) · [UX3-010](#ux3-010) · [UX3-011](#ux3-011) · [UX4-001](#ux4-001) · [UX4-013](#ux4-013) · [TRN-020](#trn-020) |
+| [Blue’s model](https://calderwong.github.io/hapa-aarons-corner/prototype/#model) | Separate the public role from its example model. Look for missing information that would prevent someone from verifying the weights. | [AC-AGT-005](#ac-agt-005) · [AC-MOD-003](#ac-mod-003) · [UX4-002](#ux4-002) · [UX4-003](#ux4-003) |
+| [System prompt](https://calderwong.github.io/hapa-aarons-corner/prototype/#prompt) | Read Blue’s instructions. Could you tell if a sponsor had inserted a private exception? What else would a reviewer need? | [AC-AGT-007](#ac-agt-007) · [UX4-004](#ux4-004) · [TRN-014](#trn-014) |
+| [Public memory](https://calderwong.github.io/hapa-aarons-corner/prototype/#memory) | Compare the historical record with what Blue selected and what it actually used. Could an omitted source change the assessment? | [AC-AGT-006](#ac-agt-006) · [AC-CUL-001](#ac-cul-001) · [AC-CUL-004](#ac-cul-004) · [UX4-005](#ux4-005) · [UX4-006](#ux4-006) |
+| [Protocols](https://calderwong.github.io/hapa-aarons-corner/prototype/#protocols) | Inspect the steps of one procedure. Where would a reviewer check that the community authorized the action? | [AC-CHR-005](#ac-chr-005) · [AC-MOD-004](#ac-mod-004) · [UX4-007](#ux4-007) |
+| [Functions](https://calderwong.github.io/hapa-aarons-corner/prototype/#functions) | Read what a function accepts and returns. Does asking an agent to look at something authorize it to act? | [AC-CST-004](#ac-cst-004) · [AC-CUL-003](#ac-cul-003) · [UX4-008](#ux4-008) · [UX4-009](#ux4-009) |
+| [Recent work](https://calderwong.github.io/hapa-aarons-corner/prototype/#work) | Compare a sample work record with the evidence needed to repeat a decision. Where are the original inputs and what is missing? | [AC-AGT-010](#ac-agt-010) · [AC-JOB-001](#ac-job-001) · [AC-SUP-006](#ac-sup-006) · [UX4-010](#ux4-010) · [UX4-011](#ux4-011) · [UX4-012](#ux4-012) · [UX4-014](#ux4-014) · [UX4-018](#ux4-018) |
+| [Revisions](https://calderwong.github.io/hapa-aarons-corner/prototype/#revisions) | Look for the difference between proposing a change and activating it. Who could approve a new instruction? | [AC-AGT-011](#ac-agt-011) · [AC-MOD-006](#ac-mod-006) · [UX4-015](#ux4-015) |
+| [Training agreement](https://calderwong.github.io/hapa-aarons-corner/prototype/#training) | Read the proposed exchange before posting. Could an author publish a reply while declining permission to train on it? | [AC-SUP-004](#ac-sup-004) · [TRN-001](#trn-001) · [TRN-002](#trn-002) · [TRN-003](#trn-003) · [TRN-004](#trn-004) · [TRN-012](#trn-012) · [TRN-019](#trn-019) |
+| [Contributions](https://calderwong.github.io/hapa-aarons-corner/prototype/#contributions) | Inspect the sample contribution list. Which records should a dataset exclude, and how would a reviewer know why? | [AC-SUP-005](#ac-sup-005) · [AC-VAL-001](#ac-val-001) · [TRN-005](#trn-005) · [TRN-011](#trn-011) · [TRN-013](#trn-013) · [TRN-015](#trn-015) |
+| [Model builders](https://calderwong.github.io/hapa-aarons-corner/prototype/#builders) | Check what a builder would owe contributors. What evidence would let an independent team reuse the code and learned weights? | [AC-VAL-002](#ac-val-002) · [TRN-008](#trn-008) · [TRN-009](#trn-009) · [TRN-010](#trn-010) · [TRN-017](#trn-017) |
+| [Policy history](https://calderwong.github.io/hapa-aarons-corner/prototype/#history) | Compare terms across versions. Would a later change apply to an earlier contribution or a disputed permission? | [AC-GOV-005](#ac-gov-005) · [TRN-007](#trn-007) · [TRN-018](#trn-018) |
+
+**Earlier editions.** Compare the [original v0.2](https://calderwong.github.io/hapa-aarons-corner/prototype/?v=0.2#commons), [editorial Commons v0.3](https://calderwong.github.io/hapa-aarons-corner/prototype/?v=0.3#commons) and [public agents v0.4.1](https://calderwong.github.io/hapa-aarons-corner/prototype/?v=0.4.1#agents). The [source notes](prototype/README.md) explain the corrected Blue artwork and how to check the recovered files. Each link pairs a design with questions for review. It does not certify that the prototype meets the linked requirements.
 
 ### Find a community and control the feed
 
@@ -797,6 +834,8 @@ Maintain open reciprocity for covered contributions. Evaluate separately license
 [AC-VAL-001](#ac-val-001), [AC-VAL-002](#ac-val-002), [AC-VAL-003](#ac-val-003), [AC-VAL-004](#ac-val-004), [AC-VAL-005](#ac-val-005), [AC-VAL-006](#ac-val-006)
 
 ## 5 Requirements catalog
+
+**Try the prototype.** [Open the Commons](https://calderwong.github.io/hapa-aarons-corner/prototype/) or [find a screen by requirement](#interface-prototype). Compare the simulated interface with the verification text before assessing a task.
 
 Each AC record below contains a proposed obligation, an acceptance check with its original VT identifier, a gate, priority, origin and responsible role. **MUST** is the inherited conformance priority. **RESEARCH** calls for evaluation. A role is a planning responsibility. U and S references resolve in Appendix C. The linked proposals resolve in Appendix B and add concrete cases to the same obligations. Each proposal is counted once even if it refines several requirements.
 
@@ -3588,6 +3627,8 @@ The 32 inherited scenarios and six added cases (AT-33 through AT-38) are propose
 
 ## Appendix B Proposal concordance
 
+[Explore the interface prototype](#interface-prototype) to compare these proposals with the saved screens. The same feature can change between editions. Each edition link below opens the original design for that set of proposals.
+
 This is the item-level map of the four later interface editions. The product behavior and checks are stated here so none requires a separate addendum. Each row points back to the associated AC obligations. **New** adds a capability absent from their wording. **Refinement** makes an existing obligation more specific. **Overlap** exercises a rule already required. **Open** identifies an alternative whose outcome remains undecided. All 70 are draft proposals. Classification is editorial and does not determine approval. An open detail inside a refinement remains subject to the relevant decision.
 
 Examples include the proposed labels for the upvote controls, default charter view and training release deadline. The accessibility mapping for UX3-011 uses AC-NFR-006. The earlier reference to AC-NFR-005 concerns durability.
@@ -3601,6 +3642,8 @@ Examples include the proposed labels for the upvote controls, default charter vi
 | All editions | 19 | 32 | 16 | 3 | 70 |
 
 ### UX2 Interface Lab v0.2
+
+[Open the original desktop and phone lab](https://calderwong.github.io/hapa-aarons-corner/prototype/?v=0.2#commons).
 
 | Proposal | Disposition | Related requirements | Unified behavior and check |
 |---|---|---|---|
@@ -3623,6 +3666,8 @@ Examples include the proposed labels for the upvote controls, default charter vi
 
 ### UX3 Commons and feeds v0.3
 
+[Open the redesigned Commons](https://calderwong.github.io/hapa-aarons-corner/prototype/?v=0.3#commons).
+
 | Proposal | Disposition | Related requirements | Unified behavior and check |
 |---|---|---|---|
 | <a id="ux3-001"></a>UX3-001 | New | [AC-UX-001](#ac-ux-001) | Give the Commons a monochrome, large-type reading layout. Verify the first discussion is reachable before infrastructure settings on both surfaces. |
@@ -3643,6 +3688,8 @@ Examples include the proposed labels for the upvote controls, default charter vi
 | <a id="ux3-016"></a>UX3-016 | Refinement | [AC-SEC-001](#ac-sec-001), [AC-CUL-003](#ac-cul-003) | Reject unsupported edits visibly. An invalid recipe or unrecognized phrase cannot change the active feed or execute code. |
 
 ### UX4 Agent transparency v0.4
+
+[Inspect public agents in v0.4.1](https://calderwong.github.io/hapa-aarons-corner/prototype/?v=0.4.1#agents), including the Blue artwork correction.
 
 | Proposal | Disposition | Related requirements | Unified behavior and check |
 |---|---|---|---|
@@ -3666,6 +3713,8 @@ Examples include the proposed labels for the upvote controls, default charter vi
 | <a id="ux4-018"></a>UX4-018 | Refinement | [AC-UX-008](#ac-ux-008), [AC-JOB-001](#ac-job-001) | Resolve a work link from the directory, host and thread. Each must identify the same profile revision and evidence set. |
 
 ### TRN Open Training v0.5
+
+[Read the proposed training agreement in v0.5](https://calderwong.github.io/hapa-aarons-corner/prototype/#training) and [review the unresolved publication choice](#trn-004).
 
 | Proposal | Disposition | Related requirements | Unified behavior and check |
 |---|---|---|---|
